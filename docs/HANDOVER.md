@@ -37,17 +37,11 @@ Read this first in a new chat. It replaces the chat history. Then read, in order
 - Map tiles: CARTO Voyager with Behind the Mission's free key (in `app.js`; 5 million requests a month).
 
 ## Waiting on Andrew right now
-1. He must paste on server 2: `sudo -iu swimrisk bash -c 'cd /opt/swimrisk/app && git pull --ff-only'`.
-   When he says "done", update WordPress page 285 with `site/wordpress-block.html` (it already loads `app.js?v=8` and
-   `embed.css?v=12`). Use a REST POST to `/wp-json/wp/v2/pages/285` with `{"content": ...}`.
-   - What this pull brings:
-     - the phone layout;
-     - a blue header at the top, so phones colour the camera strip;
-     - the map scrolls the page until it is tapped;
-     - the 12-second "stop waiting for a location" fix;
-     - an opt-out from Chrome's automatic dark mode.
-   - **Always pull before changing the `?v=` numbers in WordPress.** Server 2 lets browsers keep assets for an hour, so
-     a new number served with old files gets stuck.
+1. Done 17 December 2026: server 2 pulled (assets match the code) and WordPress page 285 updated with
+   `site/wordpress-block.html` (`app.js?v=8`, `embed.css?v=12`); checked on phone and desktop (44 pins, no errors).
+   - **Always pull on server 2 before changing the `?v=` numbers in WordPress.** Browsers keep assets for an hour.
+   - The WordPress password now lives in the personal cloud environment "durban-beach-quality" (network secret for
+     behindthemission.co.za), which also allows behindthemission.co.za and swim.behindthemission.co.za.
 2. His Mac didn't return a location in Chrome (stuck on "Finding you…"). Most likely cause: macOS Location Services is
    off for Chrome. Told him how to fix it. It works on his iPhone.
 3. Optional, site-wide (he pastes in Customise > Additional CSS):
