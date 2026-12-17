@@ -1,0 +1,97 @@
+<!-- Text of outputs/report.html. Placeholders in double curly brackets are filled in by `python -m sts.report` from outputs/scores.json. -->
+<p class="soft">Behind the Mission Foundation · Safe to Swim engine · draft for Andrew, 17 December 2026 · not swim advice</p>
+<h1>Can we predict Durban's beach water quality better than the current model?</h1>
+<p class="lead">Partly. The current model, CWQM, called the water safe on {{CW_missed}} of {{SIX_BAD}} days when lab tests found it
+unsafe. Simple methods based on each beach's own record catch most of those days, but they also raise many false alarms.
+Nothing we tested, CWQM included, can tell a good day from a bad day at the same beach with much confidence.</p>
+
+<div class="facts">
+  <div><b>{{N}}</b>E. coli lab results</div>
+  <div><b>{{BAD}}</b>were unsafe (500 or more)</div>
+  <div><b>{{BEACHES}}</b>beaches</div>
+  <div><b>{{DAYS}}</b>sampling days, {{FIRST}} to {{LAST}}</div>
+</div>
+
+<h2>What we recommend</h2>
+<ol>
+  <li><b>Build the engine, but as a beach risk guide, not a daily forecast.</b> Start with the simplest method that won: each
+  beach's own record of unsafe results, shown as a chance (for example "about 1 in 3 recent samples unsafe"), with the date of
+  the last lab sample. Show "not enough information" when results are old or missing, and let official closures override it.
+  Replace it with a more complex model only if one beats it on new samples.</li>
+  <li><b>Decide how many false alarms equal one missed unsafe day.</b> We used {{MISS_COST}} as a placeholder. This choice, not
+  the maths, decides how cautious the ratings are. It is a values decision for the foundation.</li>
+  <li><b>Keep collecting the city's results every week.</b> The city removes old result sheets, and every new result makes the
+  record per beach more reliable. The collector exists but is not yet scheduled.</li>
+  <li><b>Ask eThekwini for the data that is likely to matter more than rain:</b> sewage spills, pump-station failures,
+  sampling times and older results. The request letter is drafted and not sent.</li>
+  <li><b>Share the CWQM findings privately with Justin Pringle first</b>, before saying anything in public. He may know of
+  reasons we have missed.</li>
+  <li><b>Have a water-quality specialist review the engine before anyone outside the foundation sees a rating.</b></li>
+</ol>
+
+<h2>The head-to-head with CWQM</h2>
+<p>CWQM covers six central beaches. Every method below was judged on the same {{SIX_N}} lab samples from those beaches, taken
+from {{TEST_START}} on ({{SIX_BAD}} unsafe, {{SIX_OK}} safe). For each sample, every method could use only weather up to that
+morning and lab results at least {{LAG}} days old, which is roughly what would have been public at the time. Our first model
+was refitted for each sampling day on older results only. Nothing was tuned on these samples.</p>
+{{PLOT_SIX}}
+<p class="soft">Dot: the result. Grey line: the likely range (95%), from resampling whole weeks. Further left is better on both
+sides.</p>
+
+<h3>What this shows</h3>
+<ul>
+  <li><b>CWQM rarely warns.</b> It missed {{CW_missed}} of {{SIX_BAD}} unsafe days and raised {{CW_false_alarms}} false alarms.
+  That is close to always saying "Good".</li>
+  <li><b>Lab results hardly change CWQM.</b> We ran it three ways: with no lab results, with results old enough to have been
+  public, and with every earlier result. All three gave the same verdict on every sample. In a separate check, a same-day result
+  of 7,270 (very unsafe) moved its estimate at Battery Beach only from 29 to 46. Its filter trusts high readings least, so it
+  effectively ignores them.</li>
+  <li><b>A beach's own record is the strongest signal we have.</b> It missed {{BH_missed}} unsafe days but raised
+  {{BH_false_alarms}} false alarms. Our first model missed {{FM_missed}} and raised {{FM_false_alarms}} false alarms.</li>
+  <li><b>On the overall penalty</b> ({{MISS_COST}} points for a missed unsafe day, 1 for a false alarm, per 100 days), our first
+  model scored {{FM_cost}} (likely {{FM_cost_lo}} to {{FM_cost_hi}}), against CWQM's {{CW_cost}} (likely {{CW_cost_lo}} to
+  {{CW_cost_hi}}). The ranges overlap, so with this much data we cannot claim our model is better on that measure.</li>
+  <li><b>On ranking days by risk</b> (0.5 is a coin toss, 1.0 is perfect), CWQM scored {{AUC_CW}}, the beach's record
+  {{AUC_BH}} and our first model {{AUC_FM}}. Rain on its own scored at most {{AUC_RAIN}}.</li>
+</ul>
+<p><b>So the honest claim is narrow.</b> We can show that CWQM misses most unsafe days at its own beaches, and that a beach's
+record ranks risk better than CWQM does. We cannot yet show that a weather-driven model beats the beach's record. Rain explains
+very little: about 1 in 4 samples at the central beaches was unsafe even after a dry day. This suggests that much of the
+pollution comes from sources that rain does not predict, such as sewage spills.</p>
+
+<h3>The full counts</h3>
+{{TABLE_SIX}}
+<p class="soft">The same comparison over the whole period ({{WHOLE_N}} samples from 2022 on, without our first model, which
+needs earlier years to learn from) tells the same story:</p>
+{{TABLE_WHOLE}}
+
+<h2>All {{BEACHES}} beaches</h2>
+<p>The city publishes results for many more beaches than CWQM covers. On all {{TEST_N}} samples from {{TEST_START}} on
+({{TEST_BAD}} unsafe), the simple methods compare like this:</p>
+{{PLOT_ALL}}
+{{TABLE_ALL}}
+
+<h3>Each beach</h3>
+<p class="soft">* = one of CWQM's six beaches. "Missed" and "false alarms" are for our first model, from {{TEST_START}} on. With
+few samples per beach, these numbers can swing a lot.</p>
+{{BEACH_TABLE}}
+
+<h2>Limits you should know about</h2>
+<ul>
+  <li>Sampling times are not published; we assume 09:00. The archives hold only some sampling rounds.</li>
+  <li>Weather comes from a weather model, not rain gauges.</li>
+  <li>Results come from two labs (the city and Talbot). On the 81 occasions both tested the same beach on the same day, they agreed on safe or unsafe 76 times.</li>
+  <li>From December 2025 to September 2026 the city reported far fewer unsafe results. We do not know why.</li>
+  <li>CWQM was replayed on a copy using its published code, and we checked that the copy reproduces our earlier runs exactly.
+  We did not change it.</li>
+  <li>This is an analysis of past results. It is not swim advice.</li>
+</ul>
+
+<h2>Decisions we need from you</h2>
+<ol>
+  <li>Go ahead and build the engine as described above?</li>
+  <li>How many false alarms equal one missed unsafe day?</li>
+  <li>How far ahead do people need a rating, and how should they get it (website, WhatsApp, noticeboard)?</li>
+  <li>Which rating scale (for example Good / Fair / Poor, or the national Excellent to Poor scale)?</li>
+  <li>Who are our contacts at eThekwini and UKZN, and may we contact Justin Pringle?</li>
+</ol>

@@ -87,11 +87,23 @@ def main():
     text = (ROOT / 'docs/recommendation.html').read_text()
     rain = [f'rain {h} h' for h in SETTINGS['scoring']['rain_rule_mm']]
     simple = ['always good', 'always warn', 'repeat last sample', *rain, 'beach history']
-    six, every = r['six_beaches_whole_period'], r['all_beaches']
+    six, whole, every = r['six_beaches'], r['six_beaches_whole_period'], r['all_beaches']
+    by = {m['method']: m for m in six}
+    auc = r['ranking_six_beaches']
+    key = {f'{k}_{f}': f'{by[m][f]:.0f}' for k, m in (('CW', 'CWQM'), ('BH', 'beach history'), ('FM', 'first model'))
+           for f in ('missed', 'false_alarms', 'cost', 'cost_lo', 'cost_hi')}
     fill = dict(
         N=f'{len(s):,}', BAD=str(int(s.unsafe.sum())), BEACHES=str(s.beach.nunique()), DAYS=str(s.sample_date.nunique()),
-        SIX_N=str(six[0]['n']), SIX_BAD=str(six[0]['unsafe']), TEST_N=f"{every[0]['n']:,}", TEST_BAD=str(every[0]['unsafe']),
-        PLOT_SIX=plot(six, ['CWQM', *simple]), TABLE_SIX=counts_table(six, ['CWQM', 'CWQM, no samples', 'CWQM, all earlier samples', *simple]),
+        FIRST=f'{s.sample_date.min():%-d %B %Y}', LAST=f'{s.sample_date.max():%-d %B %Y}',
+        TEST_START=f"{pd.Timestamp(SETTINGS['scoring']['test_start']):%-d %B %Y}", LAG=str(SETTINGS['scoring']['publication_lag_days']),
+        MISS_COST=str(SETTINGS['decision']['miss_cost']),
+        SIX_N=str(six[0]['n']), SIX_BAD=str(six[0]['unsafe']), SIX_OK=str(six[0]['n'] - six[0]['unsafe']),
+        WHOLE_N=str(whole[0]['n']), TEST_N=f"{every[0]['n']:,}", TEST_BAD=str(every[0]['unsafe']),
+        AUC_CW=f"{auc['cwqm_lagged']:.2f}", AUC_BH=f"{auc['beach_rate']:.2f}", AUC_FM=f"{auc['p_model']:.2f}",
+        AUC_RAIN=f"{max(auc['rain24'], auc['rain72']):.2f}", **key,
+        PLOT_SIX=plot(six, ['CWQM', *simple, 'first model']),
+        TABLE_SIX=counts_table(six, ['CWQM', 'CWQM, no samples', 'CWQM, all earlier samples', *simple, 'first model']),
+        TABLE_WHOLE=counts_table(whole, ['CWQM', *simple]),
         PLOT_ALL=plot(every, [*simple, 'first model']), TABLE_ALL=counts_table(every, [*simple, 'first model']), BEACH_TABLE=beach_table(s, p))
     for k, v in fill.items():
         text = text.replace('{{' + k + '}}', v)
