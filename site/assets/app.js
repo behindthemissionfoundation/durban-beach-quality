@@ -7,8 +7,9 @@
   const ZONE = "Africa/Johannesburg";
   // Data sits next to this script on server 2, so the same script works on the subdomain and inside WordPress.
   const DATA = new URL("../data/", document.currentScript.src);
-  const TILES = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
-  const TILE_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+  // CARTO Basemaps key for Behind the Mission (free plan). It is public by nature: it sits in every visitor's browser.
+  const TILES = "https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5rth_1_fa22c90771c127af28fbb0ee";
+  const TILE_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
   const UNKNOWN = "Not enough information";
   const RISK = {
     "Lower risk": { cls: "lower", label: "Lower risk" },

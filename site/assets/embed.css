@@ -83,7 +83,6 @@
 .swim-map .leaflet-bar { border: 2px solid #000; border-radius: 0; box-shadow: none; }
 .swim-map .leaflet-bar a { color: #000; border-radius: 0 !important; }
 .swim-map .leaflet-control-attribution { font-size: 10px; }
-.swim-map .leaflet-tile-pane { filter: saturate(.25) contrast(1.05); }
 .swim-map .leaflet-control-attribution a { background: none; }
 
 /* ---------- panel contents ---------- */
