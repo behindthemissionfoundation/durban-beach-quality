@@ -26,5 +26,5 @@ miss_cost = 5
 [evaluation]
 seed = 20261217
 bootstrap_rounds = 2000
-development_start = "2024-01-01"
+development_start = "2023-04-01"  # first walk-forward half-year (docs/EVALUATION.md 3)
 locked_test_start = "2027-01-01"   # never tuned on; see docs/STANDARDS.md 1.3

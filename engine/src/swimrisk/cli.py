@@ -16,6 +16,8 @@ from swimrisk.archive import Archive, ArchiveError
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
 from swimrisk.db import engine as db_engine
+from swimrisk.evaluation import bench
+from swimrisk.evaluation import report as evaluation_report
 from swimrisk.inputs import inputs
 from swimrisk.results import gather, merge
 from swimrisk.settings import CACHE_DIR, REPO_ROOT, load_settings, load_sources
@@ -196,3 +198,46 @@ def report_quality(
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text + "\n", encoding="utf-8")
     typer.echo(f"Wrote {out}")
+
+
+evaluate_app = typer.Typer(help="The test bench (docs/EVALUATION.md).", no_args_is_help=True)
+app.add_typer(evaluate_app, name="evaluate")
+
+
+@evaluate_app.command("yardsticks")
+def evaluate_yardsticks(
+    out: Annotated[Path | None, typer.Option(help="Where to write the report.")] = None,
+    until: Annotated[str | None, typer.Option(help="Last sample day scored (YYYY-MM-DD); default today.")] = None,
+    rounds: Annotated[int | None, typer.Option(help="Bootstrap rounds; default from settings.")] = None,
+) -> None:
+    """Score the simple guesses on every past city E. coli sample and write the report."""
+    settings = load_settings()
+    today = dt.datetime.now(settings.forecast.zone).date()
+    last = dt.date.fromisoformat(until) if until else today
+    reg = register()
+    copies, _ = gather(Archive(), reg)
+    days, left = bench.targets(merge(copies), settings.thresholds.unsafe_ecoli)
+    fold_list = bench.folds(last, settings.evaluation.development_start)
+    leads = range(settings.forecast.horizon_days + 1)
+    forecasts = bench.run(days, bench.Knowledge(days, bench.statuses_from(copies)), fold_list, leads)
+    text = evaluation_report.write(
+        forecasts,
+        days,
+        left,
+        fold_list,
+        bench.soon_after_another(days),
+        evaluation_report.Setup(
+            warn_at=settings.decision.warn_above,
+            miss_cost=settings.decision.miss_cost,
+            threshold=settings.thresholds.unsafe_ecoli,
+            rounds=rounds or settings.evaluation.bootstrap_rounds,
+            seed=settings.evaluation.seed,
+            leads=tuple(leads),
+            beach_names={b.id: b.name for b in reg.beach},
+            today=today,
+        ),
+    )
+    target = out or REPO_ROOT / "reports" / f"evaluation-yardsticks-{today.isoformat()}.md"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(text, encoding="utf-8")
+    typer.echo(f"Wrote {target}")

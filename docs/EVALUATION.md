@@ -137,3 +137,10 @@ Going public also needs:
 ## Changes
 
 - Version 1, 17 December 2026: first version.
+- Version 1.1, 17 December 2026, before any model was scored: three clarifications found while building the bench.
+  (a) Yardstick 3 uses every result published before the issue day and sampled in the 24 months before it, not only
+  results inside earlier half-years; this is what the city itself could have known on that day. (b) Yardstick 4 is
+  scored only on beach-days where a status had been published, so it is compared on fewer beach-days and gets no range;
+  its Brier, AUC and calibration figures are printed but, as section 4 says, only misses and false alarms count.
+  (c) Yardstick 2 is pooled over all beaches for now, because beach groups are not defined yet.
+  (d) config/settings.toml `development_start` now matches section 3 (1 April 2023; it said 1 January 2024).
