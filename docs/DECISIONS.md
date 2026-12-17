@@ -41,3 +41,4 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Build freely; commit and push to the private work branch without asking.
 - Still ask before anything public, anything sent to other people or organisations, or anything that costs money.
 - Ask as many questions as needed; make no assumptions.
+- Explain to Andrew in plain, non-technical language: the problem, the cause, how to tackle it, the solution.
