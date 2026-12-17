@@ -201,6 +201,8 @@
 .site-header { --header-bg: var(--color-blue, #3384ff); }
 .site-header.is-stuck, .site-header[data-mobile-toggle-visible=true] { --header-bg: var(--color-white, #fff); }
 .mobile-menu-active .site-header, .mobile-menu-active .site-header.is-stuck { --header-bg: var(--color-black, #000); }
+/* iPhones read the colour from the sticky header box itself, but the theme paints only its inner layer. */
+.site-header { background-color: var(--header-bg); }
 @media (max-width: 767.98px) {
   .swim-hero .topper__inner { padding-top: 24px; padding-bottom: 24px; }
   .swim-hero .topper__top-row { gap: 12px; }

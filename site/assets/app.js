@@ -426,5 +426,23 @@
     document.addEventListener("keydown", onKey);
   }
 
+  // Phones colour the strip by the camera and clock from the page. Tell them the header's colour, and keep it in
+  // step when the header turns white (scrolled) or black (menu open).
+  function syncPhoneTopColour() {
+    const header = document.querySelector(".site-header");
+    const inner = header && header.querySelector(".site-header__inner");
+    if (!header || !inner) return;
+    let meta = document.querySelector('meta[name="theme-color"]');
+    if (!meta) { meta = document.createElement("meta"); meta.name = "theme-color"; document.head.append(meta); }
+    const sync = () => { meta.content = getComputedStyle(inner).backgroundColor; };
+    sync();
+    const watch = new MutationObserver(() => requestAnimationFrame(sync));
+    watch.observe(header, { attributes: true, attributeFilter: ["class", "data-mobile-toggle-visible"] });
+    watch.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    watch.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    inner.addEventListener("transitionend", sync);
+  }
+
+  syncPhoneTopColour();
   main();
 })();
