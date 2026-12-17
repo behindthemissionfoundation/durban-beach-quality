@@ -1,0 +1,44 @@
+# Register of every data source. A source must be listed here before the engine may store files from it.
+# licence: what we may do with it. Data with no licence may be used for comparison only (docs/STANDARDS.md 2.6).
+
+[city_site]
+name = "eThekwini beach water quality page"
+homepage = "https://beachwater.durban.gov.za/"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"
+
+[city_pdf]
+name = "eThekwini weekly beach water quality results (PDF)"
+homepage = "https://www.durban.gov.za/pages/government/documents?d=Beaches_Pools"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"
+
+[secondary]
+name = "Independent lab readings collected by the prototype (Talbot and others)"
+homepage = ""
+licence = "Mixed; see each file's notes"
+attribution = "As noted per reading"
+
+[open_meteo]
+name = "Open-Meteo weather (historical forecasts and reanalysis)"
+homepage = "https://open-meteo.com/"
+licence = "CC BY 4.0"
+attribution = "Weather data by Open-Meteo.com"
+
+[cwqm]
+name = "CWQM / Woz'olwandle replay outputs"
+homepage = "https://wozolwandle.com/"
+licence = "None: comparison only, no reuse without written permission from Justin Pringle"
+attribution = "Woz'olwandle (Dr Justin Pringle, UKZN)"
+
+[city_site_old]
+name = "Old eThekwini beach water pages, 2008-2016 (weekly tables and the ratings map)"
+homepage = "http://www.durban.gov.za/beachwater/"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"
+
+[city_docs]
+name = "eThekwini documents about the beach programme (context, not results)"
+homepage = "https://www.durban.gov.za/"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"

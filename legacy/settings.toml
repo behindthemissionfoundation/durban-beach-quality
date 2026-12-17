@@ -25,4 +25,5 @@ start = "2021-11-01"
 [decision]
 # How many false alarms are as bad as one missed unsafe day. 5 means: warn when the chance of unsafe
 # water is above 1 in 6. This is a value judgement for the foundation, not a scientific result.
+# Confirmed 17 December 2026 (see docs/DECISIONS.md); recheck with the new engine and the specialist review.
 miss_cost = 5

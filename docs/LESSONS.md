@@ -1,0 +1,57 @@
+# Lessons from the prototype
+
+Things the first prototype (`legacy/`) learned the hard way about the data. Each one must be handled by the new engine and
+covered by a test that names the lesson.
+
+## City results page (beachwater.durban.gov.za)
+- L1. The data sits in the page as a JavaScript value `currentBeaches = [...]` (JSON). Each beach has `BeachName`,
+  `Latitude`, `Longitude` and `BeachQuality` entries with `TestType` ("E.coli", "Enterococcus"), `TestDate` (`YYYY/MM/DD`)
+  and `TestQuantity` (text: "230", "<10", sometimes empty).
+- L2. Empty `TestQuantity` means no result, not zero.
+- L3. "Warner-Baggies" always repeats the Warner result: one sample listed twice. Count it once.
+- L4. The city changed a spelling: "Winkelspruit" became "Winklespruit Beach". Names need an alias list.
+- L5. The page shows only the latest round(s); history exists only in saved copies (web archives).
+- L6. The plain `http://` address no longer works through proxies; use `https://`.
+
+## City results sheets (PDF)
+- L7. The city keeps only the newest sheet online and deletes old ones: collect weekly, keep every copy.
+- L8. Dates on the sheets mix day-first and month-first (e.g. 03/12/2025 may be 3 December or 12 March). Decide with the
+  publication date: a sample cannot be taken after publication; if both readings fit, take the nearer one; flag readings more
+  than 45 days before publication.
+- L9. Rows read as `date [NAME] value OPEN|CLOSED`; values may contain spaces ("24 196") or a "<". Sheets give E. coli only.
+- L10. Long names wrap: the name is printed above and below its row ("UMHLANGA" / row / "MAIN"). Rejoin them.
+- L11. Sheet names differ from page names (e.g. "TOTI MAIN" = Amanzimtoti Main, "BRONZE BEACH" = Umhlanga Rocks Bronze,
+  "PIPELINE" = Amanzimtoti Pipeline) and use curly apostrophes ("ANSTEY’S").
+- L12. The same sheet is mirrored on several city sub-sites (www., environment., ethekuat., tenders., architecture.,
+  visitdurban.travel): identical results, count once.
+- L13. File names on the city site are not reliable dates; the upload folder date (`/uploads/0000/<n>/YYYY/MM/DD/`) is the
+  best publication date available.
+
+## Other labs and secondary readings
+- L14. Talbot (independent lab) results were read by hand from images and articles; all 820 were checked against the
+  pictures. Keep the lab separate from the city's (column `lab`).
+- L15. Search-engine snippets, noticeboards, beaches outside eThekwini and DUT (IWWT) readings were left out as untrusted or
+  out of scope. Revisit DUT with a written rule.
+- L16. On 81 same-beach, same-day pairs (Nov 2022 to May 2024) city and Talbot agreed on safe/unsafe 76 times (median ratio
+  1.0): the labs are comparable.
+
+## Both
+- L17. The same result appears in many saved copies: one row per lab, beach, indicator and sampling date, earliest
+  publication wins; record how many copies showed it and whether any disagreed.
+- L18. Sampling times are never published; 09:00 is assumed (setting `sample_hour_local`).
+- L19. Positions for Point and Doonside are not on the city page; they were read from a map (approximate).
+- L20. A website "10" may really mean "<10".
+- L21. City results had far fewer unsafe readings from December 2025 to September 2026. Cause unknown: do not "fix" it,
+  but test for it (a change of lab method would matter).
+
+## CWQM
+- L22. CWQM runs on a Mac with a case-insensitive disk: `start_files/init_c.csv` resolves to `init_C.csv`. On Linux, copy it.
+- L23. CWQM's `model.py` needs NumPy < 2.3.
+- L24. Lab results barely move CWQM (its filter trusts high readings least). Not a replay bug.
+- L25. CWQM has no licence: run it only on a copy, never its `main.py` without `WOZA_DRY_RUN=1`, never copy its code or values.
+
+## Archive search (2026-12-17)
+- L26. Before 2021 the same results app ran at `http://www.durban.gov.za:153/` with the same `currentBeaches` data, so the page reader reads 2019–2020 copies unchanged.
+- L27. 2008–2010 city pages hold weekly E. coli and Enterococcus counts in a different table layout; 2010–2016 pages hold only a colour rating per beach (no counts, no dates). Both need their own reader (source `city_site_old`).
+- L28. Common Crawl cuts files off at 1 MiB, so large PDFs from it are unreadable. Get full copies from web.archive.org, which refuses the cloud machine but not a home computer (`tools/wayback`).
+- L29. The city's old results sheet lived at one address (`storage/PDF Documents/Beaches_Pools.pdf`) and was overwritten each week; every archived copy may be a different week.

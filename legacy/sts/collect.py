@@ -11,7 +11,7 @@ import requests
 
 from sts import ROOT
 
-SITE = 'http://beachwater.durban.gov.za/'
+SITE = 'https://beachwater.durban.gov.za/'
 FOLDER = 'https://www.durban.gov.za/pages/government/documents?d=Beaches_Pools'
 SHEET = re.compile(r'href="(https?://[^"]+/uploads/0000/\d+/(\d{4})/(\d{2})/(\d{2})/([^"/]*beach[^"/]*\.pdf))"', re.I)
 

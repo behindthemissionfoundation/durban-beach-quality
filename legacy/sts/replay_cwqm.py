@@ -10,12 +10,15 @@ three versions are scored:
   latest every sample from earlier days (kinder to CWQM than real life)
 
 Run with CWQM's own Python: python -m sts.replay_cwqm --cwqm /path/to/copy
+If a run was interrupted, add --resume: dates already in outputs/cwqm_replay*.csv are skipped and the new
+results go to a new file, so finished work is never overwritten.
 """
 import argparse
 import contextlib
 import io
 import os
 import sys
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -32,6 +35,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cwqm', required=True)
     ap.add_argument('--shard', default='0/1', help='e.g. 1/3: every third date, starting at the second')
+    ap.add_argument('--resume', action='store_true', help='skip dates already in outputs/cwqm_replay*.csv')
+    ap.add_argument('--dates', help='only these dates, comma separated (for checks)')
+    ap.add_argument('--out', help='output file (default outputs/cwqm_replay[_shard].csv, or a new part with --resume)')
     args = ap.parse_args()
     shard, shards = map(int, args.shard.split('/'))
     cfg = SETTINGS['scoring']
@@ -51,8 +57,19 @@ def main():
     lab, cx, cy, _, _ = read_grid('param_files/cells.csv')
     names, ox, oy = read_obs_params('observations/obLocs.csv')
     cell = {n: utils.findCellID(lab, x, y, cx, cy) - 1 for n, x, y in zip(names, ox, oy)}
+    days = sorted(s.sample_date.unique())
+    if args.dates:
+        days = [d for d in days if str(pd.Timestamp(d).date()) in args.dates.split(',')]
+    if args.resume:
+        done = set(pd.concat([pd.read_csv(f).sample_date for f in OUT.parent.glob('cwqm_replay*.csv')] or [pd.Series()]))
+        days = [d for d in days if str(pd.Timestamp(d).date()) not in done]
+    out = Path(args.out).resolve() if args.out else OUT.with_stem(f'{OUT.stem}_{"resume_" if args.resume else ""}{shard}') \
+        if shards > 1 or args.resume else OUT
+    if out.exists() and not args.out:
+        sys.exit(f'{out} exists: move it away or pass --out')
+    print(len(days[shard::shards]), 'dates to run', flush=True)
     rows = []
-    for day in sorted(s.sample_date.unique())[shard::shards]:
+    for day in days[shard::shards]:
         day = pd.Timestamp(day)
         end = (day + pd.Timedelta(hours=12)).tz_localize(TZ)
         w = wx[end - pd.Timedelta(days=60):end]
@@ -81,7 +98,7 @@ def main():
                                  at_sample_hour=series[-1 - (12 - cfg['sample_hour'])], at_noon=series[-1],
                                  day_max=np.max(series[-13:])))
         print(day.date(), 'done', flush=True)
-        pd.DataFrame(rows).to_csv(OUT.with_stem(f'{OUT.stem}_{shard}') if shards > 1 else OUT, index=False)
+        pd.DataFrame(rows).to_csv(out, index=False)
 
 
 if __name__ == '__main__':
