@@ -11,7 +11,7 @@ import httpx
 import structlog
 import typer
 
-from swimrisk import collect, model, quality
+from swimrisk import collect, forecast, model, quality
 from swimrisk.archive import Archive, ArchiveError
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
@@ -221,7 +221,7 @@ def evaluate_run(
     leads = range(settings.forecast.horizon_days + 1)
     knowledge = bench.Knowledge(days, bench.statuses_from(copies))
     forecasts = [
-        *model.walk_forward(days, knowledge, fold_list, leads),
+        *model.walk_forward(days, knowledge, fold_list, leads, settings.decision.warn_above),
         *bench.run(days, knowledge, fold_list, leads),
         *cwqm.forecasts(cwqm.load(cwqm.REPLAY_FILES, reg), days, fold_list, settings.thresholds.unsafe_ecoli),
     ]
@@ -246,3 +246,24 @@ def evaluate_run(
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(text, encoding="utf-8")
     typer.echo(f"Wrote {target}")
+
+
+@app.command("forecast")
+def forecast_command(
+    out: Annotated[Path, typer.Option(help="Where to write the forecast JSON.")] = REPO_ROOT
+    / "site"
+    / "data"
+    / "forecast.json",
+) -> None:
+    """Forecast every beach for today and the next days, and write the JSON the website reads."""
+    settings = load_settings()
+    reg = register()
+    copies, _ = gather(Archive(), reg)
+    results = merge(copies)
+    days, _ = bench.targets(results, settings.thresholds.unsafe_ecoli)
+    made = forecast.make(results, copies, days, reg, settings, dt.datetime.now(dt.UTC))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".tmp")
+    tmp.write_text(made.model_dump_json(indent=1), encoding="utf-8")
+    tmp.replace(out)
+    typer.echo(f"Wrote {out} ({len(made.beaches)} beaches, issued {made.issue_date})")

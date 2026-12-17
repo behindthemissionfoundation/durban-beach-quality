@@ -42,6 +42,9 @@ FEATURES = (
 )
 
 
+_LAST_UNSAFE = FEATURES.index("last result unsafe")
+
+
 def _logit(p: float) -> float:
     p = min(max(p, 1e-4), 1 - 1e-4)
     return math.log(p / (1 - p))
@@ -100,8 +103,17 @@ class Model(BaseModel):
     scale: tuple[float, ...]
     weights: tuple[float, ...]  # intercept first
 
-    def chance(self, x: Sequence[float]) -> float:
-        """The chance of unsafe water for one row of inputs."""
+    def chance(self, x: Sequence[float], floor: float = 0.0) -> float:
+        """The chance of unsafe water for one row of inputs.
+
+        Safety rule: after an unsafe last result the chance is never below ``floor`` (the warning line), so the site
+        never calls a beach lower risk while its latest published test is unsafe. Scored on the test bench (L45).
+        """
+        if x[_LAST_UNSAFE] and floor:
+            return max(floor, self._raw(x))
+        return self._raw(x)
+
+    def _raw(self, x: Sequence[float]) -> float:
         z = self.weights[0] + sum(
             w * (xi - m) / s for w, xi, m, s in zip(self.weights[1:], x, self.mean, self.scale, strict=True)
         )
@@ -176,7 +188,9 @@ def train(days: Iterable[BeachDay], k: Knowledge, before: dt.date, lead: int) ->
     )
 
 
-def walk_forward(days: list[BeachDay], k: Knowledge, fold_list: Sequence[Fold], leads: Iterable[int]) -> list[Forecast]:
+def walk_forward(
+    days: list[BeachDay], k: Knowledge, fold_list: Sequence[Fold], leads: Iterable[int], floor: float
+) -> list[Forecast]:
     """Score the engine like the yardsticks: retrained at the start of every half-year on earlier results only."""
     out: list[Forecast] = []
     leads = list(leads)
@@ -193,7 +207,7 @@ def walk_forward(days: list[BeachDay], k: Knowledge, fold_list: Sequence[Fold], 
                         fold=fold.name,
                         beach_id=d.beach_id,
                         day=d.day,
-                        chance=model.chance(x),
+                        chance=model.chance(x, floor),
                         unsafe=d.unsafe,
                     )
                 )

@@ -102,3 +102,6 @@ covered by a test that names the lesson.
 - L44. Where CWQM runs (6 central beaches, 273 beach-days, 35 unsafe), CWQM catches 1 unsafe day in 35; Engine v1
   and CWQM score the same (0.652 against 0.659), and "same as last time" scores best (0.480). With only 35 unsafe days
   no difference there is proven yet.
+- L45. Engine v1 alone could call a beach "lower risk" just after an unsafe test (Garvies, 520, on 10 December 2026).
+  A safety rule, never below the warning line while the last published result is unsafe, also scores better on the
+  bench (penalty 0.528 against 0.539; central beaches 0.597 against 0.652, at lead 0). It is part of Engine v1.

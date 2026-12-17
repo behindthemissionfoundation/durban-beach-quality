@@ -62,7 +62,17 @@ def test_training_needs_both_outcomes():
 
 def test_walk_forward_scores_each_fold():
     days = _history()
-    out = model.walk_forward(days, bench.Knowledge(days), bench.folds(D(2024, 12, 31), D(2024, 4, 1)), [0, 2])
+    out = model.walk_forward(days, bench.Knowledge(days), bench.folds(D(2024, 12, 31), D(2024, 4, 1)), [0, 2], 0.2)
     assert {f.forecaster for f in out} == {model.NAME}
     assert {f.lead for f in out} == {0, 2}
     assert all(0 < f.chance < 1 for f in out)
+
+
+def test_floor_after_an_unsafe_last_result():
+    days = _history()
+    k = bench.Knowledge(days)
+    m = model.train(days, k, D(2024, 6, 1), lead=0)
+    x = model.features("clean", D(2024, 6, 1), D(2024, 6, 1), k)
+    assert m.chance(x, 0.9) == m.chance(x) < 0.9  # last clean result was safe: no floor
+    x[model._LAST_UNSAFE] = 1.0
+    assert m.chance(x, 0.9) == 0.9

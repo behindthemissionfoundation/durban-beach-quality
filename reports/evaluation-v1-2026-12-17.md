@@ -20,7 +20,7 @@ The engine and each simple guess forecast every past city E. coli sample, using 
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 273 | 35 | 0.652 (0.365 to 1.000) | 24 | 58 | 31% | 76% | 0.115 | 0.599 | 0.162 | 0.051 |
+| Engine v1 | 273 | 35 | 0.597 (0.326 to 0.946) | 20 | 63 | 43% | 74% | 0.114 | 0.602 | 0.165 | 0.046 |
 | Always safe | 273 | 35 | 0.641 (0.311 to 1.049) | 35 | 0 | 0% | 100% | 0.128 | 0.500 | 0.128 | 0.128 |
 | Same as last time | 273 | 35 | 0.480 (0.333 to 0.644) | 4 | 111 | 89% | 53% | 0.109 | 0.724 | 0.294 | 0.095 |
 | Beach track record | 273 | 35 | 0.538 (0.380 to 0.726) | 11 | 92 | 69% | 61% | 0.111 | 0.689 | 0.226 | 0.064 |
@@ -29,7 +29,7 @@ The engine and each simple guess forecast every past city E. coli sample, using 
 
 Differences in penalty with the best simple guess (CWQM (Woz'olwandle)), 95% ranges from resampled weeks:
 
-- Engine v1: -0.007 (-0.174 to +0.143)
+- Engine v1: -0.062 (-0.276 to +0.130)
 - Always safe: -0.018 (-0.056 to +0.025)
 - Same as last time: -0.179 (-0.603 to +0.167)
 - Beach track record: -0.121 (-0.388 to +0.115)
@@ -38,7 +38,7 @@ Differences in penalty with the best simple guess (CWQM (Woz'olwandle)), 95% ran
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 1740 | 287 | 0.539 (0.455 to 0.634) | 97 | 452 | 66% | 69% | 0.119 | 0.743 | 0.408 | 0.020 |
+| Engine v1 | 1740 | 287 | 0.528 (0.445 to 0.622) | 89 | 474 | 69% | 67% | 0.119 | 0.743 | 0.409 | 0.018 |
 | Always safe | 1740 | 287 | 0.825 (0.671 to 1.000) | 287 | 0 | 0% | 100% | 0.165 | 0.500 | 0.165 | 0.165 |
 | Same as last time | 1740 | 287 | 0.620 (0.536 to 0.703) | 49 | 833 | 83% | 43% | 0.128 | 0.693 | 0.306 | 0.044 |
 | Beach track record | 1740 | 287 | 0.566 (0.485 to 0.656) | 68 | 645 | 76% | 56% | 0.120 | 0.749 | 0.412 | 0.043 |
@@ -46,7 +46,7 @@ Differences in penalty with the best simple guess (CWQM (Woz'olwandle)), 95% ran
 
 Differences in penalty with the best simple guess (Beach track record), 95% ranges from resampled weeks:
 
-- Engine v1: -0.028 (-0.103 to +0.043)
+- Engine v1: -0.038 (-0.113 to +0.030)
 - Always safe: +0.259 (+0.149 to +0.387)
 - Same as last time: +0.053 (-0.043 to +0.146)
 
@@ -54,7 +54,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 1740 | 287 | 0.547 (0.463 to 0.643) | 101 | 447 | 65% | 69% | 0.119 | 0.743 | 0.408 | 0.018 |
+| Engine v1 | 1740 | 287 | 0.543 (0.459 to 0.637) | 96 | 465 | 67% | 68% | 0.119 | 0.743 | 0.408 | 0.020 |
 | Always safe | 1740 | 287 | 0.825 (0.671 to 1.000) | 287 | 0 | 0% | 100% | 0.165 | 0.500 | 0.165 | 0.165 |
 | Same as last time | 1740 | 287 | 0.620 (0.536 to 0.703) | 49 | 833 | 83% | 43% | 0.128 | 0.694 | 0.317 | 0.046 |
 | Beach track record | 1740 | 287 | 0.568 (0.487 to 0.657) | 69 | 644 | 76% | 56% | 0.121 | 0.747 | 0.410 | 0.044 |
@@ -62,7 +62,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 Differences in penalty with the best simple guess (Beach track record), 95% ranges from resampled weeks:
 
-- Engine v1: -0.021 (-0.100 to +0.051)
+- Engine v1: -0.025 (-0.102 to +0.045)
 - Always safe: +0.256 (+0.147 to +0.383)
 - Same as last time: +0.051 (-0.044 to +0.143)
 
@@ -70,7 +70,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 1740 | 287 | 0.537 (0.458 to 0.630) | 94 | 464 | 67% | 68% | 0.119 | 0.742 | 0.407 | 0.020 |
+| Engine v1 | 1740 | 287 | 0.533 (0.454 to 0.625) | 89 | 482 | 69% | 67% | 0.119 | 0.743 | 0.407 | 0.019 |
 | Always safe | 1740 | 287 | 0.825 (0.671 to 1.000) | 287 | 0 | 0% | 100% | 0.165 | 0.500 | 0.165 | 0.165 |
 | Same as last time | 1740 | 287 | 0.620 (0.537 to 0.703) | 49 | 833 | 83% | 43% | 0.128 | 0.694 | 0.316 | 0.046 |
 | Beach track record | 1740 | 287 | 0.567 (0.486 to 0.657) | 69 | 642 | 76% | 56% | 0.121 | 0.747 | 0.410 | 0.043 |
@@ -78,7 +78,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 Differences in penalty with the best simple guess (Beach track record), 95% ranges from resampled weeks:
 
-- Engine v1: -0.030 (-0.107 to +0.038)
+- Engine v1: -0.034 (-0.109 to +0.035)
 - Always safe: +0.257 (+0.148 to +0.384)
 - Same as last time: +0.052 (-0.043 to +0.144)
 
@@ -86,7 +86,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 1740 | 287 | 0.539 (0.462 to 0.630) | 94 | 467 | 67% | 68% | 0.119 | 0.743 | 0.409 | 0.018 |
+| Engine v1 | 1740 | 287 | 0.536 (0.459 to 0.628) | 90 | 483 | 69% | 67% | 0.119 | 0.744 | 0.409 | 0.018 |
 | Always safe | 1740 | 287 | 0.825 (0.671 to 1.000) | 287 | 0 | 0% | 100% | 0.165 | 0.500 | 0.165 | 0.165 |
 | Same as last time | 1740 | 287 | 0.619 (0.536 to 0.702) | 49 | 832 | 83% | 43% | 0.129 | 0.689 | 0.301 | 0.046 |
 | Beach track record | 1740 | 287 | 0.571 (0.490 to 0.661) | 70 | 643 | 76% | 56% | 0.121 | 0.746 | 0.410 | 0.043 |
@@ -94,7 +94,7 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 Differences in penalty with the best simple guess (Beach track record), 95% ranges from resampled weeks:
 
-- Engine v1: -0.032 (-0.104 to +0.033)
+- Engine v1: -0.034 (-0.107 to +0.029)
 - Always safe: +0.254 (+0.144 to +0.380)
 - Same as last time: +0.048 (-0.048 to +0.140)
 
@@ -104,7 +104,7 @@ The same scores, leaving out 78 beach-days sampled within 4 days after another s
 
 | Forecaster | Beach-days | Unsafe | Penalty (95% range) | Missed | False alarms | Caught | Specificity | Brier | ROC AUC | PR AUC | Calibration error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Engine v1 | 1662 | 268 | 0.536 (0.446 to 0.635) | 91 | 436 | 66% | 69% | 0.118 | 0.738 | 0.401 | 0.021 |
+| Engine v1 | 1662 | 268 | 0.535 (0.444 to 0.633) | 87 | 455 | 68% | 67% | 0.118 | 0.739 | 0.401 | 0.021 |
 | Always safe | 1662 | 268 | 0.806 (0.658 to 0.971) | 268 | 0 | 0% | 100% | 0.161 | 0.500 | 0.161 | 0.161 |
 | Same as last time | 1662 | 268 | 0.618 (0.531 to 0.702) | 49 | 782 | 82% | 44% | 0.127 | 0.689 | 0.288 | 0.052 |
 | Beach track record | 1662 | 268 | 0.560 (0.480 to 0.651) | 64 | 611 | 76% | 56% | 0.119 | 0.747 | 0.403 | 0.046 |
@@ -112,7 +112,7 @@ The same scores, leaving out 78 beach-days sampled within 4 days after another s
 
 Differences in penalty with the best simple guess (Beach track record), 95% ranges from resampled weeks:
 
-- Engine v1: -0.024 (-0.088 to +0.042)
+- Engine v1: -0.025 (-0.087 to +0.041)
 - Always safe: +0.246 (+0.136 to +0.363)
 - Same as last time: +0.058 (-0.032 to +0.146)
 
@@ -125,13 +125,13 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 | Amanzimtoti Pipeline | 56 | 4 | 0.30 | 0.48 | 0.57 | 0.36 |
 | Ansteys | 57 | 25 | 0.53 | 0.56 | 0.56 | 2.19 |
 | Ansteys (Right side of pools) | 21 | 0 | 0.19 | 0.62 | 0.19 | 0.00 |
-| Battery | 65 | 15 | 0.98 | 0.58 | 0.71 | 1.15 |
-| Bay Of Plenty | 53 | 4 | 0.43 | 0.58 | 0.42 | 0.38 |
-| Beachwood | 21 | 11 | 0.62 | 0.57 | 0.43 | 2.62 |
+| Battery | 65 | 15 | 1.00 | 0.58 | 0.71 | 1.15 |
+| Bay Of Plenty | 53 | 4 | 0.45 | 0.58 | 0.42 | 0.38 |
+| Beachwood | 21 | 11 | 0.67 | 0.57 | 0.43 | 2.62 |
 | Blue Lagoon - Umgeni | 21 | 5 | 0.67 | 0.76 | 0.95 | 1.19 |
-| Brighton | 56 | 5 | 0.50 | 0.45 | 0.54 | 0.45 |
-| Casuerina(Tongaat) | 21 | 1 | 0.33 | 0.90 | 0.29 | 0.24 |
-| Country Club | 66 | 14 | 0.85 | 0.52 | 0.74 | 1.06 |
+| Brighton | 56 | 5 | 0.43 | 0.45 | 0.54 | 0.45 |
+| Casuerina(Tongaat) | 21 | 1 | 0.38 | 0.90 | 0.29 | 0.24 |
+| Country Club | 66 | 14 | 0.79 | 0.52 | 0.74 | 1.06 |
 | Dakota (Umbogintwini) | 21 | 6 | 1.29 | 1.29 | 0.90 | 1.43 |
 | Doonside | 26 | 3 | 0.54 | 0.58 | 0.92 | 0.58 |
 | Dunes - Suncoast | 21 | 2 | 0.76 | 0.52 | 0.52 | 0.48 |
@@ -139,30 +139,30 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 | Glenashley | 21 | 10 | 0.71 | 0.86 | 0.76 | 2.38 |
 | Isipingo | 21 | 8 | 0.57 | 0.57 | 0.62 | 1.90 |
 | Karridene | 22 | 2 | 0.41 | 0.50 | 0.50 | 0.45 |
-| La Mercy | 21 | 2 | 0.67 | 0.90 | 0.76 | 0.48 |
-| Laguna | 53 | 12 | 1.08 | 0.77 | 1.09 | 1.13 |
-| North | 66 | 7 | 0.73 | 0.62 | 0.61 | 0.53 |
-| Point | 49 | 4 | 0.53 | 0.53 | 0.55 | 0.41 |
+| La Mercy | 21 | 2 | 0.71 | 0.90 | 0.76 | 0.48 |
+| Laguna | 53 | 12 | 1.09 | 0.77 | 1.09 | 1.13 |
+| North | 66 | 7 | 0.68 | 0.62 | 0.61 | 0.53 |
+| Point | 49 | 4 | 0.45 | 0.53 | 0.55 | 0.41 |
 | Reunion | 58 | 37 | 0.36 | 0.71 | 0.36 | 3.19 |
-| South | 66 | 3 | 0.27 | 0.56 | 0.36 | 0.23 |
-| Thekwini | 53 | 9 | 0.91 | 0.66 | 1.17 | 0.85 |
+| South | 66 | 3 | 0.21 | 0.56 | 0.36 | 0.23 |
+| Thekwini | 53 | 9 | 0.83 | 0.66 | 1.17 | 0.85 |
 | Treasure | 21 | 4 | 0.57 | 0.48 | 0.43 | 0.95 |
-| UShaka | 64 | 3 | 0.25 | 0.56 | 0.27 | 0.23 |
-| Umdloti Main | 54 | 2 | 0.20 | 0.59 | 0.20 | 0.19 |
-| Umdloti South | 21 | 1 | 0.29 | 0.90 | 0.29 | 0.24 |
-| Umdloti Tidal Area | 21 | 1 | 0.29 | 0.90 | 0.29 | 0.24 |
-| Umgababa | 55 | 1 | 0.13 | 0.53 | 0.20 | 0.09 |
-| Umhlanga Rocks Bronze | 54 | 7 | 0.81 | 0.63 | 0.80 | 0.65 |
+| UShaka | 64 | 3 | 0.28 | 0.56 | 0.27 | 0.23 |
+| Umdloti Main | 54 | 2 | 0.22 | 0.59 | 0.20 | 0.19 |
+| Umdloti South | 21 | 1 | 0.33 | 0.90 | 0.29 | 0.24 |
+| Umdloti Tidal Area | 21 | 1 | 0.33 | 0.90 | 0.29 | 0.24 |
+| Umgababa | 55 | 1 | 0.15 | 0.53 | 0.20 | 0.09 |
+| Umhlanga Rocks Bronze | 54 | 7 | 0.85 | 0.63 | 0.80 | 0.65 |
 | Umhlanga Rocks Grannys Pool | 21 | 3 | 0.86 | 0.86 | 1.29 | 0.71 |
 | Umhlanga Rocks Lighthouse | 22 | 3 | 0.77 | 0.86 | 0.73 | 0.68 |
 | Umhlanga Rocks Main | 54 | 5 | 0.57 | 0.54 | 0.57 | 0.46 |
-| Umkomaas | 21 | 1 | 0.38 | 0.90 | 0.38 | 0.24 |
+| Umkomaas | 21 | 1 | 0.43 | 0.90 | 0.38 | 0.24 |
 | Umlaas | 21 | 18 | 0.14 | 0.33 | 0.14 | 4.29 |
 | Vetches | 21 | 1 | 0.57 | 0.57 | 0.33 | 0.24 |
 | Virginia | 21 | 13 | 0.38 | 0.76 | 0.62 | 3.10 |
 | Warner | 37 | 8 | 0.78 | 0.78 | 0.86 | 1.08 |
 | Wedge | 53 | 0 | 0.02 | 0.53 | 0.04 | 0.00 |
-| Westbrook | 58 | 11 | 1.05 | 0.60 | 0.78 | 0.95 |
+| Westbrook | 58 | 11 | 0.88 | 0.60 | 0.78 | 0.95 |
 | Winklespruit Beach | 57 | 9 | 0.74 | 0.63 | 0.89 | 0.79 |
 
 ## Reliability (lead 0): is the chance honest?
@@ -175,9 +175,9 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 | 174 | 6% | 9% |
 | 174 | 8% | 7% |
 | 174 | 10% | 6% |
-| 174 | 13% | 11% |
-| 174 | 15% | 16% |
-| 174 | 17% | 14% |
+| 174 | 13% | 12% |
+| 174 | 15% | 13% |
+| 174 | 17% | 17% |
 | 174 | 21% | 21% |
 | 174 | 29% | 26% |
 | 174 | 50% | 52% |
@@ -216,11 +216,11 @@ Differences in penalty with the best simple guess (Beach track record), 95% rang
 
 | Period | Beach-days | Unsafe | Engine v1 | Always safe | Same as last time | Beach track record | City open/closed status |
 |---|---|---|---|---|---|---|---|
-| 2023 winter | 204 | 51 | 0.64 | 1.25 | 0.75 | 0.93 | 0.62 |
-| 2023/24 summer | 180 | 37 | 0.87 | 1.03 | 0.79 | 0.78 | 0.95 |
+| 2023 winter | 204 | 51 | 0.63 | 1.25 | 0.75 | 0.93 | 0.62 |
+| 2023/24 summer | 180 | 37 | 0.79 | 1.03 | 0.79 | 0.78 | 0.95 |
 | 2024 winter | 278 | 66 | 0.65 | 1.19 | 0.76 | 0.61 | 0.86 |
-| 2024/25 summer | 332 | 58 | 0.50 | 0.87 | 0.83 | 0.56 | 0.73 |
-| 2025 winter | 116 | 22 | 0.53 | 0.95 | 0.67 | 0.30 | 0.70 |
-| 2025/26 summer | 249 | 24 | 0.46 | 0.48 | 0.33 | 0.54 | 0.19 |
+| 2024/25 summer | 332 | 58 | 0.51 | 0.87 | 0.83 | 0.56 | 0.73 |
+| 2025 winter | 116 | 22 | 0.45 | 0.95 | 0.67 | 0.30 | 0.70 |
+| 2025/26 summer | 249 | 24 | 0.47 | 0.48 | 0.33 | 0.54 | 0.19 |
 | 2026 winter | 169 | 6 | 0.20 | 0.18 | 0.18 | 0.27 | 0.13 |
-| 2026/27 summer | 212 | 23 | 0.43 | 0.54 | 0.50 | 0.39 | 0.51 |
+| 2026/27 summer | 212 | 23 | 0.44 | 0.54 | 0.50 | 0.39 | 0.51 |
