@@ -165,3 +165,7 @@
 .swim-table thead th { background: #000; color: #fff; font-family: var(--f-mono); font-size: .7rem; text-transform: uppercase; }
 .swim-table tbody th { font-weight: 600; }
 .swim-table .is-ours { background: #bdff32; font-weight: 700; }
+
+/* The site-wide donation pop-down and the alert bar are hidden on the Swim page only (this file loads nowhere else),
+   so the map is the first thing people see. */
+.pushdown-notification, .alert-bar { display: none !important; }
