@@ -57,10 +57,16 @@ def archive_merge(
     source: Annotated[
         Path, typer.Argument(help="Another archive folder, e.g. a checkout of the data repository's raw/.")
     ],
+    cache: Annotated[
+        bool, typer.Option("--cache", help="Merge into the weather cache (data/cache) instead of the raw archive.")
+    ] = False,
 ) -> None:
     """Copy in the files another archive holds and this one lacks (e.g. what the server collected)."""
     try:
-        added = Archive().merge_from(Archive(source.resolve()))
+        if cache:
+            added = Archive(CACHE_DIR, refetchable=True).merge_from(Archive(source.resolve(), refetchable=True))
+        else:
+            added = Archive().merge_from(Archive(source.resolve()))
     except ArchiveError as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(code=1) from exc

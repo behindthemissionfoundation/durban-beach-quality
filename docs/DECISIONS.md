@@ -88,3 +88,6 @@ rebuild and restructure is allowed. No deadline: get it right.
   out the legal risk (eThekwini called redflagbeach.com "fraudulent"); Andrew chose public. The site shows its method,
   sources and scores, says plainly it is a trial and not official advice, and points to the city's own results.
 - The site uses open fonts, not the main site's commercial fonts, whose licences may not cover another site.
+- 17 December 2026: the weather cache (data/cache) is also published to the data repository, so the development copy
+  can train Engine v2 on the same weather the server downloaded (Open-Meteo's daily allowance is used up from the
+  development machine). Merge it with `swimrisk archive merge --cache <data repo>/cache`.

@@ -91,3 +91,23 @@ def test_archive_merge_command(tmp_path, monkeypatch):
     (there / "site" / "new.html").write_bytes(b"tampered")
     bad = CliRunner().invoke(cli.app, ["archive", "merge", str(there)])
     assert bad.exit_code == 1
+
+
+def test_archive_merge_into_the_cache(tmp_path, monkeypatch):
+    here, there = tmp_path / "cache", tmp_path / "there"
+    for root in (here, there):
+        root.mkdir()
+    remote = Archive(there, refetchable=True)
+    remote.store(
+        b"{}",
+        "open_meteo/x.json",
+        "open_meteo",
+        url="https://example.org/",
+        retrieved_at=dt.datetime(2027, 1, 1, tzinfo=dt.UTC),
+    )
+    remote.save()
+    Archive(here, refetchable=True).save()
+    monkeypatch.setattr(cli, "CACHE_DIR", here)
+    r = CliRunner().invoke(cli.app, ["archive", "merge", "--cache", str(there)])
+    assert r.exit_code == 0, r.output
+    assert Archive(here, refetchable=True).get("open_meteo/x.json") is not None
