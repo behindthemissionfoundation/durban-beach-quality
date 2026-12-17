@@ -100,7 +100,9 @@
     }
   }
   function makeMap() {
-    const map = L.map("swim-map", { scrollWheelZoom: false });
+    // On phones one finger must scroll the page, not the map: the map moves only after a tap on it.
+    const touch = window.matchMedia("(pointer: coarse)").matches;
+    const map = L.map("swim-map", { scrollWheelZoom: false, dragging: !touch });
     L.tileLayer(TILES, { attribution: TILE_CREDIT, maxZoom: 18 }).addTo(map);
     for (const beach of state.forecast.beaches) {
       const marker = L.marker([beach.lat, beach.lon], { icon: pinIcon(beach), title: beach.name, alt: beach.name, riseOnHover: true })
@@ -113,6 +115,15 @@
     map.on("click", () => map.scrollWheelZoom.enable());
     map.on("zoomend", drawPins);
     map.getContainer().addEventListener("mouseleave", () => map.scrollWheelZoom.disable());
+    if (touch) {
+      const hint = el("div", { class: "swim-maphint", "aria-hidden": "true" }, "Tap the map to move it");
+      map.getContainer().append(hint);
+      map.on("click", () => { map.dragging.enable(); hint.hidden = true; });
+      // Scrolled away from the map: lock it again so the page scrolls freely next time.
+      new IntersectionObserver(([entry]) => {
+        if (entry.intersectionRatio < 0.3 && map.dragging.enabled()) { map.dragging.disable(); hint.hidden = false; }
+      }, { threshold: [0, 0.3] }).observe(map.getContainer());
+    }
     state.map = map;
     fitAll();
     drawPins();

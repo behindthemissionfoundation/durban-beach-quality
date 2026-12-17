@@ -190,3 +190,24 @@
 .swim-ask .swim-link { margin: 0; }
 @keyframes swim-ask-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .swim-ask { animation: none; } }
+
+/* ---------- phones ---------- */
+.swim-maphint {
+  position: absolute; z-index: 1000; left: 50%; bottom: 14px; transform: translateX(-50%); pointer-events: none;
+  background: #000; color: #fff; font-family: var(--f-mono); font-size: .75rem; padding: 6px 10px; white-space: nowrap;
+}
+.swim-maphint[hidden] { display: none; }
+/* The header is see-through at the top; phones colour the strip by the camera from it. Make it blue, like the page. */
+.site-header { --header-bg: var(--color-blue, #3384ff); }
+.site-header.is-stuck, .site-header[data-mobile-toggle-visible=true] { --header-bg: var(--color-white, #fff); }
+.mobile-menu-active .site-header, .mobile-menu-active .site-header.is-stuck { --header-bg: var(--color-black, #000); }
+@media (max-width: 767.98px) {
+  .swim-hero .topper__inner { padding-top: 24px; padding-bottom: 24px; }
+  .swim-hero .topper__top-row { gap: 12px; }
+  .swim-near-wrap { margin-left: 0; width: 100%; }
+  .swim-near-wrap .swim-btn { width: 100%; text-align: center; padding: 14px; font-size: 1rem; }
+  .swim-day { flex: 1 1 0; text-align: center; padding: 10px 6px; }
+  .swim-days { width: 100%; flex-wrap: nowrap; gap: 6px; }
+  .swim-map { height: 52vh; }
+  .swim-panel { padding: 16px; }
+}
