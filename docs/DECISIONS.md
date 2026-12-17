@@ -58,3 +58,11 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Two kinds of weather: "forecast" (what was predicted at the time; used for testing and live use) and "reanalysis"
   (corrected afterwards; used only to train on years before 2022, never as if known on the day).
 - If the free allowance proves too small on the servers, a paid Open-Meteo plan is an option: Claude will ask first.
+
+## Database (decided by Claude, 2026-12-17)
+- PostgreSQL 16. It is a derived copy: `swimrisk db rebuild` refills it from data/raw and data/cache in one
+  transaction, after checking both are complete and unchanged. Nothing in it is edited by hand, so it can always be
+  thrown away and rebuilt, and every number in it traces back to a fingerprinted file (table `build` records which).
+- Its address is only ever read from the environment variable SWIMRISK_DATABASE_URL, never written in a file in git.
+- Table changes go through migrations (Alembic); a test fails if the code and the migrations ever disagree.
+- The database also enforces the key rules itself (for example, a result cannot be public before it was sampled).

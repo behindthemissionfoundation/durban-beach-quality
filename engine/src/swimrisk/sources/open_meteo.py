@@ -245,6 +245,7 @@ def run(
         archive.store(content, chunk.rel, SOURCE, url=url, retrieved_at=now)
         for rel in older:  # replace incomplete copies of this year with the fuller one
             archive.discard(rel)
+        archive.save()  # list each file as soon as it is stored, so an interrupted run leaves nothing unlisted
         stored += 1
         log.info("open_meteo.stored", path=chunk.rel, bytes=len(content))
     archive.save()

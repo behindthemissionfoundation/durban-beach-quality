@@ -12,6 +12,8 @@ import typer
 
 from swimrisk.archive import Archive
 from swimrisk.beaches import register
+from swimrisk.db import build as db_build
+from swimrisk.db import engine as db_engine
 from swimrisk.inputs import inputs
 from swimrisk.settings import CACHE_DIR, load_settings, load_sources
 from swimrisk.sources import open_meteo
@@ -105,3 +107,30 @@ def inputs_fetch(
     if limited:
         typer.echo("Open-Meteo's free allowance is used up for now; run again later to carry on.", err=True)
         raise typer.Exit(code=2)
+
+
+db_app = typer.Typer(help="The database (address in SWIMRISK_DATABASE_URL).", no_args_is_help=True)
+app.add_typer(db_app, name="db")
+
+
+@db_app.command("upgrade")
+def db_upgrade() -> None:
+    """Create or update the database tables."""
+    db_engine.upgrade()
+    typer.echo("Database tables are up to date.")
+
+
+@db_app.command("rebuild")
+def db_rebuild(
+    with_inputs: Annotated[
+        bool, typer.Option(help="Also load weather, ocean and river inputs from data/cache.")
+    ] = True,
+) -> None:
+    """Replace the database's contents with what the archive (and cache) hold now."""
+    cache = Archive(CACHE_DIR, refetchable=True) if with_inputs else None
+    engine = db_engine.connect()
+    try:
+        counts = db_build.rebuild(engine, Archive(), cache, register(), inputs())
+    finally:
+        engine.dispose()
+    typer.echo("Rebuilt: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
