@@ -74,3 +74,7 @@ rebuild and restructure is allowed. No deadline: get it right.
 - HestiaCP, which came installed on server 2 and was never used, is removed by hand (no reinstall is possible). Nothing
   on server 2 needs keeping. Because there is no console, every step must keep SSH reachable.
 - Backups go to the foundation's Google Drive (with rclone), not to a second server.
+- Collected files reach the development copy through a private data repository,
+  **behindthemissionfoundation/durban-beach-quality-data** (created 17 December 2026 at Andrew's request). Server 2
+  pushes new raw files twice a day with a write key for that repository only; Claude merges them with
+  `swimrisk archive merge`. It also serves as an off-site copy until the Google Drive backup is switched on.
