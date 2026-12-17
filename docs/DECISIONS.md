@@ -26,6 +26,12 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Plan for the foundation's own sampling later (citizen science or paid lab): the engine must accept our own results,
   and the costs should be ready for funding proposals.
 
+## Spill data: public sources first, PAIA last (Andrew, 17 December 2026)
+- Build our own record of sewage spills from public reports (news, city statements, social media, community groups,
+  forums, GitHub, open data) and the city's public sewer map. Develop and test the model on it first.
+- PAIA is the last option: it will be used, but only once the model works, we are fully compliant and we know the subject
+  well. Prepare drafts, but do not push for sending them yet.
+
 ## Outreach (draft only: Andrew sends everything himself)
 - Justin Pringle (CWQM): licence, data, private sharing of our findings.
 - eThekwini data request / PAIA.
