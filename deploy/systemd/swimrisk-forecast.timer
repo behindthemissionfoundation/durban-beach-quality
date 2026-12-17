@@ -1,0 +1,12 @@
+# After each collection (06:50 and 18:50 South African time), and just after midnight so "today" moves on.
+[Unit]
+Description=Safe to Swim: make today's forecast three times a day
+
+[Timer]
+OnCalendar=*-*-* 04:55:00 UTC
+OnCalendar=*-*-* 16:55:00 UTC
+OnCalendar=*-*-* 22:05:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

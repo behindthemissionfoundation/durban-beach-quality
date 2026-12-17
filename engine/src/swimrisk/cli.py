@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import re
 from pathlib import Path
 from typing import Annotated
@@ -207,6 +208,13 @@ app.add_typer(evaluate_app, name="evaluate")
 @evaluate_app.command("run")
 def evaluate_run(
     out: Annotated[Path | None, typer.Option(help="Where to write the report.")] = None,
+    site_summary: Annotated[Path, typer.Option(help="Where to write the headline scores for the website.")] = REPO_ROOT
+    / "site"
+    / "data"
+    / "accuracy.json",
+    public_cwqm: Annotated[
+        bool, typer.Option(help="Show CWQM's scores on the website (only with Andrew's yes).")
+    ] = False,
     until: Annotated[str | None, typer.Option(help="Last sample day scored (YYYY-MM-DD); default today.")] = None,
     rounds: Annotated[int | None, typer.Option(help="Bootstrap rounds; default from settings.")] = None,
 ) -> None:
@@ -225,22 +233,21 @@ def evaluate_run(
         *bench.run(days, knowledge, fold_list, leads),
         *cwqm.forecasts(cwqm.load(cwqm.REPLAY_FILES, reg), days, fold_list, settings.thresholds.unsafe_ecoli),
     ]
-    text = evaluation_report.write(
-        forecasts,
-        days,
-        left,
-        fold_list,
-        bench.soon_after_another(days),
-        evaluation_report.Setup(
-            warn_at=settings.decision.warn_above,
-            miss_cost=settings.decision.miss_cost,
-            threshold=settings.thresholds.unsafe_ecoli,
-            rounds=rounds or settings.evaluation.bootstrap_rounds,
-            seed=settings.evaluation.seed,
-            leads=tuple(leads),
-            beach_names={b.id: b.name for b in reg.beach},
-            today=today,
-        ),
+    setup = evaluation_report.Setup(
+        warn_at=settings.decision.warn_above,
+        miss_cost=settings.decision.miss_cost,
+        threshold=settings.thresholds.unsafe_ecoli,
+        rounds=rounds or settings.evaluation.bootstrap_rounds,
+        seed=settings.evaluation.seed,
+        leads=tuple(leads),
+        beach_names={b.id: b.name for b in reg.beach},
+        today=today,
+    )
+    text = evaluation_report.write(forecasts, days, left, fold_list, bench.soon_after_another(days), setup)
+    site_summary.parent.mkdir(parents=True, exist_ok=True)
+    site_summary.write_text(
+        json.dumps(evaluation_report.summary(forecasts, fold_list, setup, with_cwqm=public_cwqm), indent=1),
+        encoding="utf-8",
     )
     target = out or REPO_ROOT / "reports" / f"evaluation-v{model.VERSION}-{today.isoformat()}.md"
     target.parent.mkdir(parents=True, exist_ok=True)

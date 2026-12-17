@@ -1,0 +1,27 @@
+# Web server for swim.behindthemission.co.za (server 2). Caddy gets and renews the HTTPS certificate by itself.
+# The page and its files come from the code; the forecast data from /srv/swimrisk/www/data. No visitor logs are kept.
+swim.behindthemission.co.za {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		Permissions-Policy "geolocation=(), camera=(), microphone=()"
+		-Server
+	}
+
+	handle_path /data/* {
+		root * /srv/swimrisk/www/data
+		header Cache-Control "no-cache"
+		header Access-Control-Allow-Origin "*"
+		file_server
+	}
+
+	handle {
+		root * /opt/swimrisk/app/site
+		header /assets/* Cache-Control "public, max-age=3600"
+		file_server
+	}
+}

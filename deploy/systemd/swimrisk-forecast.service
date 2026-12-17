@@ -1,0 +1,25 @@
+# Rescores the engine and writes today's forecast for the website (swimrisk evaluate run, swimrisk forecast).
+# Started by swimrisk-forecast.timer, after each collection.
+[Unit]
+Description=Safe to Swim: make today's forecast for the website
+Wants=network-online.target
+After=network-online.target swimrisk-collect.service
+
+[Service]
+Type=oneshot
+User=swimrisk
+Group=swimrisk
+WorkingDirectory=/opt/swimrisk/app/engine
+Environment=SWIMRISK_DATA_DIR=/srv/swimrisk/data
+ExecStart=/opt/swimrisk/app/engine/.venv/bin/swimrisk evaluate run --out /srv/swimrisk/www/reports/evaluation.md --site-summary /srv/swimrisk/www/data/accuracy.json
+ExecStart=/opt/swimrisk/app/engine/.venv/bin/swimrisk forecast --out /srv/swimrisk/www/data/forecast.json
+TimeoutStartSec=20min
+# Limits: the job can read the archive and write only the website's data folder.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/swimrisk/www
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

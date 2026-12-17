@@ -213,6 +213,67 @@ sudo systemctl start swimrisk-publish.service; sudo journalctl -u swimrisk-publi
 
 It should say `Published ...` or `Nothing new to publish.`.
 
+## Part 3. The website: swim.behindthemission.co.za
+
+The site is a small set of files from the code (`site/`) plus two data files the server remakes after every
+collection (`/srv/swimrisk/www/data`). Caddy serves it over HTTPS and renews the certificate by itself. It keeps no
+visitor logs, sets no cookies and loads nothing from other sites. Nothing on server 1 or WordPress changes.
+
+### 3a. Point the name at server 2 (Cloudflare)
+
+1. Find server 2's public address. On server 2: `curl -4 -s https://ifconfig.me; echo`
+2. In Cloudflare: **behindthemission.co.za → DNS → Records → Add record**.
+   - Type **A**, Name **swim**, IPv4 address: the number from step 1.
+   - Proxy status: **DNS only (grey cloud)**. This lets Caddy get its certificate. It can be switched to proxied
+     later, with SSL/TLS set to **Full (strict)**.
+   - Save. It usually works within a few minutes. Check from any computer: `nslookup swim.behindthemission.co.za`
+
+### 3b. Update the code on server 2
+
+```bash
+sudo -iu swimrisk bash -c 'cd /opt/swimrisk/app && git pull --ff-only && cd engine && ~/.local/bin/uv sync --frozen --no-dev'
+```
+
+### 3c. Make the first forecast
+
+```bash
+sudo mkdir -p /srv/swimrisk/www/data /srv/swimrisk/www/reports && sudo chown -R swimrisk:swimrisk /srv/swimrisk/www && sudo chmod 755 /srv/swimrisk /srv/swimrisk/www /srv/swimrisk/www/data
+```
+
+```bash
+sudo cp /opt/swimrisk/app/deploy/systemd/swimrisk-forecast.* /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl start swimrisk-forecast.service && ls -l /srv/swimrisk/www/data
+```
+
+It takes about a minute. You should see `accuracy.json` and `forecast.json`. Then switch on the schedule:
+
+```bash
+sudo systemctl enable --now swimrisk-forecast.timer && systemctl list-timers 'swimrisk-*'
+```
+
+### 3d. Install the web server and open the web ports
+
+```bash
+sudo apt update && sudo apt install -y caddy
+```
+
+```bash
+sudo cp /opt/swimrisk/app/deploy/caddy/Caddyfile /etc/caddy/Caddyfile && sudo caddy validate --config /etc/caddy/Caddyfile && sudo ufw allow 80/tcp && sudo ufw allow 443/tcp && sudo systemctl reload caddy
+```
+
+Caddy needs to read the site files. Check it can (both lines should print a file name, not "Permission denied"):
+
+```bash
+sudo -u caddy head -c 0 /opt/swimrisk/app/site/index.html && echo site ok; sudo -u caddy head -c 0 /srv/swimrisk/www/data/forecast.json && echo data ok
+```
+
+If the first says "Permission denied": `sudo chmod 755 /opt/swimrisk /opt/swimrisk/app`
+
+### 3e. Check
+
+Open https://swim.behindthemission.co.za on your phone. The first visit can take up to a minute while the certificate
+is made. If it does not load: `sudo journalctl -u caddy --since "10 min ago" --no-pager | tail -30` and paste it to
+Claude.
+
 ## Updating the code later
 
 When Claude says there is an update:
@@ -228,6 +289,5 @@ Collected files live in `/srv/swimrisk/data`, apart from the code, so updates ne
 - **Part 2. Backups:** a nightly copy of `/srv/swimrisk/data` to the foundation's Google Drive (rclone), once the
   server and engine are fully set up (Andrew, 17 December 2026). Until then, the data repository holds an off-site copy
   of the raw files.
-- **Part 3. Database and website:** PostgreSQL, the private website behind HTTPS (Caddy), and a login so only you and
-  reviewers see it.
+- **Database:** PostgreSQL on the server, when the API needs more than the daily files.
 - **Part 4. Monitoring:** an email to you when a job fails.

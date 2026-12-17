@@ -241,3 +241,38 @@ def write(
             )
         lines.append(f"| {fold.name} | {n} | {bad} | " + " | ".join(cells) + " |")
     return "\n".join(lines) + "\n"
+
+
+def _brief(s: Scores) -> dict[str, float | int | None]:
+    return {
+        "beach_days": s.n,
+        "unsafe": s.unsafe,
+        "penalty": round(s.penalty, 3),
+        "caught": None if s.sensitivity is None else round(s.sensitivity, 3),
+        "false_alarm_rate": None if s.specificity is None else round(1 - s.specificity, 3),
+    }
+
+
+def summary(
+    forecasts: Sequence[Forecast], fold_list: Sequence[Fold], setup: Setup, *, with_cwqm: bool = False
+) -> dict[str, object]:
+    """The headline scores at lead 0, for the website's "how accurate" section.
+
+    CWQM's scores are left out unless ``with_cwqm``: naming another forecast in public is Andrew's decision.
+    """
+
+    def scores(rows: dict[str, list[Forecast]]) -> dict[str, dict[str, float | int | None]]:
+        return {
+            name: _brief(measures.score([f.chance for f in r], [f.unsafe for f in r], setup.warn_at, setup.miss_cost))
+            for name, r in rows.items()
+        }
+
+    covered = {(f.beach_id, f.day) for f in forecasts if f.forecaster == CWQM}
+    return {
+        "protocol": PROTOCOL,
+        "made": setup.today.isoformat(),
+        "period": [fold_list[0].start.isoformat(), fold_list[-1].end.isoformat()],
+        "miss_cost": setup.miss_cost,
+        "all_beaches": scores(_rows([f for f in forecasts if f.forecaster != CWQM], 0, None)),
+        **({"where_cwqm_runs": scores(_rows(forecasts, 0, covered))} if covered and with_cwqm else {}),
+    }

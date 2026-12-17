@@ -255,7 +255,21 @@ def test_evaluate_command(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "gather", lambda *_: ([], Counter()))
     monkeypatch.setattr(cli.bench, "targets", lambda *_: (days, Counter()))
     out = tmp_path / "y.md"
-    r = CliRunner().invoke(cli.app, ["evaluate", "run", "--out", str(out), "--until", "2024-02-20", "--rounds", "20"])
+    r = CliRunner().invoke(
+        cli.app,
+        [
+            "evaluate",
+            "run",
+            "--out",
+            str(out),
+            "--site-summary",
+            str(tmp_path / "a.json"),
+            "--until",
+            "2024-02-20",
+            "--rounds",
+            "20",
+        ],
+    )
     assert r.exit_code == 0, r.output
     assert "## Lead 3 (3 days ahead)" in out.read_text()
 

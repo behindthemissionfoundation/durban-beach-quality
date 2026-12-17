@@ -22,3 +22,5 @@ node_modules/
 data/raw/*.tmp
 # Re-fetchable inputs (weather, ocean, rivers): kept on the servers, not in git (docs/DECISIONS.md)
 data/cache/
+# Made by swimrisk forecast and evaluate run; on the server they live in /srv/swimrisk/www/data
+site/data/
