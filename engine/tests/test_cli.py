@@ -1,3 +1,5 @@
+import datetime as dt
+
 import httpx
 from typer.testing import CliRunner
 
@@ -66,3 +68,26 @@ def test_inputs_fetch(tmp_path, monkeypatch):
 def test_inputs_fetch_rejects_unknown_dataset():
     r = runner.invoke(cli.app, ["inputs", "fetch", "--dataset", "nope"])
     assert r.exit_code != 0
+
+
+def test_archive_merge_command(tmp_path, monkeypatch):
+    here, there = tmp_path / "here", tmp_path / "there"
+    for root, files in ((here, {}), (there, {"site/new.html": b"new"})):
+        root.mkdir()
+        archive = Archive(root)
+        for rel, content in files.items():
+            archive.store(
+                content,
+                rel,
+                "city_site",
+                url="https://example.org/",
+                retrieved_at=dt.datetime(2027, 1, 1, tzinfo=dt.UTC),
+            )
+        archive.save()
+    monkeypatch.setattr(cli, "Archive", lambda root=here: Archive(root))
+    ok = CliRunner().invoke(cli.app, ["archive", "merge", str(there)])
+    assert ok.exit_code == 0, ok.output
+    assert "Added site/new.html" in ok.output
+    (there / "site" / "new.html").write_bytes(b"tampered")
+    bad = CliRunner().invoke(cli.app, ["archive", "merge", str(there)])
+    assert bad.exit_code == 1

@@ -77,3 +77,34 @@ def test_duplicate_manifest_lines_stop_everything(tmp_path):
     (tmp_path / "MANIFEST.jsonl").write_text(f"{line}\n{line}\n")
     with pytest.raises(ArchiveError):
         Archive(tmp_path)
+
+
+def _archive_with(root, files):
+    archive = Archive(root)
+    for rel, content in files.items():
+        archive.store(
+            content, rel, "city_site", url="https://example.org/", retrieved_at=dt.datetime(2027, 1, 1, tzinfo=dt.UTC)
+        )
+    archive.save()
+    return archive
+
+
+def test_merge_copies_only_what_is_missing(tmp_path):
+    here = _archive_with(tmp_path / "here", {"site/a.html": b"a"})
+    there = _archive_with(tmp_path / "there", {"site/a.html": b"a", "site/b.html": b"b", "pdf/c.pdf": b"%PDF c"})
+    assert here.merge_from(there) == ["pdf/c.pdf", "site/b.html"]
+    reopened = Archive(tmp_path / "here")
+    assert reopened.verify() == []
+    assert reopened.get("site/b.html") == there.get("site/b.html")
+    assert reopened.merge_from(there) == []
+
+
+def test_merge_refuses_differences_and_unsound_archives(tmp_path):
+    here = _archive_with(tmp_path / "here", {"site/a.html": b"a"})
+    there = _archive_with(tmp_path / "there", {"site/a.html": b"changed"})
+    with pytest.raises(ArchiveError, match="differ"):
+        here.merge_from(there)
+    (tmp_path / "there" / "site" / "extra.html").write_bytes(b"unlisted")
+    with pytest.raises(ArchiveError, match="problems"):
+        here.merge_from(Archive(tmp_path / "there"))
+    assert not (tmp_path / "here" / "site" / "extra.html").exists()

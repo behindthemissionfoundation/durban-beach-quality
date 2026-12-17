@@ -1,0 +1,12 @@
+# Half an hour after each collection: 07:05 and 19:05 South African time (05:05 and 17:05 UTC).
+[Unit]
+Description=Safe to Swim: publish collected files twice a day
+
+[Timer]
+OnCalendar=*-*-* 05:05:00 UTC
+OnCalendar=*-*-* 17:05:00 UTC
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,21 @@
+# Sends newly collected files to the private data repository (deploy/publish-data.sh).
+[Unit]
+Description=Safe to Swim: publish collected files to the data repository
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=swimrisk
+Group=swimrisk
+Environment=SWIMRISK_DATA_DIR=/srv/swimrisk/data
+ExecStart=/opt/swimrisk/app/deploy/publish-data.sh
+TimeoutStartSec=30min
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/swimrisk/data
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

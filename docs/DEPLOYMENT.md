@@ -150,6 +150,69 @@ Claude both outputs** the first time.
 If the city changes its website, the collector does not guess. It stores nothing for that part and records a
 `Problem:` line. The job then shows as failed in `systemctl --failed`. Send Claude that line.
 
+## Sending collected files to the development copy
+
+The server sends new raw files twice a day to a private data repository,
+**behindthemissionfoundation/durban-beach-quality-data**. Claude then merges them into the development copy with
+`swimrisk archive merge`. The data repository is also an off-site copy of everything collected.
+
+The server's key for the data repository can write to that repository only. It cannot change the code, and the
+code key stays read-only.
+
+**A. A second key, for writing data** (as `btmf`):
+
+```bash
+sudo -u swimrisk ssh-keygen -t ed25519 -N "" -f /home/swimrisk/.ssh/id_data -C "server2-data-write"
+```
+
+```bash
+sudo cat /home/swimrisk/.ssh/id_data.pub
+```
+
+On GitHub, open **durban-beach-quality-data** (not the code repository), then **Settings → Deploy keys → Add deploy
+key**:
+
+- Title: `server2 data write`.
+- Paste the line.
+- **Tick "Allow write access"**.
+- Click **Add key**.
+
+**B. Get the latest code, then turn the data folder into a copy of the data repository:**
+
+```bash
+sudo -iu swimrisk
+```
+
+```bash
+cd /opt/swimrisk/app && git pull --ff-only && cd engine && ~/.local/bin/uv sync --frozen --no-dev
+```
+
+```bash
+cd /srv/swimrisk/data && git init -b main && git config user.name "server2 collector" && git config user.email "collector@server2.invalid" && git config core.sshCommand "ssh -i /home/swimrisk/.ssh/id_data -o IdentitiesOnly=yes"
+```
+
+```bash
+printf 'cache/\n' > .gitignore && git add .gitignore raw && git commit -qm "Start: archive as copied from the code repository" && git remote add origin git@github.com:behindthemissionfoundation/durban-beach-quality-data.git && git push -u origin main
+```
+
+The first push sends about 360 MB, which takes a few minutes. Then leave the `swimrisk` account:
+
+```bash
+exit
+```
+
+**C. Switch on the twice-daily publishing:**
+
+```bash
+sudo cp /opt/swimrisk/app/deploy/systemd/swimrisk-publish.* /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now swimrisk-publish.timer
+```
+
+```bash
+sudo systemctl start swimrisk-publish.service; sudo journalctl -u swimrisk-publish --no-pager | tail -5
+```
+
+It should say `Published ...` or `Nothing new to publish.`.
+
 ## Updating the code later
 
 When Claude says there is an update:
@@ -162,9 +225,9 @@ Collected files live in `/srv/swimrisk/data`, apart from the code, so updates ne
 
 ## Still to come
 
-- **Part 2. Backups:** every night, rclone copies `/srv/swimrisk/data` to a folder in the foundation's Google Drive.
-  Raw files never change, so this is a simple copy. Collected files also need to reach the project's development copy: the options are a private data repository
-  the server pushes to, or a nightly copy we fetch. Claude will ask before setting up either.
+- **Part 2. Backups:** a nightly copy of `/srv/swimrisk/data` to the foundation's Google Drive (rclone), once the
+  server and engine are fully set up (Andrew, 17 December 2026). Until then, the data repository holds an off-site copy
+  of the raw files.
 - **Part 3. Database and website:** PostgreSQL, the private website behind HTTPS (Caddy), and a login so only you and
   reviewers see it.
 - **Part 4. Monitoring:** an email to you when a job fails.

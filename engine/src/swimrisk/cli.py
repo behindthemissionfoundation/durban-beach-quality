@@ -12,7 +12,7 @@ import structlog
 import typer
 
 from swimrisk import collect, quality
-from swimrisk.archive import Archive
+from swimrisk.archive import Archive, ArchiveError
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
 from swimrisk.db import engine as db_engine
@@ -47,6 +47,23 @@ def archive_verify() -> None:
     if problems:
         raise typer.Exit(code=1)
     typer.echo("Archive OK.")
+
+
+@archive_app.command("merge")
+def archive_merge(
+    source: Annotated[
+        Path, typer.Argument(help="Another archive folder, e.g. a checkout of the data repository's raw/.")
+    ],
+) -> None:
+    """Copy in the files another archive holds and this one lacks (e.g. what the server collected)."""
+    try:
+        added = Archive().merge_from(Archive(source.resolve()))
+    except ArchiveError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(code=1) from exc
+    for rel in added:
+        typer.echo(f"Added {rel}")
+    typer.echo(f"{len(added)} file(s) added.")
 
 
 def _guess_source(rel: str) -> tuple[str, str | None, dt.datetime | None]:

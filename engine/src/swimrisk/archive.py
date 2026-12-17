@@ -179,6 +179,32 @@ class Archive:
             raise ArchiveError(f"not listed: {rel}")
         self._abs(rel).unlink(missing_ok=True)
 
+    def merge_from(self, other: Archive) -> list[str]:
+        """Copy in every file the other archive lists and this one lacks, with its entry. Returns the paths added.
+
+        Used to bring the server's collected files into the development copy. Both archives must be sound, and a path
+        both list must hold the same bytes in both: raw files never change, so a difference is an error, never a merge.
+        """
+        for archive in (self, other):
+            if problems := archive.verify():
+                raise ArchiveError(f"archive at {archive.root} has problems, e.g. {problems[0]}")
+        clashes = [e.path for e in other.entries if (mine := self.get(e.path)) and mine.sha256 != e.sha256]
+        if clashes:
+            raise ArchiveError(f"{len(clashes)} file(s) differ between the archives, e.g. {clashes[0]}")
+        added: list[str] = []
+        for entry in other.entries:
+            if self.get(entry.path) is not None:
+                continue
+            content = other._abs(entry.path).read_bytes()
+            path = self._abs(entry.path)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("xb") as f:  # never overwrite a file that is on disk but not listed
+                f.write(content)
+            self._entries[entry.path] = entry
+            added.append(entry.path)
+        self.save()
+        return added
+
     def files_on_disk(self) -> Iterable[str]:
         """Every regular file under the archive folder except the manifest, as relative paths."""
         for p in sorted(self.root.rglob("*")):
