@@ -13,3 +13,9 @@ What to do (about 5 minutes of your time, the download takes about 10):
 
 The scripts only read public archive pages, one at a time with a pause between them. Running them twice is safe:
 files already downloaded are skipped. Claude checks every file before it goes into the project.
+
+## If the zip is too big to upload (limit 30 MB)
+
+Put `split.sh` (Mac/Linux) or `split.ps1` (Windows) in the same folder as `wayback_downloads`, then run
+`sh split.sh` or `powershell -ExecutionPolicy Bypass -File split.ps1`. It makes `wayback_part1.zip`,
+`wayback_part2.zip` and so on, each under 25 MB. Upload all of them. Nothing is downloaded again.
