@@ -1,0 +1,2269 @@
+file,beach_name,indicator,sample_date,printed
+live_20261217.html,Beachwood,ecoli,2026-12-09,703
+live_20261217.html,Beachwood,enterococcus,2026-12-08,161
+live_20261217.html,Umhlanga Rocks Bronze,ecoli,2026-11-30,120
+live_20261217.html,Umhlanga Rocks Bronze,enterococcus,2026-11-24,20
+live_20261217.html,Glenashley,ecoli,2026-12-09,1010
+live_20261217.html,Glenashley,enterococcus,2026-12-08,63
+live_20261217.html,La Mercy,ecoli,2026-12-08,10
+live_20261217.html,La Mercy,enterococcus,2026-12-08,10
+live_20261217.html,Umdloti Main,ecoli,2026-11-30,75
+live_20261217.html,Umdloti Main,enterococcus,2026-11-24,121
+live_20261217.html,Umdloti South,ecoli,2026-12-08,10
+live_20261217.html,Umdloti South,enterococcus,2026-12-08,10
+live_20261217.html,Umdloti Tidal Area,ecoli,2026-12-08,10
+live_20261217.html,Umdloti Tidal Area,enterococcus,2026-12-08,31
+live_20261217.html,Umhlanga Rocks Grannys Pool,ecoli,2026-12-08,20
+live_20261217.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-12-08,10
+live_20261217.html,Umhlanga Rocks Lighthouse,ecoli,2026-12-08,41
+live_20261217.html,Umhlanga Rocks Lighthouse,enterococcus,2026-12-08,10
+live_20261217.html,Umhlanga Rocks Main,ecoli,2026-11-30,187
+live_20261217.html,Umhlanga Rocks Main,enterococcus,2026-11-24,20
+live_20261217.html,Virginia,ecoli,2026-12-08,373
+live_20261217.html,Virginia,enterococcus,2026-12-08,41
+live_20261217.html,Westbrook,ecoli,2026-11-30,10
+live_20261217.html,Westbrook,enterococcus,2026-11-24,10
+live_20261217.html,Amanzimtoti Main,ecoli,2026-11-30,201
+live_20261217.html,Amanzimtoti Main,enterococcus,2026-11-25,62
+live_20261217.html,Amanzimtoti Pipeline,ecoli,2026-11-30,85
+live_20261217.html,Amanzimtoti Pipeline,enterococcus,2026-11-25,41
+live_20261217.html,Dakota (Umbogintwini),ecoli,2026-12-10,4611
+live_20261217.html,Dakota (Umbogintwini),enterococcus,2026-12-10,789
+live_20261217.html,Isipingo,ecoli,2026-12-10,393
+live_20261217.html,Isipingo,enterococcus,2026-12-10,86
+live_20261217.html,Karridene,ecoli,2026-12-08,10
+live_20261217.html,Karridene,enterococcus,2026-12-08,10
+live_20261217.html,Reunion,ecoli,2026-11-30,820
+live_20261217.html,Reunion,enterococcus,2026-11-25,98
+live_20261217.html,Umgababa,ecoli,2026-11-30,20
+live_20261217.html,Umgababa,enterococcus,2026-11-25,10
+live_20261217.html,Umkomaas,ecoli,2026-12-08,122
+live_20261217.html,Umkomaas,enterococcus,2026-12-08,84
+live_20261217.html,Warner,ecoli,2026-12-08,327
+live_20261217.html,Warner,enterococcus,2026-12-08,31
+live_20261217.html,Winklespruit Beach,ecoli,2026-11-30,216
+live_20261217.html,Winklespruit Beach,enterococcus,2026-11-25,10
+live_20261217.html,Ansteys,ecoli,2026-11-30,743
+live_20261217.html,Ansteys,enterococcus,2026-11-25,299
+live_20261217.html,Ansteys (Right side of pools),ecoli,2026-12-09,187
+live_20261217.html,Ansteys (Right side of pools),enterococcus,2026-12-08,8164
+live_20261217.html,Brighton,ecoli,2026-11-30,10
+live_20261217.html,Brighton,enterococcus,2026-11-25,10
+live_20261217.html,Garvies,ecoli,2026-12-10,520
+live_20261217.html,Garvies,enterococcus,2026-12-10,85
+live_20261217.html,Treasure,ecoli,2026-12-10,243
+live_20261217.html,Treasure,enterococcus,2026-12-10,20
+live_20261217.html,Umlaas,ecoli,2026-12-10,24196
+live_20261217.html,Umlaas,enterococcus,2026-12-10,14136
+live_20261217.html,Addington,ecoli,2026-11-30,75
+live_20261217.html,Addington,enterococcus,2026-11-23,85
+live_20261217.html,Battery,ecoli,2026-11-30,160
+live_20261217.html,Battery,enterococcus,2026-11-23,62
+live_20261217.html,Bay Of Plenty,ecoli,2026-11-30,86
+live_20261217.html,Bay Of Plenty,enterococcus,2026-11-23,31
+live_20261217.html,Blue Lagoon - Umgeni,ecoli,2026-12-07,52
+live_20261217.html,Blue Lagoon - Umgeni,enterococcus,2026-12-07,10
+live_20261217.html,Country Club,ecoli,2026-11-30,161
+live_20261217.html,Country Club,enterococcus,2026-11-23,1039
+live_20261217.html,Dunes - Suncoast,ecoli,2026-12-07,144
+live_20261217.html,Dunes - Suncoast,enterococcus,2026-12-07,41
+live_20261217.html,Laguna,ecoli,2026-11-30,10
+live_20261217.html,Laguna,enterococcus,2026-11-23,933
+live_20261217.html,North,ecoli,2026-11-30,86
+live_20261217.html,North,enterococcus,2026-11-23,10
+live_20261217.html,South,ecoli,2026-12-01,187
+live_20261217.html,South,enterococcus,2026-11-23,86
+live_20261217.html,Thekwini,ecoli,2026-11-30,85
+live_20261217.html,Thekwini,enterococcus,2026-11-23,816
+live_20261217.html,Vetches,ecoli,2026-11-30,10
+live_20261217.html,Vetches,enterococcus,2026-11-23,10
+live_20261217.html,Wedge,ecoli,2026-11-30,313
+live_20261217.html,Wedge,enterococcus,2026-11-23,31
+live_20261217.html,UShaka,ecoli,2026-11-30,10
+live_20261217.html,UShaka,enterococcus,2026-11-23,10
+live_20261217.html,Casuerina(Tongaat),ecoli,2026-12-08,20
+live_20261217.html,Casuerina(Tongaat),enterococcus,2026-12-08,10
+wayback_20220605083153.html,Beachwood,ecoli,2021-12-24,197
+wayback_20220605083153.html,Beachwood,enterococcus,2022-05-23,1300
+wayback_20220605083153.html,Umhlanga Rocks Bronze,ecoli,2021-12-24,20
+wayback_20220605083153.html,Umhlanga Rocks Bronze,enterococcus,2022-05-23,1553
+wayback_20220605083153.html,Glenashley,ecoli,2021-12-24,75
+wayback_20220605083153.html,Glenashley,enterococcus,2022-05-23,980
+wayback_20220605083153.html,La Mercy,ecoli,2021-12-24,20
+wayback_20220605083153.html,La Mercy,enterococcus,2022-05-23,250
+wayback_20220605083153.html,Umdloti Main,ecoli,2021-12-24,31
+wayback_20220605083153.html,Umdloti Main,enterococcus,2022-05-23,387
+wayback_20220605083153.html,Umdloti South,ecoli,2021-12-24,30
+wayback_20220605083153.html,Umdloti South,enterococcus,2022-05-23,687
+wayback_20220605083153.html,Umdloti Tidal Area,ecoli,2021-12-24,10
+wayback_20220605083153.html,Umdloti Tidal Area,enterococcus,2022-05-23,866
+wayback_20220605083153.html,Umhlanga Rocks Grannys Pool,ecoli,2021-12-24,145
+wayback_20220605083153.html,Umhlanga Rocks Grannys Pool,enterococcus,2022-05-23,1733
+wayback_20220605083153.html,Umhlanga Rocks Lighthouse,ecoli,2021-12-24,41
+wayback_20220605083153.html,Umhlanga Rocks Lighthouse,enterococcus,2022-05-23,1046
+wayback_20220605083153.html,Umhlanga Rocks Main,ecoli,2021-12-24,31
+wayback_20220605083153.html,Umhlanga Rocks Main,enterococcus,2022-05-23,1553
+wayback_20220605083153.html,Virginia,ecoli,2021-12-24,389
+wayback_20220605083153.html,Virginia,enterococcus,2022-05-23,1120
+wayback_20220605083153.html,Westbrook,ecoli,2021-12-24,10
+wayback_20220605083153.html,Westbrook,enterococcus,2022-05-23,866
+wayback_20220605083153.html,Amanzimtoti Main,ecoli,2022-01-13,241
+wayback_20220605083153.html,Amanzimtoti Main,enterococcus,2022-05-23,1467
+wayback_20220605083153.html,Amanzimtoti Pipeline,ecoli,2022-01-13,183
+wayback_20220605083153.html,Amanzimtoti Pipeline,enterococcus,2022-05-23,4884
+wayback_20220605083153.html,Dakota (Umbogintwini),ecoli,2021-12-24,98
+wayback_20220605083153.html,Dakota (Umbogintwini),enterococcus,2022-05-23,1414
+wayback_20220605083153.html,Isipingo,ecoli,2021-12-24,880
+wayback_20220605083153.html,Isipingo,enterococcus,2022-05-23,1986
+wayback_20220605083153.html,Karridene,ecoli,2022-01-13,20
+wayback_20220605083153.html,Karridene,enterococcus,2022-05-23,3448
+wayback_20220605083153.html,Reunion,ecoli,2021-12-24,650
+wayback_20220605083153.html,Reunion,enterococcus,2022-05-23,816
+wayback_20220605083153.html,Umgababa,ecoli,2022-01-13,10
+wayback_20220605083153.html,Umgababa,enterococcus,2022-05-23,2909
+wayback_20220605083153.html,Umkomaas,ecoli,2022-01-13,144
+wayback_20220605083153.html,Umkomaas,enterococcus,2022-05-23,1336
+wayback_20220605083153.html,Warner,ecoli,2022-01-13,882
+wayback_20220605083153.html,Warner,enterococcus,2022-05-23,1483
+wayback_20220605083153.html,Winklespruit Beach,ecoli,2022-01-13,275
+wayback_20220605083153.html,Winklespruit Beach,enterococcus,2022-05-23,24196
+wayback_20220605083153.html,Ansteys,ecoli,2021-12-24,20
+wayback_20220605083153.html,Ansteys,enterococcus,2022-05-23,292
+wayback_20220605083153.html,Ansteys (Right side of pools),ecoli,2021-12-24,3448
+wayback_20220605083153.html,Ansteys (Right side of pools),enterococcus,2022-05-23,2987
+wayback_20220605083153.html,Brighton,ecoli,2021-12-24,41
+wayback_20220605083153.html,Brighton,enterococcus,2022-05-23,1120
+wayback_20220605083153.html,Garvies,ecoli,2021-12-24,10
+wayback_20220605083153.html,Garvies,enterococcus,2022-05-23,397
+wayback_20220605083153.html,Treasure,ecoli,2021-12-24,10
+wayback_20220605083153.html,Treasure,enterococcus,2022-05-23,331
+wayback_20220605083153.html,Umlaas,ecoli,2021-12-24,10
+wayback_20220605083153.html,Umlaas,enterococcus,2022-05-23,1733
+wayback_20220605083153.html,Addington,ecoli,2022-02-17,20
+wayback_20220605083153.html,Addington,enterococcus,2022-06-02,1793
+wayback_20220605083153.html,Battery,ecoli,2022-02-24,1211
+wayback_20220605083153.html,Battery,enterococcus,2022-06-02,1733
+wayback_20220605083153.html,Bay Of Plenty,ecoli,2022-02-17,52
+wayback_20220605083153.html,Bay Of Plenty,enterococcus,2022-06-02,3255
+wayback_20220605083153.html,Blue Lagoon - Umgeni,ecoli,2022-02-17,345
+wayback_20220605083153.html,Blue Lagoon - Umgeni,enterococcus,2022-06-02,1993
+wayback_20220605083153.html,Country Club,ecoli,2022-02-24,288
+wayback_20220605083153.html,Country Club,enterococcus,2022-06-02,833
+wayback_20220605083153.html,Dunes - Suncoast,ecoli,2022-02-24,1396
+wayback_20220605083153.html,Dunes - Suncoast,enterococcus,2022-06-02,1414
+wayback_20220605083153.html,Laguna,ecoli,2022-02-17,546
+wayback_20220605083153.html,Laguna,enterococcus,2022-06-02,1274
+wayback_20220605083153.html,North,ecoli,2022-02-17,85
+wayback_20220605083153.html,North,enterococcus,2022-06-02,3088
+wayback_20220605083153.html,South,ecoli,2022-02-17,121
+wayback_20220605083153.html,South,enterococcus,2022-06-02,4360
+wayback_20220605083153.html,Thekwini,ecoli,2022-02-24,345
+wayback_20220605083153.html,Thekwini,enterococcus,2022-06-02,6488
+wayback_20220605083153.html,Vetches,ecoli,2022-02-17,148
+wayback_20220605083153.html,Vetches,enterococcus,2022-06-02,1658
+wayback_20220605083153.html,Wedge,ecoli,2022-02-24,41
+wayback_20220605083153.html,Wedge,enterococcus,2022-06-02,2382
+wayback_20220605083153.html,UShaka,ecoli,2022-02-17,52
+wayback_20220605083153.html,UShaka,enterococcus,2022-06-02,1935
+wayback_20220605083153.html,Casuerina(Tongaat),ecoli,2021-12-24,63
+wayback_20220605083153.html,Casuerina(Tongaat),enterococcus,2022-05-23,479
+wayback_20230419152825.html,Beachwood,ecoli,2023-04-12,259
+wayback_20230419152825.html,Beachwood,enterococcus,2023-04-06,1
+wayback_20230419152825.html,Umhlanga Rocks Bronze,ecoli,2023-04-12,216
+wayback_20230419152825.html,Umhlanga Rocks Bronze,enterococcus,2023-04-06,1
+wayback_20230419152825.html,Glenashley,ecoli,2023-04-12,691
+wayback_20230419152825.html,Glenashley,enterococcus,2023-04-06,10
+wayback_20230419152825.html,La Mercy,ecoli,2023-04-12,52
+wayback_20230419152825.html,La Mercy,enterococcus,2023-04-06,10
+wayback_20230419152825.html,Umdloti Main,ecoli,2023-04-12,132
+wayback_20230419152825.html,Umdloti Main,enterococcus,2023-04-06,1
+wayback_20230419152825.html,Umdloti South,ecoli,2023-04-12,86
+wayback_20230419152825.html,Umdloti South,enterococcus,2023-04-06,1
+wayback_20230419152825.html,Umdloti Tidal Area,ecoli,2023-04-12,122
+wayback_20230419152825.html,Umdloti Tidal Area,enterococcus,2023-04-06,121
+wayback_20230419152825.html,Umhlanga Rocks Grannys Pool,ecoli,2023-04-12,657
+wayback_20230419152825.html,Umhlanga Rocks Grannys Pool,enterococcus,2023-04-06,84
+wayback_20230419152825.html,Umhlanga Rocks Lighthouse,ecoli,2023-04-12,63
+wayback_20230419152825.html,Umhlanga Rocks Lighthouse,enterococcus,2023-04-06,1
+wayback_20230419152825.html,Umhlanga Rocks Main,ecoli,2023-04-12,315
+wayback_20230419152825.html,Umhlanga Rocks Main,enterococcus,2023-04-06,74
+wayback_20230419152825.html,Virginia,ecoli,2023-04-12,520
+wayback_20230419152825.html,Virginia,enterococcus,2023-04-06,20
+wayback_20230419152825.html,Westbrook,ecoli,2023-04-12,3130
+wayback_20230419152825.html,Westbrook,enterococcus,2023-04-06,10
+wayback_20230419152825.html,Amanzimtoti Main,ecoli,2023-04-11,801
+wayback_20230419152825.html,Amanzimtoti Main,enterococcus,2023-04-03,1296
+wayback_20230419152825.html,Amanzimtoti Pipeline,ecoli,2023-04-11,1223
+wayback_20230419152825.html,Amanzimtoti Pipeline,enterococcus,2023-04-03,689
+wayback_20230419152825.html,Dakota (Umbogintwini),ecoli,2023-04-13,404
+wayback_20230419152825.html,Dakota (Umbogintwini),enterococcus,2023-04-05,1
+wayback_20230419152825.html,Isipingo,ecoli,2023-04-13,1616
+wayback_20230419152825.html,Isipingo,enterococcus,2023-04-05,369
+wayback_20230419152825.html,Karridene,ecoli,2023-04-11,613
+wayback_20230419152825.html,Karridene,enterococcus,2023-04-03,86
+wayback_20230419152825.html,Reunion,ecoli,2023-04-13,4352
+wayback_20230419152825.html,Reunion,enterococcus,2023-04-05,15531
+wayback_20230419152825.html,Umgababa,ecoli,2023-04-11,20
+wayback_20230419152825.html,Umgababa,enterococcus,2023-04-03,20
+wayback_20230419152825.html,Umkomaas,ecoli,2023-04-11,97
+wayback_20230419152825.html,Umkomaas,enterococcus,2023-04-03,160
+wayback_20230419152825.html,Warner,ecoli,2023-04-11,545
+wayback_20230419152825.html,Warner,enterococcus,2023-04-03,364
+wayback_20230419152825.html,Winklespruit Beach,ecoli,2023-04-11,24196
+wayback_20230419152825.html,Winklespruit Beach,enterococcus,2023-04-03,1467
+wayback_20230419152825.html,Ansteys,ecoli,2023-04-13,2755
+wayback_20230419152825.html,Ansteys,enterococcus,2023-04-05,609
+wayback_20230419152825.html,Ansteys (Right side of pools),ecoli,2023-04-13,132
+wayback_20230419152825.html,Ansteys (Right side of pools),enterococcus,2023-04-05,1
+wayback_20230419152825.html,Brighton,ecoli,2023-04-13,350
+wayback_20230419152825.html,Brighton,enterococcus,2023-04-05,1
+wayback_20230419152825.html,Garvies,ecoli,2023-04-13,571
+wayback_20230419152825.html,Garvies,enterococcus,2023-04-05,10
+wayback_20230419152825.html,Treasure,ecoli,2023-04-13,703
+wayback_20230419152825.html,Treasure,enterococcus,2023-04-05,30
+wayback_20230419152825.html,Umlaas,ecoli,2023-04-13,1850
+wayback_20230419152825.html,Umlaas,enterococcus,2023-04-05,1259
+wayback_20230419152825.html,Addington,ecoli,2023-04-11,52
+wayback_20230419152825.html,Addington,enterococcus,2023-04-04,41
+wayback_20230419152825.html,Battery,ecoli,2023-04-11,183
+wayback_20230419152825.html,Battery,enterococcus,2023-04-04,295
+wayback_20230419152825.html,Bay Of Plenty,ecoli,2023-04-11,241
+wayback_20230419152825.html,Bay Of Plenty,enterococcus,2023-04-04,52
+wayback_20230419152825.html,Blue Lagoon - Umgeni,ecoli,2023-04-11,121
+wayback_20230419152825.html,Blue Lagoon - Umgeni,enterococcus,2023-04-04,203
+wayback_20230419152825.html,Country Club,ecoli,2023-04-11,121
+wayback_20230419152825.html,Country Club,enterococcus,2023-04-04,235
+wayback_20230419152825.html,Dunes - Suncoast,ecoli,2023-04-11,109
+wayback_20230419152825.html,Dunes - Suncoast,enterococcus,2023-04-04,213
+wayback_20230419152825.html,Laguna,ecoli,2023-04-11,63
+wayback_20230419152825.html,Laguna,enterococcus,2023-04-04,185
+wayback_20230419152825.html,North,ecoli,2023-04-11,228
+wayback_20230419152825.html,North,enterococcus,2023-04-04,41
+wayback_20230419152825.html,South,ecoli,2023-04-11,146
+wayback_20230419152825.html,South,enterococcus,2023-04-04,41
+wayback_20230419152825.html,Thekwini,ecoli,2023-04-11,148
+wayback_20230419152825.html,Thekwini,enterococcus,2023-04-04,311
+wayback_20230419152825.html,Vetches,ecoli,2023-04-11,30
+wayback_20230419152825.html,Vetches,enterococcus,2023-04-04,31
+wayback_20230419152825.html,Wedge,ecoli,2023-04-11,189
+wayback_20230419152825.html,Wedge,enterococcus,2023-04-04,10
+wayback_20230419152825.html,UShaka,ecoli,2023-04-11,10
+wayback_20230419152825.html,UShaka,enterococcus,2023-04-04,10
+wayback_20230419152825.html,Casuerina(Tongaat),ecoli,2023-04-12,109
+wayback_20230419152825.html,Casuerina(Tongaat),enterococcus,2023-04-06,10
+wayback_20230616173934.html,Beachwood,ecoli,2023-06-11,3873
+wayback_20230616173934.html,Beachwood,enterococcus,2023-05-18,708
+wayback_20230616173934.html,Umhlanga Rocks Bronze,ecoli,2023-06-09,301
+wayback_20230616173934.html,Umhlanga Rocks Bronze,enterococcus,2023-05-18,84
+wayback_20230616173934.html,Glenashley,ecoli,2023-06-09,97
+wayback_20230616173934.html,Glenashley,enterococcus,2023-05-18,20
+wayback_20230616173934.html,La Mercy,ecoli,2023-06-02,10
+wayback_20230616173934.html,La Mercy,enterococcus,2023-05-18,1
+wayback_20230616173934.html,Umdloti Main,ecoli,2023-06-02,465
+wayback_20230616173934.html,Umdloti Main,enterococcus,2023-05-18,1
+wayback_20230616173934.html,Umdloti South,ecoli,2023-06-02,31
+wayback_20230616173934.html,Umdloti South,enterococcus,2023-05-18,1
+wayback_20230616173934.html,Umdloti Tidal Area,ecoli,2023-06-02,63
+wayback_20230616173934.html,Umdloti Tidal Area,enterococcus,2023-05-18,10
+wayback_20230616173934.html,Umhlanga Rocks Grannys Pool,ecoli,2023-06-09,97
+wayback_20230616173934.html,Umhlanga Rocks Grannys Pool,enterococcus,2023-05-18,30
+wayback_20230616173934.html,Umhlanga Rocks Lighthouse,ecoli,2023-06-09,98
+wayback_20230616173934.html,Umhlanga Rocks Lighthouse,enterococcus,2023-05-18,52
+wayback_20230616173934.html,Umhlanga Rocks Main,ecoli,2023-06-09,336
+wayback_20230616173934.html,Umhlanga Rocks Main,enterococcus,2023-05-18,31
+wayback_20230616173934.html,Virginia,ecoli,2023-06-11,1951
+wayback_20230616173934.html,Virginia,enterococcus,2023-05-18,120
+wayback_20230616173934.html,Westbrook,ecoli,2023-06-02,1918
+wayback_20230616173934.html,Westbrook,enterococcus,2023-05-18,121
+wayback_20230616173934.html,Amanzimtoti Main,ecoli,2023-06-09,259
+wayback_20230616173934.html,Amanzimtoti Main,enterococcus,2023-06-08,3448
+wayback_20230616173934.html,Amanzimtoti Pipeline,ecoli,2023-06-09,404
+wayback_20230616173934.html,Amanzimtoti Pipeline,enterococcus,2023-06-08,4884
+wayback_20230616173934.html,Dakota (Umbogintwini),ecoli,2023-06-06,233
+wayback_20230616173934.html,Dakota (Umbogintwini),enterococcus,2023-06-06,86
+wayback_20230616173934.html,Isipingo,ecoli,2023-06-06,480
+wayback_20230616173934.html,Isipingo,enterococcus,2023-06-06,218
+wayback_20230616173934.html,Karridene,ecoli,2023-06-08,20
+wayback_20230616173934.html,Karridene,enterococcus,2023-06-08,20
+wayback_20230616173934.html,Reunion,ecoli,2023-06-06,1187
+wayback_20230616173934.html,Reunion,enterococcus,2023-06-06,645
+wayback_20230616173934.html,Umgababa,ecoli,2023-06-08,10
+wayback_20230616173934.html,Umgababa,enterococcus,2023-06-08,20
+wayback_20230616173934.html,Umkomaas,ecoli,2023-06-08,439
+wayback_20230616173934.html,Umkomaas,enterococcus,2023-06-08,156
+wayback_20230616173934.html,Warner,ecoli,2023-06-08,480
+wayback_20230616173934.html,Warner,enterococcus,2023-06-08,146
+wayback_20230616173934.html,Winklespruit Beach,ecoli,2023-06-09,364
+wayback_20230616173934.html,Winklespruit Beach,enterococcus,2023-06-08,86
+wayback_20230616173934.html,Ansteys,ecoli,2023-06-06,3654
+wayback_20230616173934.html,Ansteys,enterococcus,2023-06-06,565
+wayback_20230616173934.html,Ansteys (Right side of pools),ecoli,2023-06-06,243
+wayback_20230616173934.html,Ansteys (Right side of pools),enterococcus,2023-06-06,52
+wayback_20230616173934.html,Brighton,ecoli,2023-06-06,231
+wayback_20230616173934.html,Brighton,enterococcus,2023-06-06,109
+wayback_20230616173934.html,Garvies,ecoli,2023-05-30,20
+wayback_20230616173934.html,Garvies,enterococcus,2023-05-30,10
+wayback_20230616173934.html,Treasure,ecoli,2023-06-06,6131
+wayback_20230616173934.html,Treasure,enterococcus,2023-06-06,6867
+wayback_20230616173934.html,Umlaas,ecoli,2023-06-06,19863
+wayback_20230616173934.html,Umlaas,enterococcus,2023-06-06,8164
+wayback_20230616173934.html,Addington,ecoli,2023-06-07,464
+wayback_20230616173934.html,Addington,enterococcus,2023-06-07,467
+wayback_20230616173934.html,Battery,ecoli,2023-06-07,253
+wayback_20230616173934.html,Battery,enterococcus,2023-06-07,246
+wayback_20230616173934.html,Bay Of Plenty,ecoli,2023-06-07,318
+wayback_20230616173934.html,Bay Of Plenty,enterococcus,2023-06-07,1616
+wayback_20230616173934.html,Blue Lagoon - Umgeni,ecoli,2023-06-07,216
+wayback_20230616173934.html,Blue Lagoon - Umgeni,enterococcus,2023-06-07,355
+wayback_20230616173934.html,Country Club,ecoli,2023-06-07,86
+wayback_20230616173934.html,Country Club,enterococcus,2023-06-07,20
+wayback_20230616173934.html,Dunes - Suncoast,ecoli,2023-06-07,211
+wayback_20230616173934.html,Dunes - Suncoast,enterococcus,2023-06-07,145
+wayback_20230616173934.html,Laguna,ecoli,2023-06-07,374
+wayback_20230616173934.html,Laguna,enterococcus,2023-06-07,345
+wayback_20230616173934.html,North,ecoli,2023-06-07,504
+wayback_20230616173934.html,North,enterococcus,2023-06-07,1126
+wayback_20230616173934.html,South,ecoli,2023-06-07,203
+wayback_20230616173934.html,South,enterococcus,2023-06-07,201
+wayback_20230616173934.html,Thekwini,ecoli,2023-06-07,183
+wayback_20230616173934.html,Thekwini,enterococcus,2023-06-07,52
+wayback_20230616173934.html,Vetches,ecoli,2023-06-07,576
+wayback_20230616173934.html,Vetches,enterococcus,2023-06-07,990
+wayback_20230616173934.html,Wedge,ecoli,2023-06-07,374
+wayback_20230616173934.html,Wedge,enterococcus,2023-06-07,179
+wayback_20230616173934.html,UShaka,ecoli,2023-06-07,677
+wayback_20230616173934.html,UShaka,enterococcus,2023-06-07,173
+wayback_20230616173934.html,Casuerina(Tongaat),ecoli,2023-06-02,185
+wayback_20230616173934.html,Casuerina(Tongaat),enterococcus,2023-05-18,31
+wayback_20230710091111.html,Beachwood,ecoli,2023-07-05,231
+wayback_20230710091111.html,Beachwood,enterococcus,2023-06-28,17329
+wayback_20230710091111.html,Umhlanga Rocks Bronze,ecoli,2023-07-07,5475
+wayback_20230710091111.html,Umhlanga Rocks Bronze,enterococcus,2023-06-28,5172
+wayback_20230710091111.html,Glenashley,ecoli,2023-07-06,5172
+wayback_20230710091111.html,Glenashley,enterococcus,2023-06-28,8664
+wayback_20230710091111.html,La Mercy,ecoli,2023-07-06,201
+wayback_20230710091111.html,La Mercy,enterococcus,2023-06-28,4884
+wayback_20230710091111.html,Umdloti Main,ecoli,2023-07-07,85
+wayback_20230710091111.html,Umdloti Main,enterococcus,2023-06-28,3873
+wayback_20230710091111.html,Umdloti South,ecoli,2023-07-07,52
+wayback_20230710091111.html,Umdloti South,enterococcus,2023-06-28,5794
+wayback_20230710091111.html,Umdloti Tidal Area,ecoli,2023-07-07,63
+wayback_20230710091111.html,Umdloti Tidal Area,enterococcus,2023-06-28,2282
+wayback_20230710091111.html,Umhlanga Rocks Grannys Pool,ecoli,2023-07-07,120
+wayback_20230710091111.html,Umhlanga Rocks Grannys Pool,enterococcus,2023-06-28,3873
+wayback_20230710091111.html,Umhlanga Rocks Lighthouse,ecoli,2023-07-07,98
+wayback_20230710091111.html,Umhlanga Rocks Lighthouse,enterococcus,2023-06-28,6867
+wayback_20230710091111.html,Umhlanga Rocks Main,ecoli,2023-07-07,119
+wayback_20230710091111.html,Umhlanga Rocks Main,enterococcus,2023-06-28,3873
+wayback_20230710091111.html,Virginia,ecoli,2023-07-06,4884
+wayback_20230710091111.html,Virginia,enterococcus,2023-06-28,9804
+wayback_20230710091111.html,Westbrook,ecoli,2023-07-07,41
+wayback_20230710091111.html,Westbrook,enterococcus,2023-06-28,86
+wayback_20230710091111.html,Amanzimtoti Main,ecoli,2023-07-06,97
+wayback_20230710091111.html,Amanzimtoti Main,enterococcus,2023-06-26,189
+wayback_20230710091111.html,Amanzimtoti Pipeline,ecoli,2023-07-06,31
+wayback_20230710091111.html,Amanzimtoti Pipeline,enterococcus,2023-06-26,20
+wayback_20230710091111.html,Dakota (Umbogintwini),ecoli,2023-07-03,594
+wayback_20230710091111.html,Dakota (Umbogintwini),enterococcus,2023-06-27,145
+wayback_20230710091111.html,Isipingo,ecoli,2023-07-03,487
+wayback_20230710091111.html,Isipingo,enterococcus,2023-06-27,2359
+wayback_20230710091111.html,Karridene,ecoli,2023-07-06,20
+wayback_20230710091111.html,Karridene,enterococcus,2023-06-26,63
+wayback_20230710091111.html,Reunion,ecoli,2023-07-03,833
+wayback_20230710091111.html,Reunion,enterococcus,2023-06-27,1616
+wayback_20230710091111.html,Umgababa,ecoli,2023-07-06,41
+wayback_20230710091111.html,Umgababa,enterococcus,2023-06-26,1046
+wayback_20230710091111.html,Umkomaas,ecoli,2023-07-06,161
+wayback_20230710091111.html,Umkomaas,enterococcus,2023-06-26,2143
+wayback_20230710091111.html,Warner,ecoli,2023-07-06,75
+wayback_20230710091111.html,Warner,enterococcus,2023-06-26,20
+wayback_20230710091111.html,Winklespruit Beach,ecoli,2023-07-06,122
+wayback_20230710091111.html,Winklespruit Beach,enterococcus,2023-06-26,20
+wayback_20230710091111.html,Ansteys,ecoli,2023-07-03,4611
+wayback_20230710091111.html,Ansteys,enterococcus,2023-06-27,1130
+wayback_20230710091111.html,Ansteys (Right side of pools),ecoli,2023-07-03,161
+wayback_20230710091111.html,Ansteys (Right side of pools),enterococcus,2023-06-27,169
+wayback_20230710091111.html,Brighton,ecoli,2023-07-03,684
+wayback_20230710091111.html,Brighton,enterococcus,2023-06-27,857
+wayback_20230710091111.html,Garvies,ecoli,2023-07-03,189
+wayback_20230710091111.html,Garvies,enterococcus,2023-06-27,11199
+wayback_20230710091111.html,Treasure,ecoli,2023-07-03,9804
+wayback_20230710091111.html,Treasure,enterococcus,2023-06-27,313
+wayback_20230710091111.html,Umlaas,ecoli,2023-07-03,19863
+wayback_20230710091111.html,Umlaas,enterococcus,2023-06-27,5475
+wayback_20230710091111.html,Addington,ecoli,2023-07-04,110
+wayback_20230710091111.html,Addington,enterococcus,2023-06-29,1850
+wayback_20230710091111.html,Battery,ecoli,2023-07-04,8164
+wayback_20230710091111.html,Battery,enterococcus,2023-06-29,2187
+wayback_20230710091111.html,Bay Of Plenty,ecoli,2023-07-04,63
+wayback_20230710091111.html,Bay Of Plenty,enterococcus,2023-06-29,1153
+wayback_20230710091111.html,Blue Lagoon - Umgeni,ecoli,2023-07-04,75
+wayback_20230710091111.html,Blue Lagoon - Umgeni,enterococcus,2023-06-29,9208
+wayback_20230710091111.html,Country Club,ecoli,2023-07-04,148
+wayback_20230710091111.html,Country Club,enterococcus,2023-06-29,11199
+wayback_20230710091111.html,Dunes - Suncoast,ecoli,2023-07-04,8164
+wayback_20230710091111.html,Dunes - Suncoast,enterococcus,2023-06-29,2014
+wayback_20230710091111.html,Laguna,ecoli,2023-07-04,110
+wayback_20230710091111.html,Laguna,enterococcus,2023-06-29,10462
+wayback_20230710091111.html,North,ecoli,2023-07-04,187
+wayback_20230710091111.html,North,enterococcus,2023-06-29,1467
+wayback_20230710091111.html,South,ecoli,2023-07-04,132
+wayback_20230710091111.html,South,enterococcus,2023-06-29,2187
+wayback_20230710091111.html,Thekwini,ecoli,2023-07-04,109
+wayback_20230710091111.html,Thekwini,enterococcus,2023-06-29,6488
+wayback_20230710091111.html,Vetches,ecoli,2023-07-04,63
+wayback_20230710091111.html,Vetches,enterococcus,2023-06-29,3255
+wayback_20230710091111.html,Wedge,ecoli,2023-07-04,74
+wayback_20230710091111.html,Wedge,enterococcus,2023-06-29,2247
+wayback_20230710091111.html,UShaka,ecoli,2023-07-04,63
+wayback_20230710091111.html,UShaka,enterococcus,2023-06-29,1483
+wayback_20230710091111.html,Casuerina(Tongaat),ecoli,2023-07-05,389
+wayback_20230710091111.html,Casuerina(Tongaat),enterococcus,2023-06-28,10
+wayback_20231205191042.html,Beachwood,ecoli,2023-11-21,160
+wayback_20231205191042.html,Beachwood,enterococcus,2023-11-21,52
+wayback_20231205191042.html,Umhlanga Rocks Bronze,ecoli,2023-11-21,285
+wayback_20231205191042.html,Umhlanga Rocks Bronze,enterococcus,2023-11-21,98
+wayback_20231205191042.html,Glenashley,ecoli,2023-11-21,20
+wayback_20231205191042.html,Glenashley,enterococcus,2023-11-21,1
+wayback_20231205191042.html,La Mercy,ecoli,2023-11-21,10
+wayback_20231205191042.html,La Mercy,enterococcus,2023-11-21,1
+wayback_20231205191042.html,Umdloti Main,ecoli,2023-11-21,20
+wayback_20231205191042.html,Umdloti Main,enterococcus,2023-11-21,121
+wayback_20231205191042.html,Umdloti South,ecoli,2023-11-21,10
+wayback_20231205191042.html,Umdloti South,enterococcus,2023-11-21,1
+wayback_20231205191042.html,Umdloti Tidal Area,ecoli,2023-11-21,10
+wayback_20231205191042.html,Umdloti Tidal Area,enterococcus,2023-11-21,30
+wayback_20231205191042.html,Umhlanga Rocks Grannys Pool,ecoli,2023-11-21,20
+wayback_20231205191042.html,Umhlanga Rocks Grannys Pool,enterococcus,2023-11-21,10
+wayback_20231205191042.html,Umhlanga Rocks Lighthouse,ecoli,2023-11-21,20
+wayback_20231205191042.html,Umhlanga Rocks Lighthouse,enterococcus,2023-11-21,1
+wayback_20231205191042.html,Umhlanga Rocks Main,ecoli,2023-11-21,10
+wayback_20231205191042.html,Umhlanga Rocks Main,enterococcus,2023-11-21,20
+wayback_20231205191042.html,Virginia,ecoli,2023-11-22,784
+wayback_20231205191042.html,Virginia,enterococcus,2023-11-21,246
+wayback_20231205191042.html,Westbrook,ecoli,2023-11-21,10
+wayback_20231205191042.html,Westbrook,enterococcus,2023-11-21,10
+wayback_20231205191042.html,Amanzimtoti Main,ecoli,2023-11-22,63
+wayback_20231205191042.html,Amanzimtoti Main,enterococcus,2023-11-22,30
+wayback_20231205191042.html,Amanzimtoti Pipeline,ecoli,2023-11-22,10
+wayback_20231205191042.html,Amanzimtoti Pipeline,enterococcus,2023-11-22,10
+wayback_20231205191042.html,Dakota (Umbogintwini),ecoli,2023-11-24,4884
+wayback_20231205191042.html,Dakota (Umbogintwini),enterococcus,2023-11-23,52
+wayback_20231205191042.html,Isipingo,ecoli,2023-11-23,63
+wayback_20231205191042.html,Isipingo,enterococcus,2023-11-23,10
+wayback_20231205191042.html,Karridene,ecoli,2023-11-22,10
+wayback_20231205191042.html,Karridene,enterococcus,2023-11-22,10
+wayback_20231205191042.html,Reunion,ecoli,2023-11-23,405
+wayback_20231205191042.html,Reunion,enterococcus,2023-11-23,20
+wayback_20231205191042.html,Umgababa,ecoli,2023-11-22,10
+wayback_20231205191042.html,Umgababa,enterococcus,2023-11-22,1
+wayback_20231205191042.html,Umkomaas,ecoli,2023-11-22,10
+wayback_20231205191042.html,Umkomaas,enterococcus,2023-11-22,1
+wayback_20231205191042.html,Warner,ecoli,2023-11-22,20
+wayback_20231205191042.html,Warner,enterococcus,2023-11-22,1
+wayback_20231205191042.html,Winklespruit Beach,ecoli,2023-11-23,131
+wayback_20231205191042.html,Winklespruit Beach,enterococcus,2023-11-22,160
+wayback_20231205191042.html,Ansteys,ecoli,2023-11-24,246
+wayback_20231205191042.html,Ansteys,enterococcus,2023-11-23,749
+wayback_20231205191042.html,Ansteys (Right side of pools),ecoli,2023-11-23,10
+wayback_20231205191042.html,Ansteys (Right side of pools),enterococcus,2023-11-23,1
+wayback_20231205191042.html,Brighton,ecoli,2023-11-23,10
+wayback_20231205191042.html,Brighton,enterococcus,2023-11-23,1
+wayback_20231205191042.html,Garvies,ecoli,2023-11-23,10
+wayback_20231205191042.html,Garvies,enterococcus,2023-11-23,1
+wayback_20231205191042.html,Treasure,ecoli,2023-11-23,10
+wayback_20231205191042.html,Treasure,enterococcus,2023-11-23,10
+wayback_20231205191042.html,Umlaas,ecoli,2023-11-24,1576
+wayback_20231205191042.html,Umlaas,enterococcus,2023-11-23,9804
+wayback_20231205191042.html,Addington,ecoli,2023-11-20,20
+wayback_20231205191042.html,Addington,enterococcus,2023-11-20,1
+wayback_20231205191042.html,Battery,ecoli,2023-11-20,146
+wayback_20231205191042.html,Battery,enterococcus,2023-11-20,52
+wayback_20231205191042.html,Bay Of Plenty,ecoli,2023-11-20,465
+wayback_20231205191042.html,Bay Of Plenty,enterococcus,2023-11-20,74
+wayback_20231205191042.html,Blue Lagoon - Umgeni,ecoli,2023-11-20,384
+wayback_20231205191042.html,Blue Lagoon - Umgeni,enterococcus,2023-11-20,98
+wayback_20231205191042.html,Country Club,ecoli,2023-11-20,350
+wayback_20231205191042.html,Country Club,enterococcus,2023-11-20,323
+wayback_20231205191042.html,Dunes - Suncoast,ecoli,2023-11-20,226
+wayback_20231205191042.html,Dunes - Suncoast,enterococcus,2023-11-20,41
+wayback_20231205191042.html,Laguna,ecoli,2023-11-20,327
+wayback_20231205191042.html,Laguna,enterococcus,2023-11-20,74
+wayback_20231205191042.html,North,ecoli,2023-11-20,173
+wayback_20231205191042.html,North,enterococcus,2023-11-20,75
+wayback_20231205191042.html,South,ecoli,2023-11-20,197
+wayback_20231205191042.html,South,enterococcus,2023-11-20,20
+wayback_20231205191042.html,Thekwini,ecoli,2023-11-20,323
+wayback_20231205191042.html,Thekwini,enterococcus,2023-11-20,414
+wayback_20231205191042.html,Vetches,ecoli,2023-11-20,20
+wayback_20231205191042.html,Vetches,enterococcus,2023-11-20,1
+wayback_20231205191042.html,Wedge,ecoli,2023-11-20,85
+wayback_20231205191042.html,Wedge,enterococcus,2023-11-20,75
+wayback_20231205191042.html,UShaka,ecoli,2023-11-20,52
+wayback_20231205191042.html,UShaka,enterococcus,2023-11-20,1
+wayback_20231205191042.html,Casuerina(Tongaat),ecoli,2023-11-21,10
+wayback_20231205191042.html,Casuerina(Tongaat),enterococcus,2023-11-21,1
+wayback_20240424055850.html,Beachwood,ecoli,2024-04-08,789
+wayback_20240424055850.html,Beachwood,enterococcus,2024-04-08,383
+wayback_20240424055850.html,Umhlanga Rocks Bronze,ecoli,2024-04-18,2755
+wayback_20240424055850.html,Umhlanga Rocks Bronze,enterococcus,2024-04-08,336
+wayback_20240424055850.html,Glenashley,ecoli,2024-04-08,305
+wayback_20240424055850.html,Glenashley,enterococcus,2024-04-08,269
+wayback_20240424055850.html,La Mercy,ecoli,2024-04-08,10
+wayback_20240424055850.html,La Mercy,enterococcus,2024-04-08,20
+wayback_20240424055850.html,Umdloti Main,ecoli,2024-04-08,301
+wayback_20240424055850.html,Umdloti Main,enterococcus,2024-04-08,63
+wayback_20240424055850.html,Umdloti South,ecoli,2024-04-08,20
+wayback_20240424055850.html,Umdloti South,enterococcus,2024-04-08,1
+wayback_20240424055850.html,Umdloti Tidal Area,ecoli,2024-04-08,10
+wayback_20240424055850.html,Umdloti Tidal Area,enterococcus,2024-04-08,31
+wayback_20240424055850.html,Umhlanga Rocks Grannys Pool,ecoli,2024-04-08,10
+wayback_20240424055850.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-04-08,20
+wayback_20240424055850.html,Umhlanga Rocks Lighthouse,ecoli,2024-04-18,359
+wayback_20240424055850.html,Umhlanga Rocks Lighthouse,enterococcus,2024-04-08,20
+wayback_20240424055850.html,Umhlanga Rocks Main,ecoli,2024-04-18,1374
+wayback_20240424055850.html,Umhlanga Rocks Main,enterococcus,2024-04-08,700
+wayback_20240424055850.html,Virginia,ecoli,2024-04-08,1063
+wayback_20240424055850.html,Virginia,enterococcus,2024-04-08,650
+wayback_20240424055850.html,Westbrook,ecoli,2024-04-08,75
+wayback_20240424055850.html,Westbrook,enterococcus,2024-04-08,20
+wayback_20240424055850.html,Amanzimtoti Main,ecoli,2024-04-18,243
+wayback_20240424055850.html,Amanzimtoti Main,enterococcus,2024-03-27,144
+wayback_20240424055850.html,Amanzimtoti Pipeline,ecoli,2024-04-18,185
+wayback_20240424055850.html,Amanzimtoti Pipeline,enterococcus,2024-03-27,189
+wayback_20240424055850.html,Dakota (Umbogintwini),ecoli,2024-04-12,241
+wayback_20240424055850.html,Dakota (Umbogintwini),enterococcus,2024-04-11,512
+wayback_20240424055850.html,Isipingo,ecoli,2024-04-12,9804
+wayback_20240424055850.html,Isipingo,enterococcus,2024-04-11,134
+wayback_20240424055850.html,Karridene,ecoli,2024-03-27,689
+wayback_20240424055850.html,Karridene,enterococcus,2024-03-27,97
+wayback_20240424055850.html,Reunion,ecoli,2024-04-18,14136
+wayback_20240424055850.html,Reunion,enterococcus,2024-04-11,959
+wayback_20240424055850.html,Umgababa,ecoli,2024-03-27,218
+wayback_20240424055850.html,Umgababa,enterococcus,2024-03-27,292
+wayback_20240424055850.html,Umkomaas,ecoli,2024-04-18,97
+wayback_20240424055850.html,Umkomaas,enterococcus,2024-03-27,63
+wayback_20240424055850.html,Warner,ecoli,2024-04-18,121
+wayback_20240424055850.html,Warner,enterococcus,2024-03-27,175
+wayback_20240424055850.html,Winklespruit Beach,ecoli,2024-04-18,85
+wayback_20240424055850.html,Winklespruit Beach,enterococcus,2024-03-27,146
+wayback_20240424055850.html,Ansteys,ecoli,2024-04-19,41
+wayback_20240424055850.html,Ansteys,enterococcus,2024-04-11,809
+wayback_20240424055850.html,Ansteys (Right side of pools),ecoli,2024-04-16,63
+wayback_20240424055850.html,Ansteys (Right side of pools),enterococcus,2024-04-11,683
+wayback_20240424055850.html,Brighton,ecoli,2024-04-16,98
+wayback_20240424055850.html,Brighton,enterococcus,2024-04-11,556
+wayback_20240424055850.html,Garvies,ecoli,2024-04-19,24196
+wayback_20240424055850.html,Garvies,enterococcus,2024-04-11,110
+wayback_20240424055850.html,Treasure,ecoli,2024-04-11,464
+wayback_20240424055850.html,Treasure,enterococcus,2024-04-11,216
+wayback_20240424055850.html,Umlaas,ecoli,2024-04-12,12033
+wayback_20240424055850.html,Umlaas,enterococcus,2024-04-11,1565
+wayback_20240424055850.html,Addington,ecoli,2024-04-10,148
+wayback_20240424055850.html,Addington,enterococcus,2024-04-09,3654
+wayback_20240424055850.html,Battery,ecoli,2024-04-12,459
+wayback_20240424055850.html,Battery,enterococcus,2024-04-09,369
+wayback_20240424055850.html,Bay Of Plenty,ecoli,2024-04-10,173
+wayback_20240424055850.html,Bay Of Plenty,enterococcus,2024-04-09,527
+wayback_20240424055850.html,Blue Lagoon - Umgeni,ecoli,2024-04-10,1112
+wayback_20240424055850.html,Blue Lagoon - Umgeni,enterococcus,2024-04-09,24196
+wayback_20240424055850.html,Country Club,ecoli,2024-04-19,327
+wayback_20240424055850.html,Country Club,enterococcus,2024-04-09,911
+wayback_20240424055850.html,Dunes - Suncoast,ecoli,2024-04-12,359
+wayback_20240424055850.html,Dunes - Suncoast,enterococcus,2024-04-09,298
+wayback_20240424055850.html,Laguna,ecoli,2024-04-12,292
+wayback_20240424055850.html,Laguna,enterococcus,2024-04-09,24196
+wayback_20240424055850.html,North,ecoli,2024-04-10,109
+wayback_20240424055850.html,North,enterococcus,2024-04-09,695
+wayback_20240424055850.html,South,ecoli,2024-04-10,185
+wayback_20240424055850.html,South,enterococcus,2024-04-09,4996
+wayback_20240424055850.html,Thekwini,ecoli,2024-04-12,213
+wayback_20240424055850.html,Thekwini,enterococcus,2024-04-09,24196
+wayback_20240424055850.html,Vetches,ecoli,2024-04-10,146
+wayback_20240424055850.html,Vetches,enterococcus,2024-04-09,160
+wayback_20240424055850.html,Wedge,ecoli,2024-04-10,156
+wayback_20240424055850.html,Wedge,enterococcus,2024-04-09,1365
+wayback_20240424055850.html,UShaka,ecoli,2024-04-10,134
+wayback_20240424055850.html,UShaka,enterococcus,2024-04-09,1058
+wayback_20240424055850.html,Casuerina(Tongaat),ecoli,2024-04-08,63
+wayback_20240424055850.html,Casuerina(Tongaat),enterococcus,2024-04-08,20
+wayback_20240519115758.html,Beachwood,ecoli,2024-05-07,631
+wayback_20240519115758.html,Beachwood,enterococcus,2024-05-07,197
+wayback_20240519115758.html,Umhlanga Rocks Bronze,ecoli,2024-05-07,52
+wayback_20240519115758.html,Umhlanga Rocks Bronze,enterococcus,2024-05-07,1
+wayback_20240519115758.html,Glenashley,ecoli,2024-05-07,512
+wayback_20240519115758.html,Glenashley,enterococcus,2024-05-07,171
+wayback_20240519115758.html,La Mercy,ecoli,2024-05-07,122
+wayback_20240519115758.html,La Mercy,enterococcus,2024-05-07,10
+wayback_20240519115758.html,Umdloti Main,ecoli,2024-05-07,187
+wayback_20240519115758.html,Umdloti Main,enterococcus,2024-05-07,1
+wayback_20240519115758.html,Umdloti South,ecoli,2024-05-07,10
+wayback_20240519115758.html,Umdloti South,enterococcus,2024-05-07,1
+wayback_20240519115758.html,Umdloti Tidal Area,ecoli,2024-05-07,10
+wayback_20240519115758.html,Umdloti Tidal Area,enterococcus,2024-05-07,10
+wayback_20240519115758.html,Umhlanga Rocks Grannys Pool,ecoli,2024-05-07,120
+wayback_20240519115758.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-05-07,51
+wayback_20240519115758.html,Umhlanga Rocks Lighthouse,ecoli,2024-05-07,404
+wayback_20240519115758.html,Umhlanga Rocks Lighthouse,enterococcus,2024-05-07,265
+wayback_20240519115758.html,Umhlanga Rocks Main,ecoli,2024-05-07,20
+wayback_20240519115758.html,Umhlanga Rocks Main,enterococcus,2024-05-07,20
+wayback_20240519115758.html,Virginia,ecoli,2024-05-07,24196
+wayback_20240519115758.html,Virginia,enterococcus,2024-05-07,14136
+wayback_20240519115758.html,Westbrook,ecoli,2024-05-07,10
+wayback_20240519115758.html,Westbrook,enterococcus,2024-05-07,1
+wayback_20240519115758.html,Amanzimtoti Main,ecoli,2024-05-08,359
+wayback_20240519115758.html,Amanzimtoti Main,enterococcus,2024-05-08,41
+wayback_20240519115758.html,Amanzimtoti Pipeline,ecoli,2024-05-08,480
+wayback_20240519115758.html,Amanzimtoti Pipeline,enterococcus,2024-05-08,85
+wayback_20240519115758.html,Dakota (Umbogintwini),ecoli,2024-05-09,96
+wayback_20240519115758.html,Dakota (Umbogintwini),enterococcus,2024-05-09,20
+wayback_20240519115758.html,Isipingo,ecoli,2024-05-09,14136
+wayback_20240519115758.html,Isipingo,enterococcus,2024-05-09,3448
+wayback_20240519115758.html,Karridene,ecoli,2024-05-08,238
+wayback_20240519115758.html,Karridene,enterococcus,2024-05-08,3282
+wayback_20240519115758.html,Reunion,ecoli,2024-05-09,6131
+wayback_20240519115758.html,Reunion,enterococcus,2024-05-09,798
+wayback_20240519115758.html,Umgababa,ecoli,2024-05-08,10
+wayback_20240519115758.html,Umgababa,enterococcus,2024-05-08,1
+wayback_20240519115758.html,Umkomaas,ecoli,2024-05-08,197
+wayback_20240519115758.html,Umkomaas,enterococcus,2024-05-08,63
+wayback_20240519115758.html,Warner,ecoli,2024-05-08,10
+wayback_20240519115758.html,Warner,enterococcus,2024-05-08,1
+wayback_20240519115758.html,Winklespruit Beach,ecoli,2024-05-08,121
+wayback_20240519115758.html,Winklespruit Beach,enterococcus,2024-05-08,98
+wayback_20240519115758.html,Ansteys,ecoli,2024-05-09,246
+wayback_20240519115758.html,Ansteys,enterococcus,2024-05-09,74
+wayback_20240519115758.html,Ansteys (Right side of pools),ecoli,2024-05-09,10
+wayback_20240519115758.html,Ansteys (Right side of pools),enterococcus,2024-05-09,20
+wayback_20240519115758.html,Brighton,ecoli,2024-05-09,41
+wayback_20240519115758.html,Brighton,enterococcus,2024-05-09,31
+wayback_20240519115758.html,Garvies,ecoli,2024-05-09,185
+wayback_20240519115758.html,Garvies,enterococcus,2024-05-09,10
+wayback_20240519115758.html,Treasure,ecoli,2024-05-09,10
+wayback_20240519115758.html,Treasure,enterococcus,2024-05-09,20
+wayback_20240519115758.html,Umlaas,ecoli,2024-05-09,644
+wayback_20240519115758.html,Umlaas,enterococcus,2024-05-09,75
+wayback_20240519115758.html,Addington,ecoli,2024-05-06,73
+wayback_20240519115758.html,Addington,enterococcus,2024-05-06,20
+wayback_20240519115758.html,Battery,ecoli,2024-05-06,323
+wayback_20240519115758.html,Battery,enterococcus,2024-05-06,30
+wayback_20240519115758.html,Bay Of Plenty,ecoli,2024-05-08,369
+wayback_20240519115758.html,Bay Of Plenty,enterococcus,2024-05-06,281
+wayback_20240519115758.html,Blue Lagoon - Umgeni,ecoli,2024-05-06,341
+wayback_20240519115758.html,Blue Lagoon - Umgeni,enterococcus,2024-05-06,62
+wayback_20240519115758.html,Country Club,ecoli,2024-05-06,292
+wayback_20240519115758.html,Country Club,enterococcus,2024-05-06,63
+wayback_20240519115758.html,Dunes - Suncoast,ecoli,2024-05-06,465
+wayback_20240519115758.html,Dunes - Suncoast,enterococcus,2024-05-06,116
+wayback_20240519115758.html,Laguna,ecoli,2024-05-06,495
+wayback_20240519115758.html,Laguna,enterococcus,2024-05-06,98
+wayback_20240519115758.html,North,ecoli,2024-05-08,292
+wayback_20240519115758.html,North,enterococcus,2024-05-06,85
+wayback_20240519115758.html,South,ecoli,2024-05-06,259
+wayback_20240519115758.html,South,enterococcus,2024-05-06,85
+wayback_20240519115758.html,Thekwini,ecoli,2024-05-06,331
+wayback_20240519115758.html,Thekwini,enterococcus,2024-05-06,74
+wayback_20240519115758.html,Vetches,ecoli,2024-05-06,86
+wayback_20240519115758.html,Vetches,enterococcus,2024-05-06,10
+wayback_20240519115758.html,Wedge,ecoli,2024-05-06,135
+wayback_20240519115758.html,Wedge,enterococcus,2024-05-06,31
+wayback_20240519115758.html,UShaka,ecoli,2024-05-06,31
+wayback_20240519115758.html,UShaka,enterococcus,2024-05-06,10
+wayback_20240519115758.html,Casuerina(Tongaat),ecoli,2024-05-07,20
+wayback_20240519115758.html,Casuerina(Tongaat),enterococcus,2024-05-07,1
+wayback_20240528181045.html,Beachwood,ecoli,2024-05-23,4611
+wayback_20240528181045.html,Beachwood,enterococcus,2024-05-23,697
+wayback_20240528181045.html,Umhlanga Rocks Bronze,ecoli,2024-05-22,63
+wayback_20240528181045.html,Umhlanga Rocks Bronze,enterococcus,2024-05-22,1396
+wayback_20240528181045.html,Glenashley,ecoli,2024-05-23,809
+wayback_20240528181045.html,Glenashley,enterococcus,2024-05-23,158
+wayback_20240528181045.html,La Mercy,ecoli,2024-05-23,10
+wayback_20240528181045.html,La Mercy,enterococcus,2024-05-23,1
+wayback_20240528181045.html,Umdloti Main,ecoli,2024-05-22,404
+wayback_20240528181045.html,Umdloti Main,enterococcus,2024-05-22,41
+wayback_20240528181045.html,Umdloti South,ecoli,2024-05-23,10
+wayback_20240528181045.html,Umdloti South,enterococcus,2024-05-23,20
+wayback_20240528181045.html,Umdloti Tidal Area,ecoli,2024-05-22,10
+wayback_20240528181045.html,Umdloti Tidal Area,enterococcus,2024-05-22,1
+wayback_20240528181045.html,Umhlanga Rocks Grannys Pool,ecoli,2024-05-23,41
+wayback_20240528181045.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-05-23,10
+wayback_20240528181045.html,Umhlanga Rocks Lighthouse,ecoli,2024-05-23,10
+wayback_20240528181045.html,Umhlanga Rocks Lighthouse,enterococcus,2024-05-23,1
+wayback_20240528181045.html,Umhlanga Rocks Main,ecoli,2024-05-22,10
+wayback_20240528181045.html,Umhlanga Rocks Main,enterococcus,2024-05-22,1
+wayback_20240528181045.html,Virginia,ecoli,2024-05-23,6131
+wayback_20240528181045.html,Virginia,enterococcus,2024-05-23,2187
+wayback_20240528181045.html,Westbrook,ecoli,2024-05-22,10
+wayback_20240528181045.html,Westbrook,enterococcus,2024-05-22,10
+wayback_20240528181045.html,Amanzimtoti Main,ecoli,2024-05-24,10
+wayback_20240528181045.html,Amanzimtoti Main,enterococcus,2024-05-23,201
+wayback_20240528181045.html,Amanzimtoti Pipeline,ecoli,2024-05-24,20
+wayback_20240528181045.html,Amanzimtoti Pipeline,enterococcus,2024-05-23,275
+wayback_20240528181045.html,Dakota (Umbogintwini),ecoli,2024-05-24,467
+wayback_20240528181045.html,Dakota (Umbogintwini),enterococcus,2024-05-22,1354
+wayback_20240528181045.html,Isipingo,ecoli,2024-05-22,160
+wayback_20240528181045.html,Isipingo,enterococcus,2024-05-22,31
+wayback_20240528181045.html,Karridene,ecoli,2024-05-23,62
+wayback_20240528181045.html,Karridene,enterococcus,2024-05-23,10
+wayback_20240528181045.html,Reunion,ecoli,2024-05-24,17329
+wayback_20240528181045.html,Reunion,enterococcus,2024-05-22,350
+wayback_20240528181045.html,Umgababa,ecoli,2024-05-23,108
+wayback_20240528181045.html,Umgababa,enterococcus,2024-05-23,1
+wayback_20240528181045.html,Umkomaas,ecoli,2024-05-23,10
+wayback_20240528181045.html,Umkomaas,enterococcus,2024-05-23,1
+wayback_20240528181045.html,Warner,ecoli,2024-05-24,10
+wayback_20240528181045.html,Warner,enterococcus,2024-05-23,63
+wayback_20240528181045.html,Winklespruit Beach,ecoli,2024-05-24,218
+wayback_20240528181045.html,Winklespruit Beach,enterococcus,2024-05-23,10
+wayback_20240528181045.html,Ansteys,ecoli,2024-05-22,97
+wayback_20240528181045.html,Ansteys,enterococcus,2024-05-22,20
+wayback_20240528181045.html,Ansteys (Right side of pools),ecoli,2024-05-24,20
+wayback_20240528181045.html,Ansteys (Right side of pools),enterococcus,2024-05-22,754
+wayback_20240528181045.html,Brighton,ecoli,2024-05-24,10
+wayback_20240528181045.html,Brighton,enterococcus,2024-05-22,86
+wayback_20240528181045.html,Garvies,ecoli,2024-05-22,52
+wayback_20240528181045.html,Garvies,enterococcus,2024-05-22,30
+wayback_20240528181045.html,Treasure,ecoli,2024-05-22,134
+wayback_20240528181045.html,Treasure,enterococcus,2024-05-22,63
+wayback_20240528181045.html,Umlaas,ecoli,2024-05-22,41
+wayback_20240528181045.html,Umlaas,enterococcus,2024-05-22,20
+wayback_20240528181045.html,Addington,ecoli,2024-05-21,213
+wayback_20240528181045.html,Addington,enterococcus,2024-05-21,41
+wayback_20240528181045.html,Battery,ecoli,2024-05-22,933
+wayback_20240528181045.html,Battery,enterococcus,2024-05-21,908
+wayback_20240528181045.html,Bay Of Plenty,ecoli,2024-05-22,393
+wayback_20240528181045.html,Bay Of Plenty,enterococcus,2024-05-21,328
+wayback_20240528181045.html,Blue Lagoon - Umgeni,ecoli,2024-05-22,9208
+wayback_20240528181045.html,Blue Lagoon - Umgeni,enterococcus,2024-05-21,24196
+wayback_20240528181045.html,Country Club,ecoli,2024-05-22,3654
+wayback_20240528181045.html,Country Club,enterococcus,2024-05-21,24196
+wayback_20240528181045.html,Dunes - Suncoast,ecoli,2024-05-22,1670
+wayback_20240528181045.html,Dunes - Suncoast,enterococcus,2024-05-21,622
+wayback_20240528181045.html,Laguna,ecoli,2024-05-22,4611
+wayback_20240528181045.html,Laguna,enterococcus,2024-05-21,5247
+wayback_20240528181045.html,North,ecoli,2024-05-22,345
+wayback_20240528181045.html,North,enterococcus,2024-05-21,594
+wayback_20240528181045.html,South,ecoli,2024-05-21,305
+wayback_20240528181045.html,South,enterococcus,2024-05-21,74
+wayback_20240528181045.html,Thekwini,ecoli,2024-05-22,3255
+wayback_20240528181045.html,Thekwini,enterococcus,2024-05-21,2352
+wayback_20240528181045.html,Vetches,ecoli,2024-05-21,209
+wayback_20240528181045.html,Vetches,enterococcus,2024-05-21,10
+wayback_20240528181045.html,Wedge,ecoli,2024-05-22,355
+wayback_20240528181045.html,Wedge,enterococcus,2024-05-21,120
+wayback_20240528181045.html,UShaka,ecoli,2024-05-21,206
+wayback_20240528181045.html,UShaka,enterococcus,2024-05-21,10
+wayback_20240528181045.html,Casuerina(Tongaat),ecoli,2024-05-23,10
+wayback_20240528181045.html,Casuerina(Tongaat),enterococcus,2024-05-23,1
+wayback_20240817195238.html,Beachwood,ecoli,2024-08-07,3873
+wayback_20240817195238.html,Beachwood,enterococcus,2024-08-06,1291
+wayback_20240817195238.html,Umhlanga Rocks Bronze,ecoli,2024-08-14,30
+wayback_20240817195238.html,Umhlanga Rocks Bronze,enterococcus,2024-08-06,539
+wayback_20240817195238.html,Glenashley,ecoli,2024-08-07,2481
+wayback_20240817195238.html,Glenashley,enterococcus,2024-08-06,2143
+wayback_20240817195238.html,La Mercy,ecoli,2024-08-06,75
+wayback_20240817195238.html,La Mercy,enterococcus,2024-08-06,10
+wayback_20240817195238.html,Umdloti Main,ecoli,2024-08-06,74
+wayback_20240817195238.html,Umdloti Main,enterococcus,2024-08-06,52
+wayback_20240817195238.html,Umdloti South,ecoli,2024-08-06,98
+wayback_20240817195238.html,Umdloti South,enterococcus,2024-08-06,20
+wayback_20240817195238.html,Umdloti Tidal Area,ecoli,2024-08-06,63
+wayback_20240817195238.html,Umdloti Tidal Area,enterococcus,2024-08-06,52
+wayback_20240817195238.html,Umhlanga Rocks Grannys Pool,ecoli,2024-08-14,85
+wayback_20240817195238.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-08-06,110
+wayback_20240817195238.html,Umhlanga Rocks Lighthouse,ecoli,2024-08-14,663
+wayback_20240817195238.html,Umhlanga Rocks Lighthouse,enterococcus,2024-08-06,243
+wayback_20240817195238.html,Umhlanga Rocks Main,ecoli,2024-08-14,73
+wayback_20240817195238.html,Umhlanga Rocks Main,enterococcus,2024-08-06,355
+wayback_20240817195238.html,Virginia,ecoli,2024-08-07,4106
+wayback_20240817195238.html,Virginia,enterococcus,2024-08-06,4611
+wayback_20240817195238.html,Westbrook,ecoli,2024-08-06,20
+wayback_20240817195238.html,Westbrook,enterococcus,2024-08-06,10
+wayback_20240817195238.html,Amanzimtoti Main,ecoli,2024-08-08,279
+wayback_20240817195238.html,Amanzimtoti Main,enterococcus,2024-08-08,305
+wayback_20240817195238.html,Amanzimtoti Pipeline,ecoli,2024-08-09,63
+wayback_20240817195238.html,Amanzimtoti Pipeline,enterococcus,2024-08-08,359
+wayback_20240817195238.html,Dakota (Umbogintwini),ecoli,2024-08-07,183
+wayback_20240817195238.html,Dakota (Umbogintwini),enterococcus,2024-08-07,10
+wayback_20240817195238.html,Isipingo,ecoli,2024-08-08,106
+wayback_20240817195238.html,Isipingo,enterococcus,2024-08-07,20
+wayback_20240817195238.html,Karridene,ecoli,2024-08-08,496
+wayback_20240817195238.html,Karridene,enterococcus,2024-08-08,98
+wayback_20240817195238.html,Reunion,ecoli,2024-08-08,1178
+wayback_20240817195238.html,Reunion,enterococcus,2024-08-07,160
+wayback_20240817195238.html,Umgababa,ecoli,2024-08-08,146
+wayback_20240817195238.html,Umgababa,enterococcus,2024-08-08,10
+wayback_20240817195238.html,Umkomaas,ecoli,2024-08-08,246
+wayback_20240817195238.html,Umkomaas,enterococcus,2024-08-08,75
+wayback_20240817195238.html,Warner,ecoli,2024-08-08,323
+wayback_20240817195238.html,Warner,enterococcus,2024-08-08,63
+wayback_20240817195238.html,Winklespruit Beach,ecoli,2024-08-08,259
+wayback_20240817195238.html,Winklespruit Beach,enterococcus,2024-08-08,52
+wayback_20240817195238.html,Ansteys,ecoli,2024-08-08,110
+wayback_20240817195238.html,Ansteys,enterococcus,2024-08-07,2723
+wayback_20240817195238.html,Ansteys (Right side of pools),ecoli,2024-08-07,197
+wayback_20240817195238.html,Ansteys (Right side of pools),enterococcus,2024-08-07,31
+wayback_20240817195238.html,Brighton,ecoli,2024-08-07,269
+wayback_20240817195238.html,Brighton,enterococcus,2024-08-07,512
+wayback_20240817195238.html,Garvies,ecoli,2024-08-08,10
+wayback_20240817195238.html,Garvies,enterococcus,2024-08-07,110
+wayback_20240817195238.html,Treasure,ecoli,2024-08-08,10
+wayback_20240817195238.html,Treasure,enterococcus,2024-08-07,3654
+wayback_20240817195238.html,Umlaas,ecoli,2024-08-08,4611
+wayback_20240817195238.html,Umlaas,enterococcus,2024-08-07,10462
+wayback_20240817195238.html,Addington,ecoli,2024-08-05,10
+wayback_20240817195238.html,Addington,enterococcus,2024-08-05,1
+wayback_20240817195238.html,Battery,ecoli,2024-08-07,464
+wayback_20240817195238.html,Battery,enterococcus,2024-08-05,857
+wayback_20240817195238.html,Bay Of Plenty,ecoli,2024-08-05,122
+wayback_20240817195238.html,Bay Of Plenty,enterococcus,2024-08-05,199
+wayback_20240817195238.html,Blue Lagoon - Umgeni,ecoli,2024-08-05,187
+wayback_20240817195238.html,Blue Lagoon - Umgeni,enterococcus,2024-08-05,31
+wayback_20240817195238.html,Country Club,ecoli,2024-08-07,145
+wayback_20240817195238.html,Country Club,enterococcus,2024-08-05,539
+wayback_20240817195238.html,Dunes - Suncoast,ecoli,2024-08-07,389
+wayback_20240817195238.html,Dunes - Suncoast,enterococcus,2024-08-05,473
+wayback_20240817195238.html,Laguna,ecoli,2024-08-05,146
+wayback_20240817195238.html,Laguna,enterococcus,2024-08-05,20
+wayback_20240817195238.html,North,ecoli,2024-08-05,63
+wayback_20240817195238.html,North,enterococcus,2024-08-05,20
+wayback_20240817195238.html,South,ecoli,2024-08-05,10
+wayback_20240817195238.html,South,enterococcus,2024-08-05,1
+wayback_20240817195238.html,Thekwini,ecoli,2024-08-07,161
+wayback_20240817195238.html,Thekwini,enterococcus,2024-08-05,161
+wayback_20240817195238.html,Vetches,ecoli,2024-08-05,10
+wayback_20240817195238.html,Vetches,enterococcus,2024-08-05,10
+wayback_20240817195238.html,Wedge,ecoli,2024-08-05,10
+wayback_20240817195238.html,Wedge,enterococcus,2024-08-05,10
+wayback_20240817195238.html,UShaka,ecoli,2024-08-05,10
+wayback_20240817195238.html,UShaka,enterococcus,2024-08-05,10
+wayback_20240817195238.html,Casuerina(Tongaat),ecoli,2024-08-06,231
+wayback_20240817195238.html,Casuerina(Tongaat),enterococcus,2024-08-06,41
+wayback_20241111134656.html,Beachwood,ecoli,2024-10-30,216
+wayback_20241111134656.html,Beachwood,enterococcus,2024-10-30,10
+wayback_20241111134656.html,Umhlanga Rocks Bronze,ecoli,2024-10-30,279
+wayback_20241111134656.html,Umhlanga Rocks Bronze,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Glenashley,ecoli,2024-10-30,393
+wayback_20241111134656.html,Glenashley,enterococcus,2024-10-30,30
+wayback_20241111134656.html,La Mercy,ecoli,2024-10-30,41
+wayback_20241111134656.html,La Mercy,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Umdloti Main,ecoli,2024-10-30,175
+wayback_20241111134656.html,Umdloti Main,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Umdloti South,ecoli,2024-10-30,134
+wayback_20241111134656.html,Umdloti South,enterococcus,2024-10-30,31
+wayback_20241111134656.html,Umdloti Tidal Area,ecoli,2024-10-30,63
+wayback_20241111134656.html,Umdloti Tidal Area,enterococcus,2024-10-30,20
+wayback_20241111134656.html,Umhlanga Rocks Grannys Pool,ecoli,2024-10-30,233
+wayback_20241111134656.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-10-30,10
+wayback_20241111134656.html,Umhlanga Rocks Lighthouse,ecoli,2024-10-30,364
+wayback_20241111134656.html,Umhlanga Rocks Lighthouse,enterococcus,2024-10-30,10
+wayback_20241111134656.html,Umhlanga Rocks Main,ecoli,2024-10-30,275
+wayback_20241111134656.html,Umhlanga Rocks Main,enterococcus,2024-10-30,10
+wayback_20241111134656.html,Virginia,ecoli,2024-10-30,313
+wayback_20241111134656.html,Virginia,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Westbrook,ecoli,2024-10-30,384
+wayback_20241111134656.html,Westbrook,enterococcus,2024-10-30,41
+wayback_20241111134656.html,Amanzimtoti Main,ecoli,2024-10-31,331
+wayback_20241111134656.html,Amanzimtoti Main,enterococcus,2024-10-31,1
+wayback_20241111134656.html,Amanzimtoti Pipeline,ecoli,2024-10-31,187
+wayback_20241111134656.html,Amanzimtoti Pipeline,enterococcus,2024-10-31,10
+wayback_20241111134656.html,Dakota (Umbogintwini),ecoli,2024-10-30,10
+wayback_20241111134656.html,Dakota (Umbogintwini),enterococcus,2024-10-30,1
+wayback_20241111134656.html,Isipingo,ecoli,2024-10-31,1106
+wayback_20241111134656.html,Isipingo,enterococcus,2024-10-30,41
+wayback_20241111134656.html,Karridene,ecoli,2024-10-31,10
+wayback_20241111134656.html,Karridene,enterococcus,2024-10-31,1
+wayback_20241111134656.html,Reunion,ecoli,2024-10-31,24196
+wayback_20241111134656.html,Reunion,enterococcus,2024-10-30,4611
+wayback_20241111134656.html,Umgababa,ecoli,2024-10-31,63
+wayback_20241111134656.html,Umgababa,enterococcus,2024-10-31,1
+wayback_20241111134656.html,Umkomaas,ecoli,2024-10-31,175
+wayback_20241111134656.html,Umkomaas,enterococcus,2024-10-31,85
+wayback_20241111134656.html,Warner,ecoli,2024-10-31,627
+wayback_20241111134656.html,Warner,enterococcus,2024-10-31,10
+wayback_20241111134656.html,Winklespruit Beach,ecoli,2024-10-31,594
+wayback_20241111134656.html,Winklespruit Beach,enterococcus,2024-10-31,20
+wayback_20241111134656.html,Ansteys,ecoli,2024-10-31,1145
+wayback_20241111134656.html,Ansteys,enterococcus,2024-10-30,107
+wayback_20241111134656.html,Ansteys (Right side of pools),ecoli,2024-10-30,10
+wayback_20241111134656.html,Ansteys (Right side of pools),enterococcus,2024-10-30,1
+wayback_20241111134656.html,Brighton,ecoli,2024-10-30,135
+wayback_20241111134656.html,Brighton,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Garvies,ecoli,2024-10-30,223
+wayback_20241111134656.html,Garvies,enterococcus,2024-10-30,41
+wayback_20241111134656.html,Treasure,ecoli,2024-10-30,63
+wayback_20241111134656.html,Treasure,enterococcus,2024-10-30,1
+wayback_20241111134656.html,Umlaas,ecoli,2024-10-31,10462
+wayback_20241111134656.html,Umlaas,enterococcus,2024-10-30,121
+wayback_20241111134656.html,Addington,ecoli,2024-10-28,120
+wayback_20241111134656.html,Addington,enterococcus,2024-10-28,1
+wayback_20241111134656.html,Battery,ecoli,2024-10-28,98
+wayback_20241111134656.html,Battery,enterococcus,2024-10-28,41
+wayback_20241111134656.html,Bay Of Plenty,ecoli,2024-10-28,74
+wayback_20241111134656.html,Bay Of Plenty,enterococcus,2024-10-28,20
+wayback_20241111134656.html,Blue Lagoon - Umgeni,ecoli,2024-10-28,228
+wayback_20241111134656.html,Blue Lagoon - Umgeni,enterococcus,2024-10-28,41
+wayback_20241111134656.html,Country Club,ecoli,2024-10-28,63
+wayback_20241111134656.html,Country Club,enterococcus,2024-10-28,10
+wayback_20241111134656.html,Dunes - Suncoast,ecoli,2024-10-28,63
+wayback_20241111134656.html,Dunes - Suncoast,enterococcus,2024-10-28,31
+wayback_20241111134656.html,Laguna,ecoli,2024-10-28,269
+wayback_20241111134656.html,Laguna,enterococcus,2024-10-28,52
+wayback_20241111134656.html,North,ecoli,2024-10-28,95
+wayback_20241111134656.html,North,enterococcus,2024-10-28,1
+wayback_20241111134656.html,South,ecoli,2024-10-28,142
+wayback_20241111134656.html,South,enterococcus,2024-10-28,52
+wayback_20241111134656.html,Thekwini,ecoli,2024-10-28,75
+wayback_20241111134656.html,Thekwini,enterococcus,2024-10-28,20
+wayback_20241111134656.html,Vetches,ecoli,2024-10-28,201
+wayback_20241111134656.html,Vetches,enterococcus,2024-10-28,10
+wayback_20241111134656.html,Wedge,ecoli,2024-10-28,183
+wayback_20241111134656.html,Wedge,enterococcus,2024-10-28,41
+wayback_20241111134656.html,UShaka,ecoli,2024-10-28,183
+wayback_20241111134656.html,UShaka,enterococcus,2024-10-28,41
+wayback_20241111134656.html,Casuerina(Tongaat),ecoli,2024-10-30,63
+wayback_20241111134656.html,Casuerina(Tongaat),enterococcus,2024-10-30,1
+wayback_20241207232123.html,Beachwood,ecoli,2024-11-28,2987
+wayback_20241207232123.html,Beachwood,enterococcus,2024-11-27,31
+wayback_20241207232123.html,Umhlanga Rocks Bronze,ecoli,2024-11-27,295
+wayback_20241207232123.html,Umhlanga Rocks Bronze,enterococcus,2024-11-27,52
+wayback_20241207232123.html,Glenashley,ecoli,2024-11-28,10462
+wayback_20241207232123.html,Glenashley,enterococcus,2024-11-27,31
+wayback_20241207232123.html,La Mercy,ecoli,2024-11-27,10
+wayback_20241207232123.html,La Mercy,enterococcus,2024-11-27,10
+wayback_20241207232123.html,Umdloti Main,ecoli,2024-11-27,20
+wayback_20241207232123.html,Umdloti Main,enterococcus,2024-11-27,10
+wayback_20241207232123.html,Umdloti South,ecoli,2024-11-27,20
+wayback_20241207232123.html,Umdloti South,enterococcus,2024-11-27,10
+wayback_20241207232123.html,Umdloti Tidal Area,ecoli,2024-11-27,10
+wayback_20241207232123.html,Umdloti Tidal Area,enterococcus,2024-11-27,10
+wayback_20241207232123.html,Umhlanga Rocks Grannys Pool,ecoli,2024-11-27,350
+wayback_20241207232123.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-11-27,197
+wayback_20241207232123.html,Umhlanga Rocks Lighthouse,ecoli,2024-11-27,241
+wayback_20241207232123.html,Umhlanga Rocks Lighthouse,enterococcus,2024-11-27,10
+wayback_20241207232123.html,Umhlanga Rocks Main,ecoli,2024-11-27,464
+wayback_20241207232123.html,Umhlanga Rocks Main,enterococcus,2024-11-27,20
+wayback_20241207232123.html,Virginia,ecoli,2024-11-28,4611
+wayback_20241207232123.html,Virginia,enterococcus,2024-11-27,1014
+wayback_20241207232123.html,Westbrook,ecoli,2024-11-27,355
+wayback_20241207232123.html,Westbrook,enterococcus,2024-11-27,20
+wayback_20241207232123.html,Amanzimtoti Main,ecoli,2024-11-29,86
+wayback_20241207232123.html,Amanzimtoti Main,enterococcus,2024-11-28,249
+wayback_20241207232123.html,Amanzimtoti Pipeline,ecoli,2024-11-29,63
+wayback_20241207232123.html,Amanzimtoti Pipeline,enterococcus,2024-11-28,341
+wayback_20241207232123.html,Dakota (Umbogintwini),ecoli,2024-11-27,24196
+wayback_20241207232123.html,Dakota (Umbogintwini),enterococcus,2024-11-26,537
+wayback_20241207232123.html,Isipingo,ecoli,2024-11-27,1223
+wayback_20241207232123.html,Isipingo,enterococcus,2024-11-26,31
+wayback_20241207232123.html,Karridene,ecoli,2024-11-28,10
+wayback_20241207232123.html,Karridene,enterococcus,2024-11-28,10
+wayback_20241207232123.html,Reunion,ecoli,2024-11-27,3130
+wayback_20241207232123.html,Reunion,enterococcus,2024-11-26,295
+wayback_20241207232123.html,Umgababa,ecoli,2024-11-28,20
+wayback_20241207232123.html,Umgababa,enterococcus,2024-11-28,10
+wayback_20241207232123.html,Umkomaas,ecoli,2024-11-29,10
+wayback_20241207232123.html,Umkomaas,enterococcus,2024-11-28,402
+wayback_20241207232123.html,Warner,ecoli,2024-11-28,31
+wayback_20241207232123.html,Warner,enterococcus,2024-11-28,10
+wayback_20241207232123.html,Winklespruit Beach,ecoli,2024-11-28,52
+wayback_20241207232123.html,Winklespruit Beach,enterococcus,2024-11-28,1421
+wayback_20241207232123.html,Ansteys,ecoli,2024-11-27,3076
+wayback_20241207232123.html,Ansteys,enterococcus,2024-11-26,246
+wayback_20241207232123.html,Ansteys (Right side of pools),ecoli,2024-11-26,20
+wayback_20241207232123.html,Ansteys (Right side of pools),enterococcus,2024-11-26,10
+wayback_20241207232123.html,Brighton,ecoli,2024-11-26,51
+wayback_20241207232123.html,Brighton,enterococcus,2024-11-26,10
+wayback_20241207232123.html,Garvies,ecoli,2024-11-26,10
+wayback_20241207232123.html,Garvies,enterococcus,2024-11-26,10
+wayback_20241207232123.html,Treasure,ecoli,2024-11-26,10
+wayback_20241207232123.html,Treasure,enterococcus,2024-11-26,10
+wayback_20241207232123.html,Umlaas,ecoli,2024-11-27,24196
+wayback_20241207232123.html,Umlaas,enterococcus,2024-11-26,1259
+wayback_20241207232123.html,Addington,ecoli,2024-11-25,218
+wayback_20241207232123.html,Addington,enterococcus,2024-11-25,62
+wayback_20241207232123.html,Battery,ecoli,2024-11-29,109
+wayback_20241207232123.html,Battery,enterococcus,2024-11-25,203
+wayback_20241207232123.html,Bay Of Plenty,ecoli,2024-11-29,145
+wayback_20241207232123.html,Bay Of Plenty,enterococcus,2024-11-25,75
+wayback_20241207232123.html,Blue Lagoon - Umgeni,ecoli,2024-11-26,448
+wayback_20241207232123.html,Blue Lagoon - Umgeni,enterococcus,2024-11-25,1483
+wayback_20241207232123.html,Country Club,ecoli,2024-11-26,364
+wayback_20241207232123.html,Country Club,enterococcus,2024-11-25,906
+wayback_20241207232123.html,Dunes - Suncoast,ecoli,2024-11-29,173
+wayback_20241207232123.html,Dunes - Suncoast,enterococcus,2024-11-25,262
+wayback_20241207232123.html,Laguna,ecoli,2024-11-26,311
+wayback_20241207232123.html,Laguna,enterococcus,2024-11-25,1291
+wayback_20241207232123.html,North,ecoli,2024-11-26,373
+wayback_20241207232123.html,North,enterococcus,2024-11-25,73
+wayback_20241207232123.html,South,ecoli,2024-11-26,146
+wayback_20241207232123.html,South,enterococcus,2024-11-25,52
+wayback_20241207232123.html,Thekwini,ecoli,2024-11-26,437
+wayback_20241207232123.html,Thekwini,enterococcus,2024-11-25,663
+wayback_20241207232123.html,Vetches,ecoli,2024-11-25,10
+wayback_20241207232123.html,Vetches,enterococcus,2024-11-25,10
+wayback_20241207232123.html,Wedge,ecoli,2024-11-26,355
+wayback_20241207232123.html,Wedge,enterococcus,2024-11-25,10
+wayback_20241207232123.html,UShaka,ecoli,2024-11-25,86
+wayback_20241207232123.html,UShaka,enterococcus,2024-11-25,30
+wayback_20241207232123.html,Casuerina(Tongaat),ecoli,2024-11-27,31
+wayback_20241207232123.html,Casuerina(Tongaat),enterococcus,2024-11-27,10
+wayback_20241209083216.html,Beachwood,ecoli,2024-11-28,2987
+wayback_20241209083216.html,Beachwood,enterococcus,2024-11-27,31
+wayback_20241209083216.html,Umhlanga Rocks Bronze,ecoli,2024-11-27,295
+wayback_20241209083216.html,Umhlanga Rocks Bronze,enterococcus,2024-11-27,52
+wayback_20241209083216.html,Glenashley,ecoli,2024-11-28,10462
+wayback_20241209083216.html,Glenashley,enterococcus,2024-11-27,31
+wayback_20241209083216.html,La Mercy,ecoli,2024-11-27,10
+wayback_20241209083216.html,La Mercy,enterococcus,2024-11-27,10
+wayback_20241209083216.html,Umdloti Main,ecoli,2024-11-27,20
+wayback_20241209083216.html,Umdloti Main,enterococcus,2024-11-27,10
+wayback_20241209083216.html,Umdloti South,ecoli,2024-11-27,20
+wayback_20241209083216.html,Umdloti South,enterococcus,2024-11-27,10
+wayback_20241209083216.html,Umdloti Tidal Area,ecoli,2024-11-27,10
+wayback_20241209083216.html,Umdloti Tidal Area,enterococcus,2024-11-27,10
+wayback_20241209083216.html,Umhlanga Rocks Grannys Pool,ecoli,2024-11-27,350
+wayback_20241209083216.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-11-27,195
+wayback_20241209083216.html,Umhlanga Rocks Lighthouse,ecoli,2024-11-27,241
+wayback_20241209083216.html,Umhlanga Rocks Lighthouse,enterococcus,2024-11-27,10
+wayback_20241209083216.html,Umhlanga Rocks Main,ecoli,2024-11-27,464
+wayback_20241209083216.html,Umhlanga Rocks Main,enterococcus,2024-11-27,20
+wayback_20241209083216.html,Virginia,ecoli,2024-11-28,4611
+wayback_20241209083216.html,Virginia,enterococcus,2024-11-27,1014
+wayback_20241209083216.html,Westbrook,ecoli,2024-11-27,355
+wayback_20241209083216.html,Westbrook,enterococcus,2024-11-27,20
+wayback_20241209083216.html,Amanzimtoti Main,ecoli,2024-11-29,86
+wayback_20241209083216.html,Amanzimtoti Main,enterococcus,2024-11-28,249
+wayback_20241209083216.html,Amanzimtoti Pipeline,ecoli,2024-11-29,63
+wayback_20241209083216.html,Amanzimtoti Pipeline,enterococcus,2024-11-28,341
+wayback_20241209083216.html,Dakota (Umbogintwini),ecoli,2024-11-27,24196
+wayback_20241209083216.html,Dakota (Umbogintwini),enterococcus,2024-11-26,537
+wayback_20241209083216.html,Isipingo,ecoli,2024-11-27,1223
+wayback_20241209083216.html,Isipingo,enterococcus,2024-11-26,31
+wayback_20241209083216.html,Karridene,ecoli,2024-11-28,10
+wayback_20241209083216.html,Karridene,enterococcus,2024-11-28,10
+wayback_20241209083216.html,Reunion,ecoli,2024-11-27,3130
+wayback_20241209083216.html,Reunion,enterococcus,2024-11-26,295
+wayback_20241209083216.html,Umgababa,ecoli,2024-11-28,20
+wayback_20241209083216.html,Umgababa,enterococcus,2024-11-28,10
+wayback_20241209083216.html,Umkomaas,ecoli,2024-11-29,10
+wayback_20241209083216.html,Umkomaas,enterococcus,2024-11-28,402
+wayback_20241209083216.html,Warner,ecoli,2024-11-28,31
+wayback_20241209083216.html,Warner,enterococcus,2024-11-28,10
+wayback_20241209083216.html,Winklespruit Beach,ecoli,2024-11-28,52
+wayback_20241209083216.html,Winklespruit Beach,enterococcus,2024-11-28,1421
+wayback_20241209083216.html,Ansteys,ecoli,2024-11-27,3076
+wayback_20241209083216.html,Ansteys,enterococcus,2024-11-26,246
+wayback_20241209083216.html,Ansteys (Right side of pools),ecoli,2024-11-26,20
+wayback_20241209083216.html,Ansteys (Right side of pools),enterococcus,2024-11-26,10
+wayback_20241209083216.html,Brighton,ecoli,2024-11-26,51
+wayback_20241209083216.html,Brighton,enterococcus,2024-11-26,10
+wayback_20241209083216.html,Garvies,ecoli,2024-11-26,10
+wayback_20241209083216.html,Garvies,enterococcus,2024-11-26,10
+wayback_20241209083216.html,Treasure,ecoli,2024-11-26,10
+wayback_20241209083216.html,Treasure,enterococcus,2024-11-26,10
+wayback_20241209083216.html,Umlaas,ecoli,2024-11-27,24196
+wayback_20241209083216.html,Umlaas,enterococcus,2024-11-26,1259
+wayback_20241209083216.html,Addington,ecoli,2024-11-25,218
+wayback_20241209083216.html,Addington,enterococcus,2024-11-25,62
+wayback_20241209083216.html,Battery,ecoli,2024-11-29,109
+wayback_20241209083216.html,Battery,enterococcus,2024-11-25,203
+wayback_20241209083216.html,Bay Of Plenty,ecoli,2024-11-29,145
+wayback_20241209083216.html,Bay Of Plenty,enterococcus,2024-11-25,75
+wayback_20241209083216.html,Blue Lagoon - Umgeni,ecoli,2024-11-26,448
+wayback_20241209083216.html,Blue Lagoon - Umgeni,enterococcus,2024-11-25,1483
+wayback_20241209083216.html,Country Club,ecoli,2024-11-26,364
+wayback_20241209083216.html,Country Club,enterococcus,2024-11-25,906
+wayback_20241209083216.html,Dunes - Suncoast,ecoli,2024-11-29,173
+wayback_20241209083216.html,Dunes - Suncoast,enterococcus,2024-11-25,262
+wayback_20241209083216.html,Laguna,ecoli,2024-11-26,311
+wayback_20241209083216.html,Laguna,enterococcus,2024-11-25,1054
+wayback_20241209083216.html,North,ecoli,2024-11-26,373
+wayback_20241209083216.html,North,enterococcus,2024-11-25,73
+wayback_20241209083216.html,South,ecoli,2024-11-26,146
+wayback_20241209083216.html,South,enterococcus,2024-11-25,52
+wayback_20241209083216.html,Thekwini,ecoli,2024-11-26,437
+wayback_20241209083216.html,Thekwini,enterococcus,2024-11-25,663
+wayback_20241209083216.html,Vetches,ecoli,2024-11-25,10
+wayback_20241209083216.html,Vetches,enterococcus,2024-11-25,10
+wayback_20241209083216.html,Wedge,ecoli,2024-11-26,355
+wayback_20241209083216.html,Wedge,enterococcus,2024-11-25,10
+wayback_20241209083216.html,UShaka,ecoli,2024-11-25,86
+wayback_20241209083216.html,UShaka,enterococcus,2024-11-25,30
+wayback_20241209083216.html,Casuerina(Tongaat),ecoli,2024-11-27,31
+wayback_20241209083216.html,Casuerina(Tongaat),enterococcus,2024-11-27,10
+wayback_20241210051142.html,Beachwood,ecoli,2024-11-28,2987
+wayback_20241210051142.html,Beachwood,enterococcus,2024-11-27,31
+wayback_20241210051142.html,Umhlanga Rocks Bronze,ecoli,2024-11-27,295
+wayback_20241210051142.html,Umhlanga Rocks Bronze,enterococcus,2024-11-27,52
+wayback_20241210051142.html,Glenashley,ecoli,2024-11-28,10462
+wayback_20241210051142.html,Glenashley,enterococcus,2024-11-27,31
+wayback_20241210051142.html,La Mercy,ecoli,2024-11-27,10
+wayback_20241210051142.html,La Mercy,enterococcus,2024-11-27,10
+wayback_20241210051142.html,Umdloti Main,ecoli,2024-11-27,20
+wayback_20241210051142.html,Umdloti Main,enterococcus,2024-11-27,10
+wayback_20241210051142.html,Umdloti South,ecoli,2024-11-27,20
+wayback_20241210051142.html,Umdloti South,enterococcus,2024-11-27,10
+wayback_20241210051142.html,Umdloti Tidal Area,ecoli,2024-11-27,10
+wayback_20241210051142.html,Umdloti Tidal Area,enterococcus,2024-11-27,10
+wayback_20241210051142.html,Umhlanga Rocks Grannys Pool,ecoli,2024-11-27,350
+wayback_20241210051142.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-11-27,195
+wayback_20241210051142.html,Umhlanga Rocks Lighthouse,ecoli,2024-11-27,241
+wayback_20241210051142.html,Umhlanga Rocks Lighthouse,enterococcus,2024-11-27,10
+wayback_20241210051142.html,Umhlanga Rocks Main,ecoli,2024-11-27,464
+wayback_20241210051142.html,Umhlanga Rocks Main,enterococcus,2024-11-27,20
+wayback_20241210051142.html,Virginia,ecoli,2024-11-28,4611
+wayback_20241210051142.html,Virginia,enterococcus,2024-11-27,1014
+wayback_20241210051142.html,Westbrook,ecoli,2024-11-27,355
+wayback_20241210051142.html,Westbrook,enterococcus,2024-11-27,20
+wayback_20241210051142.html,Amanzimtoti Main,ecoli,2024-12-02,441
+wayback_20241210051142.html,Amanzimtoti Main,enterococcus,2024-12-02,122
+wayback_20241210051142.html,Amanzimtoti Pipeline,ecoli,2024-12-02,213
+wayback_20241210051142.html,Amanzimtoti Pipeline,enterococcus,2024-12-02,10
+wayback_20241210051142.html,Dakota (Umbogintwini),ecoli,2024-11-27,24196
+wayback_20241210051142.html,Dakota (Umbogintwini),enterococcus,2024-11-26,537
+wayback_20241210051142.html,Isipingo,ecoli,2024-11-27,1223
+wayback_20241210051142.html,Isipingo,enterococcus,2024-11-26,31
+wayback_20241210051142.html,Karridene,ecoli,2024-12-02,10
+wayback_20241210051142.html,Karridene,enterococcus,2024-12-02,10
+wayback_20241210051142.html,Reunion,ecoli,2024-11-27,3130
+wayback_20241210051142.html,Reunion,enterococcus,2024-11-26,295
+wayback_20241210051142.html,Umgababa,ecoli,2024-12-02,10
+wayback_20241210051142.html,Umgababa,enterococcus,2024-12-02,10
+wayback_20241210051142.html,Umkomaas,ecoli,2024-12-02,279
+wayback_20241210051142.html,Umkomaas,enterococcus,2024-12-02,109
+wayback_20241210051142.html,Warner,ecoli,2024-12-02,487
+wayback_20241210051142.html,Warner,enterococcus,2024-12-02,3654
+wayback_20241210051142.html,Winklespruit Beach,ecoli,2024-12-02,63
+wayback_20241210051142.html,Winklespruit Beach,enterococcus,2024-12-02,31
+wayback_20241210051142.html,Ansteys,ecoli,2024-11-27,3076
+wayback_20241210051142.html,Ansteys,enterococcus,2024-11-26,246
+wayback_20241210051142.html,Ansteys (Right side of pools),ecoli,2024-11-26,20
+wayback_20241210051142.html,Ansteys (Right side of pools),enterococcus,2024-11-26,10
+wayback_20241210051142.html,Brighton,ecoli,2024-11-26,51
+wayback_20241210051142.html,Brighton,enterococcus,2024-11-26,10
+wayback_20241210051142.html,Garvies,ecoli,2024-11-26,10
+wayback_20241210051142.html,Garvies,enterococcus,2024-11-26,10
+wayback_20241210051142.html,Treasure,ecoli,2024-11-26,10
+wayback_20241210051142.html,Treasure,enterococcus,2024-11-26,10
+wayback_20241210051142.html,Umlaas,ecoli,2024-11-27,24196
+wayback_20241210051142.html,Umlaas,enterococcus,2024-11-26,1259
+wayback_20241210051142.html,Addington,ecoli,2024-11-25,218
+wayback_20241210051142.html,Addington,enterococcus,2024-11-25,62
+wayback_20241210051142.html,Battery,ecoli,2024-11-29,109
+wayback_20241210051142.html,Battery,enterococcus,2024-11-25,203
+wayback_20241210051142.html,Bay Of Plenty,ecoli,2024-11-29,145
+wayback_20241210051142.html,Bay Of Plenty,enterococcus,2024-11-25,75
+wayback_20241210051142.html,Blue Lagoon - Umgeni,ecoli,2024-11-26,448
+wayback_20241210051142.html,Blue Lagoon - Umgeni,enterococcus,2024-11-25,1483
+wayback_20241210051142.html,Country Club,ecoli,2024-11-26,364
+wayback_20241210051142.html,Country Club,enterococcus,2024-11-25,906
+wayback_20241210051142.html,Dunes - Suncoast,ecoli,2024-11-29,173
+wayback_20241210051142.html,Dunes - Suncoast,enterococcus,2024-11-25,262
+wayback_20241210051142.html,Laguna,ecoli,2024-11-26,311
+wayback_20241210051142.html,Laguna,enterococcus,2024-11-25,1054
+wayback_20241210051142.html,North,ecoli,2024-11-26,373
+wayback_20241210051142.html,North,enterococcus,2024-11-25,73
+wayback_20241210051142.html,South,ecoli,2024-11-26,146
+wayback_20241210051142.html,South,enterococcus,2024-11-25,52
+wayback_20241210051142.html,Thekwini,ecoli,2024-11-26,437
+wayback_20241210051142.html,Thekwini,enterococcus,2024-11-25,663
+wayback_20241210051142.html,Vetches,ecoli,2024-11-25,10
+wayback_20241210051142.html,Vetches,enterococcus,2024-11-25,10
+wayback_20241210051142.html,Wedge,ecoli,2024-11-26,355
+wayback_20241210051142.html,Wedge,enterococcus,2024-11-25,10
+wayback_20241210051142.html,UShaka,ecoli,2024-11-25,86
+wayback_20241210051142.html,UShaka,enterococcus,2024-11-25,30
+wayback_20241210051142.html,Casuerina(Tongaat),ecoli,2024-11-27,31
+wayback_20241210051142.html,Casuerina(Tongaat),enterococcus,2024-11-27,10
+wayback_20241230150033.html,Beachwood,ecoli,2024-12-11,253
+wayback_20241230150033.html,Beachwood,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umhlanga Rocks Bronze,ecoli,2024-12-23,10
+wayback_20241230150033.html,Umhlanga Rocks Bronze,enterococcus,2024-12-11,52
+wayback_20241230150033.html,Glenashley,ecoli,2024-12-11,226
+wayback_20241230150033.html,Glenashley,enterococcus,2024-12-11,74
+wayback_20241230150033.html,La Mercy,ecoli,2024-12-11,10
+wayback_20241230150033.html,La Mercy,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umdloti Main,ecoli,2024-12-22,75
+wayback_20241230150033.html,Umdloti Main,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umdloti South,ecoli,2024-12-11,10
+wayback_20241230150033.html,Umdloti South,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umdloti Tidal Area,ecoli,2024-12-11,10
+wayback_20241230150033.html,Umdloti Tidal Area,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umhlanga Rocks Grannys Pool,ecoli,2024-12-11,52
+wayback_20241230150033.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Umhlanga Rocks Lighthouse,ecoli,2024-12-11,97
+wayback_20241230150033.html,Umhlanga Rocks Lighthouse,enterococcus,2024-12-11,20
+wayback_20241230150033.html,Umhlanga Rocks Main,ecoli,2024-12-22,364
+wayback_20241230150033.html,Umhlanga Rocks Main,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Virginia,ecoli,2024-12-11,298
+wayback_20241230150033.html,Virginia,enterococcus,2024-12-11,10
+wayback_20241230150033.html,Westbrook,ecoli,2024-12-22,31
+wayback_20241230150033.html,Westbrook,enterococcus,2024-12-11,379
+wayback_20241230150033.html,Amanzimtoti Main,ecoli,2024-12-23,10
+wayback_20241230150033.html,Amanzimtoti Main,enterococcus,2024-12-09,10
+wayback_20241230150033.html,Amanzimtoti Pipeline,ecoli,2024-12-23,10
+wayback_20241230150033.html,Amanzimtoti Pipeline,enterococcus,2024-12-09,41
+wayback_20241230150033.html,Dakota (Umbogintwini),ecoli,2024-12-12,41
+wayback_20241230150033.html,Dakota (Umbogintwini),enterococcus,2024-12-12,10
+wayback_20241230150033.html,Isipingo,ecoli,2024-12-12,1296
+wayback_20241230150033.html,Isipingo,enterococcus,2024-12-12,10
+wayback_20241230150033.html,Karridene,ecoli,2024-12-22,10
+wayback_20241230150033.html,Karridene,enterococcus,2024-12-09,10
+wayback_20241230150033.html,Reunion,ecoli,2024-12-22,173
+wayback_20241230150033.html,Reunion,enterococcus,2024-12-12,63
+wayback_20241230150033.html,Umgababa,ecoli,2024-12-22,10
+wayback_20241230150033.html,Umgababa,enterococcus,2024-12-09,108
+wayback_20241230150033.html,Umkomaas,ecoli,2024-12-09,10
+wayback_20241230150033.html,Umkomaas,enterococcus,2024-12-09,30
+wayback_20241230150033.html,Warner,ecoli,2024-12-09,142
+wayback_20241230150033.html,Warner,enterococcus,2024-12-09,20
+wayback_20241230150033.html,Winklespruit Beach,ecoli,2024-12-22,428
+wayback_20241230150033.html,Winklespruit Beach,enterococcus,2024-12-09,20
+wayback_20241230150033.html,Ansteys,ecoli,2024-12-23,749
+wayback_20241230150033.html,Ansteys,enterococcus,2024-12-12,404
+wayback_20241230150033.html,Ansteys (Right side of pools),ecoli,2024-12-12,10
+wayback_20241230150033.html,Ansteys (Right side of pools),enterococcus,2024-12-12,10
+wayback_20241230150033.html,Brighton,ecoli,2024-12-22,369
+wayback_20241230150033.html,Brighton,enterococcus,2024-12-12,10
+wayback_20241230150033.html,Garvies,ecoli,2024-12-12,51
+wayback_20241230150033.html,Garvies,enterococcus,2024-12-12,10
+wayback_20241230150033.html,Treasure,ecoli,2024-12-12,10
+wayback_20241230150033.html,Treasure,enterococcus,2024-12-12,10
+wayback_20241230150033.html,Umlaas,ecoli,2024-12-13,24196
+wayback_20241230150033.html,Umlaas,enterococcus,2024-12-12,520
+wayback_20241230150033.html,Addington,ecoli,2024-12-22,161
+wayback_20241230150033.html,Addington,enterococcus,2024-12-10,10
+wayback_20241230150033.html,Battery,ecoli,2024-12-22,305
+wayback_20241230150033.html,Battery,enterococcus,2024-12-10,20
+wayback_20241230150033.html,Bay Of Plenty,ecoli,2024-12-22,238
+wayback_20241230150033.html,Bay Of Plenty,enterococcus,2024-12-10,10
+wayback_20241230150033.html,Blue Lagoon - Umgeni,ecoli,2024-12-11,189
+wayback_20241230150033.html,Blue Lagoon - Umgeni,enterococcus,2024-12-10,20
+wayback_20241230150033.html,Country Club,ecoli,2024-12-23,933
+wayback_20241230150033.html,Country Club,enterococcus,2024-12-10,63
+wayback_20241230150033.html,Dunes - Suncoast,ecoli,2024-12-10,331
+wayback_20241230150033.html,Dunes - Suncoast,enterococcus,2024-12-10,30
+wayback_20241230150033.html,Laguna,ecoli,2024-12-22,465
+wayback_20241230150033.html,Laguna,enterococcus,2024-12-10,20
+wayback_20241230150033.html,North,ecoli,2024-12-22,292
+wayback_20241230150033.html,North,enterococcus,2024-12-10,20
+wayback_20241230150033.html,South,ecoli,2024-12-22,241
+wayback_20241230150033.html,South,enterococcus,2024-12-10,10
+wayback_20241230150033.html,Thekwini,ecoli,2024-12-22,336
+wayback_20241230150033.html,Thekwini,enterococcus,2024-12-10,31
+wayback_20241230150033.html,Vetches,ecoli,2024-12-22,389
+wayback_20241230150033.html,Vetches,enterococcus,2024-12-10,10
+wayback_20241230150033.html,Wedge,ecoli,2024-12-22,86
+wayback_20241230150033.html,Wedge,enterococcus,2024-12-10,10
+wayback_20241230150033.html,UShaka,ecoli,2024-12-22,10
+wayback_20241230150033.html,UShaka,enterococcus,2024-12-10,20
+wayback_20241230150033.html,Casuerina(Tongaat),ecoli,2024-12-11,41
+wayback_20241230150033.html,Casuerina(Tongaat),enterococcus,2024-12-11,10
+wayback_20250109215334.html,Beachwood,ecoli,2024-12-11,253
+wayback_20250109215334.html,Beachwood,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umhlanga Rocks Bronze,ecoli,2024-12-23,10
+wayback_20250109215334.html,Umhlanga Rocks Bronze,enterococcus,2024-12-11,52
+wayback_20250109215334.html,Glenashley,ecoli,2024-12-11,226
+wayback_20250109215334.html,Glenashley,enterococcus,2024-12-11,74
+wayback_20250109215334.html,La Mercy,ecoli,2024-12-11,10
+wayback_20250109215334.html,La Mercy,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umdloti Main,ecoli,2024-12-22,75
+wayback_20250109215334.html,Umdloti Main,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umdloti South,ecoli,2024-12-11,10
+wayback_20250109215334.html,Umdloti South,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umdloti Tidal Area,ecoli,2024-12-11,10
+wayback_20250109215334.html,Umdloti Tidal Area,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umhlanga Rocks Grannys Pool,ecoli,2024-12-11,52
+wayback_20250109215334.html,Umhlanga Rocks Grannys Pool,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Umhlanga Rocks Lighthouse,ecoli,2024-12-11,97
+wayback_20250109215334.html,Umhlanga Rocks Lighthouse,enterococcus,2024-12-11,20
+wayback_20250109215334.html,Umhlanga Rocks Main,ecoli,2024-12-22,364
+wayback_20250109215334.html,Umhlanga Rocks Main,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Virginia,ecoli,2024-12-11,298
+wayback_20250109215334.html,Virginia,enterococcus,2024-12-11,10
+wayback_20250109215334.html,Westbrook,ecoli,2024-12-22,31
+wayback_20250109215334.html,Westbrook,enterococcus,2024-12-11,379
+wayback_20250109215334.html,Amanzimtoti Main,ecoli,2024-12-23,10
+wayback_20250109215334.html,Amanzimtoti Main,enterococcus,2024-12-09,10
+wayback_20250109215334.html,Amanzimtoti Pipeline,ecoli,2024-12-23,10
+wayback_20250109215334.html,Amanzimtoti Pipeline,enterococcus,2024-12-09,41
+wayback_20250109215334.html,Dakota (Umbogintwini),ecoli,2024-12-12,41
+wayback_20250109215334.html,Dakota (Umbogintwini),enterococcus,2024-12-12,10
+wayback_20250109215334.html,Isipingo,ecoli,2024-12-12,1296
+wayback_20250109215334.html,Isipingo,enterococcus,2024-12-12,10
+wayback_20250109215334.html,Karridene,ecoli,2024-12-22,10
+wayback_20250109215334.html,Karridene,enterococcus,2024-12-09,10
+wayback_20250109215334.html,Reunion,ecoli,2024-12-22,173
+wayback_20250109215334.html,Reunion,enterococcus,2024-12-12,63
+wayback_20250109215334.html,Umgababa,ecoli,2024-12-22,10
+wayback_20250109215334.html,Umgababa,enterococcus,2024-12-09,108
+wayback_20250109215334.html,Umkomaas,ecoli,2024-12-09,10
+wayback_20250109215334.html,Umkomaas,enterococcus,2024-12-09,30
+wayback_20250109215334.html,Warner,ecoli,2024-12-09,142
+wayback_20250109215334.html,Warner,enterococcus,2024-12-09,20
+wayback_20250109215334.html,Winklespruit Beach,ecoli,2024-12-30,20
+wayback_20250109215334.html,Winklespruit Beach,enterococcus,2024-12-09,20
+wayback_20250109215334.html,Ansteys,ecoli,2024-12-23,749
+wayback_20250109215334.html,Ansteys,enterococcus,2024-12-12,404
+wayback_20250109215334.html,Ansteys (Right side of pools),ecoli,2024-12-12,10
+wayback_20250109215334.html,Ansteys (Right side of pools),enterococcus,2024-12-12,10
+wayback_20250109215334.html,Brighton,ecoli,2024-12-22,369
+wayback_20250109215334.html,Brighton,enterococcus,2024-12-12,10
+wayback_20250109215334.html,Garvies,ecoli,2024-12-12,51
+wayback_20250109215334.html,Garvies,enterococcus,2024-12-12,10
+wayback_20250109215334.html,Treasure,ecoli,2024-12-12,10
+wayback_20250109215334.html,Treasure,enterococcus,2024-12-12,10
+wayback_20250109215334.html,Umlaas,ecoli,2024-12-13,24196
+wayback_20250109215334.html,Umlaas,enterococcus,2024-12-12,520
+wayback_20250109215334.html,Addington,ecoli,2024-12-22,161
+wayback_20250109215334.html,Addington,enterococcus,2024-12-10,10
+wayback_20250109215334.html,Battery,ecoli,2024-12-22,305
+wayback_20250109215334.html,Battery,enterococcus,2024-12-10,20
+wayback_20250109215334.html,Bay Of Plenty,ecoli,2024-12-22,238
+wayback_20250109215334.html,Bay Of Plenty,enterococcus,2024-12-10,10
+wayback_20250109215334.html,Blue Lagoon - Umgeni,ecoli,2024-12-11,189
+wayback_20250109215334.html,Blue Lagoon - Umgeni,enterococcus,2024-12-10,20
+wayback_20250109215334.html,Country Club,ecoli,2024-12-30,1483
+wayback_20250109215334.html,Country Club,enterococcus,2024-12-10,63
+wayback_20250109215334.html,Dunes - Suncoast,ecoli,2024-12-10,331
+wayback_20250109215334.html,Dunes - Suncoast,enterococcus,2024-12-10,30
+wayback_20250109215334.html,Laguna,ecoli,2024-12-22,465
+wayback_20250109215334.html,Laguna,enterococcus,2024-12-10,20
+wayback_20250109215334.html,North,ecoli,2024-12-22,292
+wayback_20250109215334.html,North,enterococcus,2024-12-10,20
+wayback_20250109215334.html,South,ecoli,2024-12-22,241
+wayback_20250109215334.html,South,enterococcus,2024-12-10,10
+wayback_20250109215334.html,Thekwini,ecoli,2024-12-22,336
+wayback_20250109215334.html,Thekwini,enterococcus,2024-12-10,31
+wayback_20250109215334.html,Vetches,ecoli,2024-12-22,389
+wayback_20250109215334.html,Vetches,enterococcus,2024-12-10,10
+wayback_20250109215334.html,Wedge,ecoli,2024-12-22,86
+wayback_20250109215334.html,Wedge,enterococcus,2024-12-10,10
+wayback_20250109215334.html,UShaka,ecoli,2024-12-22,10
+wayback_20250109215334.html,UShaka,enterococcus,2024-12-10,20
+wayback_20250109215334.html,Casuerina(Tongaat),ecoli,2024-12-11,41
+wayback_20250109215334.html,Casuerina(Tongaat),enterococcus,2024-12-11,10
+wayback_20250218123214.html,Beachwood,ecoli,2025-02-05,20
+wayback_20250218123214.html,Beachwood,enterococcus,2025-02-05,10
+wayback_20250218123214.html,Umhlanga Rocks Bronze,ecoli,2025-02-05,74
+wayback_20250218123214.html,Umhlanga Rocks Bronze,enterococcus,2025-02-05,20
+wayback_20250218123214.html,Glenashley,ecoli,2025-02-05,73
+wayback_20250218123214.html,Glenashley,enterococcus,2025-02-05,10
+wayback_20250218123214.html,La Mercy,ecoli,2025-02-05,10
+wayback_20250218123214.html,La Mercy,enterococcus,2025-02-05,10
+wayback_20250218123214.html,Umdloti Main,ecoli,2025-02-05,10
+wayback_20250218123214.html,Umdloti Main,enterococcus,2025-02-05,20
+wayback_20250218123214.html,Umdloti South,ecoli,2025-02-05,20
+wayback_20250218123214.html,Umdloti South,enterococcus,2025-02-05,10
+wayback_20250218123214.html,Umdloti Tidal Area,ecoli,2025-02-05,31
+wayback_20250218123214.html,Umdloti Tidal Area,enterococcus,2025-02-05,63
+wayback_20250218123214.html,Umhlanga Rocks Grannys Pool,ecoli,2025-02-05,97
+wayback_20250218123214.html,Umhlanga Rocks Grannys Pool,enterococcus,2025-02-05,109
+wayback_20250218123214.html,Umhlanga Rocks Lighthouse,ecoli,2025-02-05,231
+wayback_20250218123214.html,Umhlanga Rocks Lighthouse,enterococcus,2025-02-05,109
+wayback_20250218123214.html,Umhlanga Rocks Main,ecoli,2025-02-05,10
+wayback_20250218123214.html,Umhlanga Rocks Main,enterococcus,2025-02-05,10
+wayback_20250218123214.html,Virginia,ecoli,2025-02-05,108
+wayback_20250218123214.html,Virginia,enterococcus,2025-02-05,31
+wayback_20250218123214.html,Westbrook,ecoli,2025-02-05,52
+wayback_20250218123214.html,Westbrook,enterococcus,2025-02-05,10
+wayback_20250218123214.html,Amanzimtoti Main,ecoli,2025-02-04,41
+wayback_20250218123214.html,Amanzimtoti Main,enterococcus,2025-02-04,148
+wayback_20250218123214.html,Amanzimtoti Pipeline,ecoli,2025-02-04,41
+wayback_20250218123214.html,Amanzimtoti Pipeline,enterococcus,2025-02-04,10
+wayback_20250218123214.html,Dakota (Umbogintwini),ecoli,2025-02-06,52
+wayback_20250218123214.html,Dakota (Umbogintwini),enterococcus,2025-02-06,10
+wayback_20250218123214.html,Isipingo,ecoli,2025-02-10,2909
+wayback_20250218123214.html,Isipingo,enterococcus,2025-02-06,51
+wayback_20250218123214.html,Karridene,ecoli,2025-02-04,10
+wayback_20250218123214.html,Karridene,enterococcus,2025-02-04,10
+wayback_20250218123214.html,Reunion,ecoli,2025-02-10,2143
+wayback_20250218123214.html,Reunion,enterococcus,2025-02-06,4884
+wayback_20250218123214.html,Umgababa,ecoli,2025-02-04,10
+wayback_20250218123214.html,Umgababa,enterococcus,2025-02-04,41
+wayback_20250218123214.html,Umkomaas,ecoli,2025-02-04,135
+wayback_20250218123214.html,Umkomaas,enterococcus,2025-02-04,107
+wayback_20250218123214.html,Warner,ecoli,2025-02-05,1223
+wayback_20250218123214.html,Warner,enterococcus,2025-02-04,74
+wayback_20250218123214.html,Winklespruit Beach,ecoli,2025-02-04,20
+wayback_20250218123214.html,Winklespruit Beach,enterococcus,2025-02-04,10
+wayback_20250218123214.html,Ansteys,ecoli,2025-02-10,24196
+wayback_20250218123214.html,Ansteys,enterococcus,2025-02-06,233
+wayback_20250218123214.html,Ansteys (Right side of pools),ecoli,2025-02-06,262
+wayback_20250218123214.html,Ansteys (Right side of pools),enterococcus,2025-02-06,20
+wayback_20250218123214.html,Brighton,ecoli,2025-02-06,243
+wayback_20250218123214.html,Brighton,enterococcus,2025-02-06,73
+wayback_20250218123214.html,Garvies,ecoli,2025-02-06,96
+wayback_20250218123214.html,Garvies,enterococcus,2025-02-06,10
+wayback_20250218123214.html,Treasure,ecoli,2025-02-06,158
+wayback_20250218123214.html,Treasure,enterococcus,2025-02-06,31
+wayback_20250218123214.html,Umlaas,ecoli,2025-02-10,6867
+wayback_20250218123214.html,Umlaas,enterococcus,2025-02-06,1439
+wayback_20250218123214.html,Addington,ecoli,2025-02-03,364
+wayback_20250218123214.html,Addington,enterococcus,2025-02-03,41
+wayback_20250218123214.html,Battery,ecoli,2025-02-03,199
+wayback_20250218123214.html,Battery,enterococcus,2025-02-03,75
+wayback_20250218123214.html,Bay Of Plenty,ecoli,2025-02-03,97
+wayback_20250218123214.html,Bay Of Plenty,enterococcus,2025-02-03,10
+wayback_20250218123214.html,Blue Lagoon - Umgeni,ecoli,2025-02-04,12997
+wayback_20250218123214.html,Blue Lagoon - Umgeni,enterococcus,2025-02-03,201
+wayback_20250218123214.html,Country Club,ecoli,2025-02-04,20
+wayback_20250218123214.html,Country Club,enterococcus,2025-02-03,52
+wayback_20250218123214.html,Dunes - Suncoast,ecoli,2025-02-03,160
+wayback_20250218123214.html,Dunes - Suncoast,enterococcus,2025-02-03,10
+wayback_20250218123214.html,Laguna,ecoli,2025-02-04,12997
+wayback_20250218123214.html,Laguna,enterococcus,2025-02-03,292
+wayback_20250218123214.html,North,ecoli,2025-02-03,134
+wayback_20250218123214.html,North,enterococcus,2025-02-03,10
+wayback_20250218123214.html,South,ecoli,2025-02-04,10
+wayback_20250218123214.html,South,enterococcus,2025-02-03,173
+wayback_20250218123214.html,Thekwini,ecoli,2025-02-04,10
+wayback_20250218123214.html,Thekwini,enterococcus,2025-02-03,110
+wayback_20250218123214.html,Vetches,ecoli,2025-02-03,393
+wayback_20250218123214.html,Vetches,enterococcus,2025-02-03,20
+wayback_20250218123214.html,Wedge,ecoli,2025-02-04,10
+wayback_20250218123214.html,Wedge,enterococcus,2025-02-03,231
+wayback_20250218123214.html,UShaka,ecoli,2025-02-03,345
+wayback_20250218123214.html,UShaka,enterococcus,2025-02-03,10
+wayback_20250218123214.html,Casuerina(Tongaat),ecoli,2025-02-05,86
+wayback_20250218123214.html,Casuerina(Tongaat),enterococcus,2025-02-05,10
+wayback_20250222114756.html,Beachwood,ecoli,2025-02-20,1515
+wayback_20250222114756.html,Beachwood,enterococcus,2025-02-19,1234
+wayback_20250222114756.html,Umhlanga Rocks Bronze,ecoli,2025-02-20,1259
+wayback_20250222114756.html,Umhlanga Rocks Bronze,enterococcus,2025-02-19,315
+wayback_20250222114756.html,Glenashley,ecoli,2025-02-19,131
+wayback_20250222114756.html,Glenashley,enterococcus,2025-02-19,86
+wayback_20250222114756.html,La Mercy,ecoli,2025-02-20,6867
+wayback_20250222114756.html,La Mercy,enterococcus,2025-02-19,318
+wayback_20250222114756.html,Umdloti Main,ecoli,2025-02-19,218
+wayback_20250222114756.html,Umdloti Main,enterococcus,2025-02-19,134
+wayback_20250222114756.html,Umdloti South,ecoli,2025-02-19,272
+wayback_20250222114756.html,Umdloti South,enterococcus,2025-02-19,213
+wayback_20250222114756.html,Umdloti Tidal Area,ecoli,2025-02-19,74
+wayback_20250222114756.html,Umdloti Tidal Area,enterococcus,2025-02-19,20
+wayback_20250222114756.html,Umhlanga Rocks Grannys Pool,ecoli,2025-02-20,1723
+wayback_20250222114756.html,Umhlanga Rocks Grannys Pool,enterococcus,2025-02-19,717
+wayback_20250222114756.html,Umhlanga Rocks Lighthouse,ecoli,2025-02-19,399
+wayback_20250222114756.html,Umhlanga Rocks Lighthouse,enterococcus,2025-02-19,1259
+wayback_20250222114756.html,Umhlanga Rocks Main,ecoli,2025-02-20,933
+wayback_20250222114756.html,Umhlanga Rocks Main,enterococcus,2025-02-19,441
+wayback_20250222114756.html,Virginia,ecoli,2025-02-19,173
+wayback_20250222114756.html,Virginia,enterococcus,2025-02-19,428
+wayback_20250222114756.html,Westbrook,ecoli,2025-02-20,733
+wayback_20250222114756.html,Westbrook,enterococcus,2025-02-19,644
+wayback_20250222114756.html,Amanzimtoti Main,ecoli,2025-02-04,41
+wayback_20250222114756.html,Amanzimtoti Main,enterococcus,2025-02-04,161
+wayback_20250222114756.html,Amanzimtoti Pipeline,ecoli,2025-02-04,41
+wayback_20250222114756.html,Amanzimtoti Pipeline,enterococcus,2025-02-04,10
+wayback_20250222114756.html,Dakota (Umbogintwini),ecoli,2025-02-17,20
+wayback_20250222114756.html,Dakota (Umbogintwini),enterococcus,2025-02-17,10
+wayback_20250222114756.html,Isipingo,ecoli,2025-02-17,292
+wayback_20250222114756.html,Isipingo,enterococcus,2025-02-17,52
+wayback_20250222114756.html,Karridene,ecoli,2025-02-04,10
+wayback_20250222114756.html,Karridene,enterococcus,2025-02-04,10
+wayback_20250222114756.html,Reunion,ecoli,2025-02-18,24196
+wayback_20250222114756.html,Reunion,enterococcus,2025-02-17,6867
+wayback_20250222114756.html,Umgababa,ecoli,2025-02-04,10
+wayback_20250222114756.html,Umgababa,enterococcus,2025-02-04,41
+wayback_20250222114756.html,Umkomaas,ecoli,2025-02-04,135
+wayback_20250222114756.html,Umkomaas,enterococcus,2025-02-04,107
+wayback_20250222114756.html,Warner,ecoli,2025-02-05,1223
+wayback_20250222114756.html,Warner,enterococcus,2025-02-04,74
+wayback_20250222114756.html,Winklespruit Beach,ecoli,2025-02-04,20
+wayback_20250222114756.html,Winklespruit Beach,enterococcus,2025-02-04,10
+wayback_20250222114756.html,Ansteys,ecoli,2025-02-18,12997
+wayback_20250222114756.html,Ansteys,enterococcus,2025-02-17,520
+wayback_20250222114756.html,Ansteys (Right side of pools),ecoli,2025-02-17,31
+wayback_20250222114756.html,Ansteys (Right side of pools),enterococcus,2025-02-17,10
+wayback_20250222114756.html,Brighton,ecoli,2025-02-17,20
+wayback_20250222114756.html,Brighton,enterococcus,2025-02-17,10
+wayback_20250222114756.html,Garvies,ecoli,2025-02-17,41
+wayback_20250222114756.html,Garvies,enterococcus,2025-02-17,10
+wayback_20250222114756.html,Treasure,ecoli,2025-02-18,1968
+wayback_20250222114756.html,Treasure,enterococcus,2025-02-17,2613
+wayback_20250222114756.html,Umlaas,ecoli,2025-02-18,2489
+wayback_20250222114756.html,Umlaas,enterococcus,2025-02-17,5475
+wayback_20250222114756.html,Addington,ecoli,2025-02-18,350
+wayback_20250222114756.html,Addington,enterococcus,2025-02-18,10
+wayback_20250222114756.html,Battery,ecoli,2025-02-19,708
+wayback_20250222114756.html,Battery,enterococcus,2025-02-18,63
+wayback_20250222114756.html,Bay Of Plenty,ecoli,2025-02-19,135
+wayback_20250222114756.html,Bay Of Plenty,enterococcus,2025-02-18,98
+wayback_20250222114756.html,Blue Lagoon - Umgeni,ecoli,2025-02-19,5172
+wayback_20250222114756.html,Blue Lagoon - Umgeni,enterococcus,2025-02-18,171
+wayback_20250222114756.html,Country Club,ecoli,2025-02-19,336
+wayback_20250222114756.html,Country Club,enterococcus,2025-02-18,52
+wayback_20250222114756.html,Dunes - Suncoast,ecoli,2025-02-19,425
+wayback_20250222114756.html,Dunes - Suncoast,enterococcus,2025-02-18,85
+wayback_20250222114756.html,Laguna,ecoli,2025-02-19,4611
+wayback_20250222114756.html,Laguna,enterococcus,2025-02-18,96
+wayback_20250222114756.html,North,ecoli,2025-02-19,197
+wayback_20250222114756.html,North,enterococcus,2025-02-18,98
+wayback_20250222114756.html,South,ecoli,2025-02-19,175
+wayback_20250222114756.html,South,enterococcus,2025-02-18,75
+wayback_20250222114756.html,Thekwini,ecoli,2025-02-19,3255
+wayback_20250222114756.html,Thekwini,enterococcus,2025-02-18,97
+wayback_20250222114756.html,Vetches,ecoli,2025-02-18,158
+wayback_20250222114756.html,Vetches,enterococcus,2025-02-18,10
+wayback_20250222114756.html,Wedge,ecoli,2025-02-19,98
+wayback_20250222114756.html,Wedge,enterococcus,2025-02-18,63
+wayback_20250222114756.html,UShaka,ecoli,2025-02-18,299
+wayback_20250222114756.html,UShaka,enterococcus,2025-02-18,10
+wayback_20250222114756.html,Casuerina(Tongaat),ecoli,2025-02-19,450
+wayback_20250222114756.html,Casuerina(Tongaat),enterococcus,2025-02-19,441
+wayback_20250713203253.html,Beachwood,ecoli,2025-07-08,5172
+wayback_20250713203253.html,Beachwood,enterococcus,2025-07-07,309
+wayback_20250713203253.html,Umhlanga Rocks Bronze,ecoli,2025-07-07,216
+wayback_20250713203253.html,Umhlanga Rocks Bronze,enterococcus,2025-07-07,121
+wayback_20250713203253.html,Glenashley,ecoli,2025-07-08,4352
+wayback_20250713203253.html,Glenashley,enterococcus,2025-07-07,450
+wayback_20250713203253.html,La Mercy,ecoli,2025-07-07,85
+wayback_20250713203253.html,La Mercy,enterococcus,2025-07-07,10
+wayback_20250713203253.html,Umdloti Main,ecoli,2025-07-07,189
+wayback_20250713203253.html,Umdloti Main,enterococcus,2025-07-07,108
+wayback_20250713203253.html,Umdloti South,ecoli,2025-07-07,132
+wayback_20250713203253.html,Umdloti South,enterococcus,2025-07-07,52
+wayback_20250713203253.html,Umdloti Tidal Area,ecoli,2025-07-08,30
+wayback_20250713203253.html,Umdloti Tidal Area,enterococcus,2025-07-07,4611
+wayback_20250713203253.html,Umhlanga Rocks Grannys Pool,ecoli,2025-07-07,75
+wayback_20250713203253.html,Umhlanga Rocks Grannys Pool,enterococcus,2025-07-07,20
+wayback_20250713203253.html,Umhlanga Rocks Lighthouse,ecoli,2025-07-07,108
+wayback_20250713203253.html,Umhlanga Rocks Lighthouse,enterococcus,2025-07-07,96
+wayback_20250713203253.html,Umhlanga Rocks Main,ecoli,2025-07-07,213
+wayback_20250713203253.html,Umhlanga Rocks Main,enterococcus,2025-07-07,63
+wayback_20250713203253.html,Virginia,ecoli,2025-07-08,15531
+wayback_20250713203253.html,Virginia,enterococcus,2025-07-07,341
+wayback_20250713203253.html,Westbrook,ecoli,2025-07-08,9208
+wayback_20250713203253.html,Westbrook,enterococcus,2025-07-07,2909
+wayback_20250713203253.html,Amanzimtoti Main,ecoli,2025-06-25,74
+wayback_20250713203253.html,Amanzimtoti Main,enterococcus,2025-06-25,10
+wayback_20250713203253.html,Amanzimtoti Pipeline,ecoli,2025-06-25,63
+wayback_20250713203253.html,Amanzimtoti Pipeline,enterococcus,2025-06-25,10
+wayback_20250713203253.html,Dakota (Umbogintwini),ecoli,2025-07-11,7701
+wayback_20250713203253.html,Dakota (Umbogintwini),enterococcus,2025-07-10,3873
+wayback_20250713203253.html,Isipingo,ecoli,2025-07-10,84
+wayback_20250713203253.html,Isipingo,enterococcus,2025-07-10,10
+wayback_20250713203253.html,Karridene,ecoli,2025-06-25,10
+wayback_20250713203253.html,Karridene,enterococcus,2025-06-25,10
+wayback_20250713203253.html,Reunion,ecoli,2025-07-10,10
+wayback_20250713203253.html,Reunion,enterococcus,2025-07-10,243
+wayback_20250713203253.html,Umgababa,ecoli,2025-06-25,10
+wayback_20250713203253.html,Umgababa,enterococcus,2025-06-25,10
+wayback_20250713203253.html,Umkomaas,ecoli,2025-06-25,146
+wayback_20250713203253.html,Umkomaas,enterococcus,2025-06-25,52
+wayback_20250713203253.html,Warner,ecoli,2025-06-25,109
+wayback_20250713203253.html,Warner,enterococcus,2025-06-25,41
+wayback_20250713203253.html,Winklespruit Beach,ecoli,2025-06-25,31
+wayback_20250713203253.html,Winklespruit Beach,enterococcus,2025-06-25,10
+wayback_20250713203253.html,Ansteys,ecoli,2025-07-10,10
+wayback_20250713203253.html,Ansteys,enterococcus,2025-07-10,10
+wayback_20250713203253.html,Ansteys (Right side of pools),ecoli,2025-07-11,20
+wayback_20250713203253.html,Ansteys (Right side of pools),enterococcus,2025-07-10,677
+wayback_20250713203253.html,Brighton,ecoli,2025-07-10,10
+wayback_20250713203253.html,Brighton,enterococcus,2025-07-10,171
+wayback_20250713203253.html,Garvies,ecoli,2025-07-10,10
+wayback_20250713203253.html,Garvies,enterococcus,2025-07-10,30
+wayback_20250713203253.html,Treasure,ecoli,2025-07-10,10
+wayback_20250713203253.html,Treasure,enterococcus,2025-07-10,74
+wayback_20250713203253.html,Umlaas,ecoli,2025-07-11,2755
+wayback_20250713203253.html,Umlaas,enterococcus,2025-07-10,20
+wayback_20250713203253.html,Addington,ecoli,2025-07-08,10
+wayback_20250713203253.html,Addington,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Battery,ecoli,2025-07-08,41
+wayback_20250713203253.html,Battery,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Bay Of Plenty,ecoli,2025-07-08,10
+wayback_20250713203253.html,Bay Of Plenty,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Blue Lagoon - Umgeni,ecoli,2025-07-08,10
+wayback_20250713203253.html,Blue Lagoon - Umgeni,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Country Club,ecoli,2025-07-08,31
+wayback_20250713203253.html,Country Club,enterococcus,2025-07-08,30
+wayback_20250713203253.html,Dunes - Suncoast,ecoli,2025-07-08,20
+wayback_20250713203253.html,Dunes - Suncoast,enterococcus,2025-07-08,20
+wayback_20250713203253.html,Laguna,ecoli,2025-07-08,10
+wayback_20250713203253.html,Laguna,enterococcus,2025-07-08,10
+wayback_20250713203253.html,North,ecoli,2025-07-08,31
+wayback_20250713203253.html,North,enterococcus,2025-07-08,10
+wayback_20250713203253.html,South,ecoli,2025-07-08,10
+wayback_20250713203253.html,South,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Thekwini,ecoli,2025-07-08,31
+wayback_20250713203253.html,Thekwini,enterococcus,2025-07-08,31
+wayback_20250713203253.html,Vetches,ecoli,2025-07-08,10
+wayback_20250713203253.html,Vetches,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Wedge,ecoli,2025-07-08,10
+wayback_20250713203253.html,Wedge,enterococcus,2025-07-08,10
+wayback_20250713203253.html,UShaka,ecoli,2025-07-08,10
+wayback_20250713203253.html,UShaka,enterococcus,2025-07-08,10
+wayback_20250713203253.html,Casuerina(Tongaat),ecoli,2025-07-07,158
+wayback_20250713203253.html,Casuerina(Tongaat),enterococcus,2025-07-07,52
+wayback_20250807125453.html,Beachwood,ecoli,2025-07-23,3873
+wayback_20250807125453.html,Beachwood,enterococcus,2025-07-22,134
+wayback_20250807125453.html,Umhlanga Rocks Bronze,ecoli,2025-07-22,173
+wayback_20250807125453.html,Umhlanga Rocks Bronze,enterococcus,2025-07-22,20
+wayback_20250807125453.html,Glenashley,ecoli,2025-07-23,556
+wayback_20250807125453.html,Glenashley,enterococcus,2025-07-22,146
+wayback_20250807125453.html,La Mercy,ecoli,2025-07-22,10
+wayback_20250807125453.html,La Mercy,enterococcus,2025-07-22,10
+wayback_20250807125453.html,Umdloti Main,ecoli,2025-07-22,10
+wayback_20250807125453.html,Umdloti Main,enterococcus,2025-07-22,10
+wayback_20250807125453.html,Umdloti South,ecoli,2025-07-22,10
+wayback_20250807125453.html,Umdloti South,enterococcus,2025-07-22,10
+wayback_20250807125453.html,Umdloti Tidal Area,ecoli,2025-07-22,10
+wayback_20250807125453.html,Umdloti Tidal Area,enterococcus,2025-07-22,10
+wayback_20250807125453.html,Umhlanga Rocks Grannys Pool,ecoli,2025-07-22,10
+wayback_20250807125453.html,Umhlanga Rocks Grannys Pool,enterococcus,2025-07-22,10
+wayback_20250807125453.html,Umhlanga Rocks Lighthouse,ecoli,2025-07-23,805
+wayback_20250807125453.html,Umhlanga Rocks Lighthouse,enterococcus,2025-07-22,161
+wayback_20250807125453.html,Umhlanga Rocks Main,ecoli,2025-07-22,448
+wayback_20250807125453.html,Umhlanga Rocks Main,enterococcus,2025-07-22,63
+wayback_20250807125453.html,Virginia,ecoli,2025-07-23,2755
+wayback_20250807125453.html,Virginia,enterococcus,2025-07-22,134
+wayback_20250807125453.html,Westbrook,ecoli,2025-07-23,617
+wayback_20250807125453.html,Westbrook,enterococcus,2025-07-22,414
+wayback_20250807125453.html,Amanzimtoti Main,ecoli,2025-07-23,428
+wayback_20250807125453.html,Amanzimtoti Main,enterococcus,2025-07-23,96
+wayback_20250807125453.html,Amanzimtoti Pipeline,ecoli,2025-07-23,259
+wayback_20250807125453.html,Amanzimtoti Pipeline,enterococcus,2025-07-23,132
+wayback_20250807125453.html,Dakota (Umbogintwini),ecoli,2025-07-24,435
+wayback_20250807125453.html,Dakota (Umbogintwini),enterococcus,2025-07-24,201
+wayback_20250807125453.html,Isipingo,ecoli,2025-07-25,3873
+wayback_20250807125453.html,Isipingo,enterococcus,2025-07-24,663
+wayback_20250807125453.html,Karridene,ecoli,2025-07-23,10
+wayback_20250807125453.html,Karridene,enterococcus,2025-07-23,10
+wayback_20250807125453.html,Reunion,ecoli,2025-07-25,19863
+wayback_20250807125453.html,Reunion,enterococcus,2025-07-24,110
+wayback_20250807125453.html,Umgababa,ecoli,2025-07-23,31
+wayback_20250807125453.html,Umgababa,enterococcus,2025-07-23,41
+wayback_20250807125453.html,Umkomaas,ecoli,2025-07-23,241
+wayback_20250807125453.html,Umkomaas,enterococcus,2025-07-23,185
+wayback_20250807125453.html,Warner,ecoli,2025-07-23,10
+wayback_20250807125453.html,Warner,enterococcus,2025-07-23,10
+wayback_20250807125453.html,Winklespruit Beach,ecoli,2025-07-24,4106
+wayback_20250807125453.html,Winklespruit Beach,enterococcus,2025-07-23,457
+wayback_20250807125453.html,Ansteys,ecoli,2025-07-29,862
+wayback_20250807125453.html,Ansteys,enterococcus,2025-07-24,2481
+wayback_20250807125453.html,Ansteys (Right side of pools),ecoli,2025-07-24,10
+wayback_20250807125453.html,Ansteys (Right side of pools),enterococcus,2025-07-24,63
+wayback_20250807125453.html,Brighton,ecoli,2025-07-24,10
+wayback_20250807125453.html,Brighton,enterococcus,2025-07-24,10
+wayback_20250807125453.html,Garvies,ecoli,2025-07-24,10
+wayback_20250807125453.html,Garvies,enterococcus,2025-07-24,10
+wayback_20250807125453.html,Treasure,ecoli,2025-07-24,31
+wayback_20250807125453.html,Treasure,enterococcus,2025-07-24,10
+wayback_20250807125453.html,Umlaas,ecoli,2025-07-25,7701
+wayback_20250807125453.html,Umlaas,enterococcus,2025-07-24,4352
+wayback_20250807125453.html,Addington,ecoli,2025-07-21,355
+wayback_20250807125453.html,Addington,enterococcus,2025-07-21,97
+wayback_20250807125453.html,Battery,ecoli,2025-07-22,121
+wayback_20250807125453.html,Battery,enterococcus,2025-07-21,1076
+wayback_20250807125453.html,Bay Of Plenty,ecoli,2025-07-22,74
+wayback_20250807125453.html,Bay Of Plenty,enterococcus,2025-07-21,75
+wayback_20250807125453.html,Blue Lagoon - Umgeni,ecoli,2025-07-22,187
+wayback_20250807125453.html,Blue Lagoon - Umgeni,enterococcus,2025-07-21,24196
+wayback_20250807125453.html,Country Club,ecoli,2025-07-22,85
+wayback_20250807125453.html,Country Club,enterococcus,2025-07-21,4611
+wayback_20250807125453.html,Dunes - Suncoast,ecoli,2025-07-22,128
+wayback_20250807125453.html,Dunes - Suncoast,enterococcus,2025-07-21,2755
+wayback_20250807125453.html,Laguna,ecoli,2025-07-22,374
+wayback_20250807125453.html,Laguna,enterococcus,2025-07-21,6488
+wayback_20250807125453.html,North,ecoli,2025-07-22,41
+wayback_20250807125453.html,North,enterococcus,2025-07-21,97
+wayback_20250807125453.html,South,ecoli,2025-07-21,241
+wayback_20250807125453.html,South,enterococcus,2025-07-21,74
+wayback_20250807125453.html,Thekwini,ecoli,2025-07-22,160
+wayback_20250807125453.html,Thekwini,enterococcus,2025-07-21,6867
+wayback_20250807125453.html,Vetches,ecoli,2025-07-21,323
+wayback_20250807125453.html,Vetches,enterococcus,2025-07-21,41
+wayback_20250807125453.html,Wedge,ecoli,2025-07-21,488
+wayback_20250807125453.html,Wedge,enterococcus,2025-07-21,84
+wayback_20250807125453.html,UShaka,ecoli,2025-07-21,311
+wayback_20250807125453.html,UShaka,enterococcus,2025-07-21,62
+wayback_20250807125453.html,Casuerina(Tongaat),ecoli,2025-07-22,96
+wayback_20250807125453.html,Casuerina(Tongaat),enterococcus,2025-07-22,30
+wayback_20251201142830.html,Beachwood,ecoli,2025-11-25,4611
+wayback_20251201142830.html,Beachwood,enterococcus,2025-11-25,1860
+wayback_20251201142830.html,Umhlanga Rocks Bronze,ecoli,2025-11-25,1374
+wayback_20251201142830.html,Umhlanga Rocks Bronze,enterococcus,2025-11-25,738
+wayback_20251201142830.html,Glenashley,ecoli,2025-11-25,5475
+wayback_20251201142830.html,Glenashley,enterococcus,2025-11-25,1374
+wayback_20251201142830.html,La Mercy,ecoli,2025-11-25,24196
+wayback_20251201142830.html,La Mercy,enterococcus,2025-11-25,24196
+wayback_20251201142830.html,Umdloti Main,ecoli,2025-11-25,571
+wayback_20251201142830.html,Umdloti Main,enterococcus,2025-11-25,571
+wayback_20251201142830.html,Umdloti South,ecoli,2025-11-25,638
+wayback_20251201142830.html,Umdloti South,enterococcus,2025-11-25,327
+wayback_20251201142830.html,Umdloti Tidal Area,ecoli,2025-11-25,595
+wayback_20251201142830.html,Umdloti Tidal Area,enterococcus,2025-11-25,689
+wayback_20251201142830.html,Umhlanga Rocks Grannys Pool,ecoli,2025-11-25,1904
+wayback_20251201142830.html,Umhlanga Rocks Grannys Pool,enterococcus,2025-11-25,538
+wayback_20251201142830.html,Umhlanga Rocks Lighthouse,ecoli,2025-11-25,3784
+wayback_20251201142830.html,Umhlanga Rocks Lighthouse,enterococcus,2025-11-25,763
+wayback_20251201142830.html,Umhlanga Rocks Main,ecoli,2025-11-25,2178
+wayback_20251201142830.html,Umhlanga Rocks Main,enterococcus,2025-11-25,691
+wayback_20251201142830.html,Virginia,ecoli,2025-11-25,3448
+wayback_20251201142830.html,Virginia,enterococcus,2025-11-25,1782
+wayback_20251201142830.html,Westbrook,ecoli,2025-11-25,909
+wayback_20251201142830.html,Westbrook,enterococcus,2025-11-25,1725
+wayback_20251201142830.html,Amanzimtoti Main,ecoli,2025-11-26,120
+wayback_20251201142830.html,Amanzimtoti Main,enterococcus,2025-11-26,20
+wayback_20251201142830.html,Amanzimtoti Pipeline,ecoli,2025-11-26,84
+wayback_20251201142830.html,Amanzimtoti Pipeline,enterococcus,2025-11-26,41
+wayback_20251201142830.html,Dakota (Umbogintwini),ecoli,2025-11-12,20
+wayback_20251201142830.html,Dakota (Umbogintwini),enterococcus,2025-11-12,20
+wayback_20251201142830.html,Isipingo,ecoli,2025-11-12,98
+wayback_20251201142830.html,Isipingo,enterococcus,2025-11-12,10
+wayback_20251201142830.html,Karridene,ecoli,2025-11-26,10
+wayback_20251201142830.html,Karridene,enterococcus,2025-11-26,10
+wayback_20251201142830.html,Reunion,ecoli,2025-11-12,496
+wayback_20251201142830.html,Reunion,enterococcus,2025-11-12,86
+wayback_20251201142830.html,Umgababa,ecoli,2025-11-26,30
+wayback_20251201142830.html,Umgababa,enterococcus,2025-11-26,10
+wayback_20251201142830.html,Umkomaas,ecoli,2025-11-26,573
+wayback_20251201142830.html,Umkomaas,enterococcus,2025-11-26,1081
+wayback_20251201142830.html,Warner,ecoli,2025-11-26,109
+wayback_20251201142830.html,Warner,enterococcus,2025-11-26,10
+wayback_20251201142830.html,Winklespruit Beach,ecoli,2025-11-26,63
+wayback_20251201142830.html,Winklespruit Beach,enterococcus,2025-11-26,10
+wayback_20251201142830.html,Ansteys,ecoli,2025-11-26,132
+wayback_20251201142830.html,Ansteys,enterococcus,2025-11-12,441
+wayback_20251201142830.html,Ansteys (Right side of pools),ecoli,2025-11-26,63
+wayback_20251201142830.html,Ansteys (Right side of pools),enterococcus,2025-11-26,10
+wayback_20251201142830.html,Brighton,ecoli,2025-11-26,134
+wayback_20251201142830.html,Brighton,enterococcus,2025-11-12,10
+wayback_20251201142830.html,Garvies,ecoli,2025-11-12,10
+wayback_20251201142830.html,Garvies,enterococcus,2025-11-12,10
+wayback_20251201142830.html,Treasure,ecoli,2025-11-12,63
+wayback_20251201142830.html,Treasure,enterococcus,2025-11-12,10
+wayback_20251201142830.html,Umlaas,ecoli,2025-11-13,24196
+wayback_20251201142830.html,Umlaas,enterococcus,2025-11-12,121
+wayback_20251201142830.html,Addington,ecoli,2025-11-24,183
+wayback_20251201142830.html,Addington,enterococcus,2025-11-24,98
+wayback_20251201142830.html,Battery,ecoli,2025-11-25,63
+wayback_20251201142830.html,Battery,enterococcus,2025-11-24,450
+wayback_20251201142830.html,Bay Of Plenty,ecoli,2025-11-24,197
+wayback_20251201142830.html,Bay Of Plenty,enterococcus,2025-11-24,30
+wayback_20251201142830.html,Blue Lagoon - Umgeni,ecoli,2025-11-24,135
+wayback_20251201142830.html,Blue Lagoon - Umgeni,enterococcus,2025-11-24,86
+wayback_20251201142830.html,Country Club,ecoli,2025-11-26,285
+wayback_20251201142830.html,Country Club,enterococcus,2025-11-24,272
+wayback_20251201142830.html,Dunes - Suncoast,ecoli,2025-11-24,341
+wayback_20251201142830.html,Dunes - Suncoast,enterococcus,2025-11-24,213
+wayback_20251201142830.html,Laguna,ecoli,2025-11-24,288
+wayback_20251201142830.html,Laguna,enterococcus,2025-11-24,175
+wayback_20251201142830.html,North,ecoli,2025-11-24,134
+wayback_20251201142830.html,North,enterococcus,2025-11-24,30
+wayback_20251201142830.html,South,ecoli,2025-11-24,122
+wayback_20251201142830.html,South,enterococcus,2025-11-24,146
+wayback_20251201142830.html,Thekwini,ecoli,2025-11-24,311
+wayback_20251201142830.html,Thekwini,enterococcus,2025-11-24,148
+wayback_20251201142830.html,Vetches,ecoli,2025-11-25,108
+wayback_20251201142830.html,Vetches,enterococcus,2025-11-24,20
+wayback_20251201142830.html,Wedge,ecoli,2025-11-25,10
+wayback_20251201142830.html,Wedge,enterococcus,2025-11-24,218
+wayback_20251201142830.html,UShaka,ecoli,2025-11-24,173
+wayback_20251201142830.html,UShaka,enterococcus,2025-11-24,52
+wayback_20251201142830.html,Casuerina(Tongaat),ecoli,2025-11-25,2187
+wayback_20251201142830.html,Casuerina(Tongaat),enterococcus,2025-11-25,1430
+wayback_20260115143334.html,Beachwood,ecoli,2026-01-05,85
+wayback_20260115143334.html,Beachwood,enterococcus,2026-01-05,10
+wayback_20260115143334.html,Umhlanga Rocks Bronze,ecoli,2026-01-12,41
+wayback_20260115143334.html,Umhlanga Rocks Bronze,enterococcus,2026-01-05,41
+wayback_20260115143334.html,Glenashley,ecoli,2026-01-05,259
+wayback_20260115143334.html,Glenashley,enterococcus,2026-01-05,98
+wayback_20260115143334.html,La Mercy,ecoli,2026-01-05,20
+wayback_20260115143334.html,La Mercy,enterococcus,2026-01-05,10
+wayback_20260115143334.html,Umdloti Main,ecoli,2026-01-12,10
+wayback_20260115143334.html,Umdloti Main,enterococcus,2026-01-05,52
+wayback_20260115143334.html,Umdloti South,ecoli,2026-01-05,10
+wayback_20260115143334.html,Umdloti South,enterococcus,2026-01-05,10
+wayback_20260115143334.html,Umdloti Tidal Area,ecoli,2026-01-12,10
+wayback_20260115143334.html,Umdloti Tidal Area,enterococcus,2026-01-05,86
+wayback_20260115143334.html,Umhlanga Rocks Grannys Pool,ecoli,2026-01-05,187
+wayback_20260115143334.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-01-05,75
+wayback_20260115143334.html,Umhlanga Rocks Lighthouse,ecoli,2026-01-05,213
+wayback_20260115143334.html,Umhlanga Rocks Lighthouse,enterococcus,2026-01-05,85
+wayback_20260115143334.html,Umhlanga Rocks Main,ecoli,2026-01-12,30
+wayback_20260115143334.html,Umhlanga Rocks Main,enterococcus,2026-01-05,107
+wayback_20260115143334.html,Virginia,ecoli,2026-01-05,183
+wayback_20260115143334.html,Virginia,enterococcus,2026-01-05,135
+wayback_20260115143334.html,Westbrook,ecoli,2026-01-12,10
+wayback_20260115143334.html,Westbrook,enterococcus,2026-01-05,173
+wayback_20260115143334.html,Amanzimtoti Main,ecoli,2026-01-12,73
+wayback_20260115143334.html,Amanzimtoti Main,enterococcus,2026-01-08,10
+wayback_20260115143334.html,Amanzimtoti Pipeline,ecoli,2026-01-08,171
+wayback_20260115143334.html,Amanzimtoti Pipeline,enterococcus,2026-01-08,75
+wayback_20260115143334.html,Dakota (Umbogintwini),ecoli,2026-01-07,31
+wayback_20260115143334.html,Dakota (Umbogintwini),enterococcus,2026-01-07,31
+wayback_20260115143334.html,Isipingo,ecoli,2026-01-07,377
+wayback_20260115143334.html,Isipingo,enterococcus,2026-01-07,10
+wayback_20260115143334.html,Karridene,ecoli,2026-01-08,10
+wayback_20260115143334.html,Karridene,enterococcus,2026-01-08,10
+wayback_20260115143334.html,Reunion,ecoli,2026-01-07,41
+wayback_20260115143334.html,Reunion,enterococcus,2026-01-07,31
+wayback_20260115143334.html,Umgababa,ecoli,2026-01-12,20
+wayback_20260115143334.html,Umgababa,enterococcus,2026-01-08,10
+wayback_20260115143334.html,Umkomaas,ecoli,2026-01-08,410
+wayback_20260115143334.html,Umkomaas,enterococcus,2026-01-08,120
+wayback_20260115143334.html,Warner,ecoli,2026-01-08,132
+wayback_20260115143334.html,Warner,enterococcus,2026-01-08,10
+wayback_20260115143334.html,Winklespruit Beach,ecoli,2026-01-12,72
+wayback_20260115143334.html,Winklespruit Beach,enterococcus,2026-01-08,20
+wayback_20260115143334.html,Ansteys,ecoli,2026-01-07,86
+wayback_20260115143334.html,Ansteys,enterococcus,2026-01-07,10
+wayback_20260115143334.html,Ansteys (Right side of pools),ecoli,2026-01-10,107
+wayback_20260115143334.html,Ansteys (Right side of pools),enterococcus,2026-01-08,10
+wayback_20260115143334.html,Brighton,ecoli,2026-01-07,52
+wayback_20260115143334.html,Brighton,enterococcus,2026-01-07,10
+wayback_20260115143334.html,Garvies,ecoli,2026-01-07,422
+wayback_20260115143334.html,Garvies,enterococcus,2026-01-07,30
+wayback_20260115143334.html,Treasure,ecoli,2026-01-07,20
+wayback_20260115143334.html,Treasure,enterococcus,2026-01-07,10
+wayback_20260115143334.html,Umlaas,ecoli,2026-01-08,8664
+wayback_20260115143334.html,Umlaas,enterococcus,2026-01-07,910
+wayback_20260115143334.html,Addington,ecoli,2026-01-12,20
+wayback_20260115143334.html,Addington,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Battery,ecoli,2026-01-12,41
+wayback_20260115143334.html,Battery,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Bay Of Plenty,ecoli,2026-01-13,246
+wayback_20260115143334.html,Bay Of Plenty,enterococcus,2026-01-06,30
+wayback_20260115143334.html,Blue Lagoon - Umgeni,ecoli,2026-01-06,95
+wayback_20260115143334.html,Blue Lagoon - Umgeni,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Country Club,ecoli,2026-01-12,63
+wayback_20260115143334.html,Country Club,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Dunes - Suncoast,ecoli,2026-01-06,86
+wayback_20260115143334.html,Dunes - Suncoast,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Laguna,ecoli,2026-01-12,63
+wayback_20260115143334.html,Laguna,enterococcus,2026-01-06,10
+wayback_20260115143334.html,North,ecoli,2026-01-12,31
+wayback_20260115143334.html,North,enterococcus,2026-01-06,10
+wayback_20260115143334.html,South,ecoli,2026-01-12,31
+wayback_20260115143334.html,South,enterococcus,2026-01-06,75
+wayback_20260115143334.html,Thekwini,ecoli,2026-01-12,41
+wayback_20260115143334.html,Thekwini,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Vetches,ecoli,2026-01-12,10
+wayback_20260115143334.html,Vetches,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Wedge,ecoli,2026-01-12,52
+wayback_20260115143334.html,Wedge,enterococcus,2026-01-06,41
+wayback_20260115143334.html,UShaka,ecoli,2026-01-12,10
+wayback_20260115143334.html,UShaka,enterococcus,2026-01-06,10
+wayback_20260115143334.html,Casuerina(Tongaat),ecoli,2026-01-05,31
+wayback_20260115143334.html,Casuerina(Tongaat),enterococcus,2026-01-05,31
+wayback_20260903122815.html,Beachwood,ecoli,2026-09-01,135
+wayback_20260903122815.html,Beachwood,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Umhlanga Rocks Bronze,ecoli,2026-09-01,31
+wayback_20260903122815.html,Umhlanga Rocks Bronze,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Glenashley,ecoli,2026-09-01,52
+wayback_20260903122815.html,Glenashley,enterococcus,2026-09-01,20
+wayback_20260903122815.html,La Mercy,ecoli,2026-09-01,20
+wayback_20260903122815.html,La Mercy,enterococcus,2026-09-01,20
+wayback_20260903122815.html,Umdloti Main,ecoli,2026-09-01,10
+wayback_20260903122815.html,Umdloti Main,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Umdloti South,ecoli,2026-09-01,10
+wayback_20260903122815.html,Umdloti South,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Umdloti Tidal Area,ecoli,2026-09-01,10
+wayback_20260903122815.html,Umdloti Tidal Area,enterococcus,2026-09-01,41
+wayback_20260903122815.html,Umhlanga Rocks Grannys Pool,ecoli,2026-09-01,31
+wayback_20260903122815.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Umhlanga Rocks Lighthouse,ecoli,2026-09-01,10
+wayback_20260903122815.html,Umhlanga Rocks Lighthouse,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Umhlanga Rocks Main,ecoli,2026-09-01,10
+wayback_20260903122815.html,Umhlanga Rocks Main,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Virginia,ecoli,2026-09-01,4352
+wayback_20260903122815.html,Virginia,enterococcus,2026-09-01,683
+wayback_20260903122815.html,Westbrook,ecoli,2026-09-01,20
+wayback_20260903122815.html,Westbrook,enterococcus,2026-09-01,10
+wayback_20260903122815.html,Amanzimtoti Main,ecoli,2026-08-24,41
+wayback_20260903122815.html,Amanzimtoti Main,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Amanzimtoti Pipeline,ecoli,2026-08-24,41
+wayback_20260903122815.html,Amanzimtoti Pipeline,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Dakota (Umbogintwini),ecoli,2026-08-21,249
+wayback_20260903122815.html,Dakota (Umbogintwini),enterococcus,2026-08-20,2247
+wayback_20260903122815.html,Isipingo,ecoli,2026-08-20,144
+wayback_20260903122815.html,Isipingo,enterococcus,2026-08-20,96
+wayback_20260903122815.html,Karridene,ecoli,2026-08-19,10
+wayback_20260903122815.html,Karridene,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Reunion,ecoli,2026-08-24,481
+wayback_20260903122815.html,Reunion,enterococcus,2026-08-19,9
+wayback_20260903122815.html,Umgababa,ecoli,2026-08-24,10
+wayback_20260903122815.html,Umgababa,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Umkomaas,ecoli,2026-08-19,10
+wayback_20260903122815.html,Umkomaas,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Warner,ecoli,2026-08-19,10
+wayback_20260903122815.html,Warner,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Winklespruit Beach,ecoli,2026-08-24,31
+wayback_20260903122815.html,Winklespruit Beach,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Ansteys,ecoli,2026-08-24,10
+wayback_20260903122815.html,Ansteys,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Ansteys (Right side of pools),ecoli,2026-08-20,96
+wayback_20260903122815.html,Ansteys (Right side of pools),enterococcus,2026-08-19,12997
+wayback_20260903122815.html,Brighton,ecoli,2026-08-24,10
+wayback_20260903122815.html,Brighton,enterococcus,2026-08-19,10
+wayback_20260903122815.html,Garvies,ecoli,2026-08-20,41
+wayback_20260903122815.html,Garvies,enterococcus,2026-08-20,10
+wayback_20260903122815.html,Treasure,ecoli,2026-08-20,63
+wayback_20260903122815.html,Treasure,enterococcus,2026-08-20,31
+wayback_20260903122815.html,Umlaas,ecoli,2026-08-21,19863
+wayback_20260903122815.html,Umlaas,enterococcus,2026-08-20,2098
+wayback_20260903122815.html,Addington,ecoli,2026-08-31,75
+wayback_20260903122815.html,Addington,enterococcus,2026-08-31,10
+wayback_20260903122815.html,Battery,ecoli,2026-08-31,132
+wayback_20260903122815.html,Battery,enterococcus,2026-08-31,63
+wayback_20260903122815.html,Bay Of Plenty,ecoli,2026-08-31,120
+wayback_20260903122815.html,Bay Of Plenty,enterococcus,2026-08-31,10
+wayback_20260903122815.html,Blue Lagoon - Umgeni,ecoli,2026-09-01,46110
+wayback_20260903122815.html,Blue Lagoon - Umgeni,enterococcus,2026-08-31,121
+wayback_20260903122815.html,Country Club,ecoli,2026-08-31,75
+wayback_20260903122815.html,Country Club,enterococcus,2026-08-31,41
+wayback_20260903122815.html,Dunes - Suncoast,ecoli,2026-08-31,75
+wayback_20260903122815.html,Dunes - Suncoast,enterococcus,2026-08-31,41
+wayback_20260903122815.html,Laguna,ecoli,2026-08-31,98
+wayback_20260903122815.html,Laguna,enterococcus,2026-08-31,30
+wayback_20260903122815.html,North,ecoli,2026-08-31,85
+wayback_20260903122815.html,North,enterococcus,2026-08-31,31
+wayback_20260903122815.html,South,ecoli,2026-08-31,73
+wayback_20260903122815.html,South,enterococcus,2026-08-31,30
+wayback_20260903122815.html,Thekwini,ecoli,2026-08-31,109
+wayback_20260903122815.html,Thekwini,enterococcus,2026-08-31,10
+wayback_20260903122815.html,Vetches,ecoli,2026-08-31,41
+wayback_20260903122815.html,Vetches,enterococcus,2026-08-31,41
+wayback_20260903122815.html,Wedge,ecoli,2026-08-31,109
+wayback_20260903122815.html,Wedge,enterococcus,2026-08-31,31
+wayback_20260903122815.html,UShaka,ecoli,2026-08-31,73
+wayback_20260903122815.html,UShaka,enterococcus,2026-08-31,10
+wayback_20260903122815.html,Casuerina(Tongaat),ecoli,2026-09-01,31
+wayback_20260903122815.html,Casuerina(Tongaat),enterococcus,2026-09-01,31
+wayback_20260907033337.html,Beachwood,ecoli,2026-09-01,135
+wayback_20260907033337.html,Beachwood,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Umhlanga Rocks Bronze,ecoli,2026-09-01,31
+wayback_20260907033337.html,Umhlanga Rocks Bronze,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Glenashley,ecoli,2026-09-01,52
+wayback_20260907033337.html,Glenashley,enterococcus,2026-09-01,20
+wayback_20260907033337.html,La Mercy,ecoli,2026-09-01,20
+wayback_20260907033337.html,La Mercy,enterococcus,2026-09-01,20
+wayback_20260907033337.html,Umdloti Main,ecoli,2026-09-01,10
+wayback_20260907033337.html,Umdloti Main,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Umdloti South,ecoli,2026-09-01,10
+wayback_20260907033337.html,Umdloti South,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Umdloti Tidal Area,ecoli,2026-09-01,10
+wayback_20260907033337.html,Umdloti Tidal Area,enterococcus,2026-09-01,41
+wayback_20260907033337.html,Umhlanga Rocks Grannys Pool,ecoli,2026-09-01,31
+wayback_20260907033337.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Umhlanga Rocks Lighthouse,ecoli,2026-09-01,10
+wayback_20260907033337.html,Umhlanga Rocks Lighthouse,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Umhlanga Rocks Main,ecoli,2026-09-01,10
+wayback_20260907033337.html,Umhlanga Rocks Main,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Virginia,ecoli,2026-09-01,4352
+wayback_20260907033337.html,Virginia,enterococcus,2026-09-01,683
+wayback_20260907033337.html,Westbrook,ecoli,2026-09-01,20
+wayback_20260907033337.html,Westbrook,enterococcus,2026-09-01,10
+wayback_20260907033337.html,Amanzimtoti Main,ecoli,2026-08-24,41
+wayback_20260907033337.html,Amanzimtoti Main,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Amanzimtoti Pipeline,ecoli,2026-08-24,41
+wayback_20260907033337.html,Amanzimtoti Pipeline,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Dakota (Umbogintwini),ecoli,2026-08-21,249
+wayback_20260907033337.html,Dakota (Umbogintwini),enterococcus,2026-08-20,2247
+wayback_20260907033337.html,Isipingo,ecoli,2026-08-20,144
+wayback_20260907033337.html,Isipingo,enterococcus,2026-08-20,135
+wayback_20260907033337.html,Karridene,ecoli,2026-08-19,10
+wayback_20260907033337.html,Karridene,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Reunion,ecoli,2026-08-24,481
+wayback_20260907033337.html,Reunion,enterococcus,2026-08-19,9
+wayback_20260907033337.html,Umgababa,ecoli,2026-08-24,10
+wayback_20260907033337.html,Umgababa,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Umkomaas,ecoli,2026-08-19,10
+wayback_20260907033337.html,Umkomaas,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Warner,ecoli,2026-08-19,10
+wayback_20260907033337.html,Warner,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Winklespruit Beach,ecoli,2026-08-24,31
+wayback_20260907033337.html,Winklespruit Beach,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Ansteys,ecoli,2026-08-24,10
+wayback_20260907033337.html,Ansteys,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Ansteys (Right side of pools),ecoli,2026-08-20,96
+wayback_20260907033337.html,Ansteys (Right side of pools),enterococcus,2026-08-19,12997
+wayback_20260907033337.html,Brighton,ecoli,2026-08-24,10
+wayback_20260907033337.html,Brighton,enterococcus,2026-08-19,10
+wayback_20260907033337.html,Garvies,ecoli,2026-08-20,41
+wayback_20260907033337.html,Garvies,enterococcus,2026-08-20,10
+wayback_20260907033337.html,Treasure,ecoli,2026-08-20,63
+wayback_20260907033337.html,Treasure,enterococcus,2026-08-20,31
+wayback_20260907033337.html,Umlaas,ecoli,2026-08-21,19863
+wayback_20260907033337.html,Umlaas,enterococcus,2026-08-20,2098
+wayback_20260907033337.html,Addington,ecoli,2026-08-31,75
+wayback_20260907033337.html,Addington,enterococcus,2026-08-31,10
+wayback_20260907033337.html,Battery,ecoli,2026-08-31,132
+wayback_20260907033337.html,Battery,enterococcus,2026-08-31,63
+wayback_20260907033337.html,Bay Of Plenty,ecoli,2026-08-31,120
+wayback_20260907033337.html,Bay Of Plenty,enterococcus,2026-08-31,10
+wayback_20260907033337.html,Blue Lagoon - Umgeni,ecoli,2026-09-01,46110
+wayback_20260907033337.html,Blue Lagoon - Umgeni,enterococcus,2026-08-31,121
+wayback_20260907033337.html,Country Club,ecoli,2026-08-31,75
+wayback_20260907033337.html,Country Club,enterococcus,2026-08-31,41
+wayback_20260907033337.html,Dunes - Suncoast,ecoli,2026-08-31,75
+wayback_20260907033337.html,Dunes - Suncoast,enterococcus,2026-08-31,41
+wayback_20260907033337.html,Laguna,ecoli,2026-08-31,98
+wayback_20260907033337.html,Laguna,enterococcus,2026-08-31,20
+wayback_20260907033337.html,North,ecoli,2026-08-31,85
+wayback_20260907033337.html,North,enterococcus,2026-08-31,31
+wayback_20260907033337.html,South,ecoli,2026-08-31,73
+wayback_20260907033337.html,South,enterococcus,2026-08-31,30
+wayback_20260907033337.html,Thekwini,ecoli,2026-08-31,109
+wayback_20260907033337.html,Thekwini,enterococcus,2026-08-31,10
+wayback_20260907033337.html,Vetches,ecoli,2026-08-31,41
+wayback_20260907033337.html,Vetches,enterococcus,2026-08-31,41
+wayback_20260907033337.html,Wedge,ecoli,2026-08-31,109
+wayback_20260907033337.html,Wedge,enterococcus,2026-08-31,31
+wayback_20260907033337.html,UShaka,ecoli,2026-08-31,73
+wayback_20260907033337.html,UShaka,enterococcus,2026-08-31,10
+wayback_20260907033337.html,Casuerina(Tongaat),ecoli,2026-09-01,31
+wayback_20260907033337.html,Casuerina(Tongaat),enterococcus,2026-09-01,31
+wayback_20261010151502.html,Beachwood,ecoli,2026-09-30,373
+wayback_20261010151502.html,Beachwood,enterococcus,2026-09-29,504
+wayback_20261010151502.html,Umhlanga Rocks Bronze,ecoli,2026-09-30,63
+wayback_20261010151502.html,Umhlanga Rocks Bronze,enterococcus,2026-09-29,121
+wayback_20261010151502.html,Glenashley,ecoli,2026-09-30,315
+wayback_20261010151502.html,Glenashley,enterococcus,2026-09-29,110
+wayback_20261010151502.html,La Mercy,ecoli,2026-09-30,161
+wayback_20261010151502.html,La Mercy,enterococcus,2026-09-29,437
+wayback_20261010151502.html,Umdloti Main,ecoli,2026-09-29,487
+wayback_20261010151502.html,Umdloti Main,enterococcus,2026-09-29,31
+wayback_20261010151502.html,Umdloti South,ecoli,2026-09-29,443
+wayback_20261010151502.html,Umdloti South,enterococcus,2026-09-29,20
+wayback_20261010151502.html,Umdloti Tidal Area,ecoli,2026-09-29,464
+wayback_20261010151502.html,Umdloti Tidal Area,enterococcus,2026-09-29,20
+wayback_20261010151502.html,Umhlanga Rocks Grannys Pool,ecoli,2026-09-30,318
+wayback_20261010151502.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-09-29,331
+wayback_20261010151502.html,Umhlanga Rocks Lighthouse,ecoli,2026-09-30,145
+wayback_20261010151502.html,Umhlanga Rocks Lighthouse,enterococcus,2026-09-29,41
+wayback_20261010151502.html,Umhlanga Rocks Main,ecoli,2026-09-30,185
+wayback_20261010151502.html,Umhlanga Rocks Main,enterococcus,2026-09-29,41
+wayback_20261010151502.html,Virginia,ecoli,2026-09-30,189
+wayback_20261010151502.html,Virginia,enterococcus,2026-09-29,620
+wayback_20261010151502.html,Westbrook,ecoli,2026-09-30,31
+wayback_20261010151502.html,Westbrook,enterococcus,2026-09-29,63
+wayback_20261010151502.html,Amanzimtoti Main,ecoli,2026-09-30,246
+wayback_20261010151502.html,Amanzimtoti Main,enterococcus,2026-09-30,86
+wayback_20261010151502.html,Amanzimtoti Pipeline,ecoli,2026-10-01,31
+wayback_20261010151502.html,Amanzimtoti Pipeline,enterococcus,2026-09-30,52
+wayback_20261010151502.html,Dakota (Umbogintwini),ecoli,2026-10-02,650
+wayback_20261010151502.html,Dakota (Umbogintwini),enterococcus,2026-10-01,279
+wayback_20261010151502.html,Isipingo,ecoli,2026-10-01,121
+wayback_20261010151502.html,Isipingo,enterococcus,2026-10-01,41
+wayback_20261010151502.html,Karridene,ecoli,2026-09-30,10
+wayback_20261010151502.html,Karridene,enterococcus,2026-09-30,30
+wayback_20261010151502.html,Reunion,ecoli,2026-10-08,408
+wayback_20261010151502.html,Reunion,enterococcus,2026-09-30,9804
+wayback_20261010151502.html,Umgababa,ecoli,2026-09-30,10
+wayback_20261010151502.html,Umgababa,enterococcus,2026-09-30,20
+wayback_20261010151502.html,Umkomaas,ecoli,2026-09-30,85
+wayback_20261010151502.html,Umkomaas,enterococcus,2026-09-30,197
+wayback_20261010151502.html,Warner,ecoli,2026-10-01,31
+wayback_20261010151502.html,Warner,enterococcus,2026-09-30,20
+wayback_20261010151502.html,Winklespruit Beach,ecoli,2026-10-06,52
+wayback_20261010151502.html,Winklespruit Beach,enterococcus,2026-09-30,10
+wayback_20261010151502.html,Ansteys,ecoli,2026-09-30,134
+wayback_20261010151502.html,Ansteys,enterococcus,2026-09-30,31
+wayback_20261010151502.html,Ansteys (Right side of pools),ecoli,2026-09-30,85
+wayback_20261010151502.html,Ansteys (Right side of pools),enterococcus,2026-09-30,10
+wayback_20261010151502.html,Brighton,ecoli,2026-09-30,275
+wayback_20261010151502.html,Brighton,enterococcus,2026-09-30,63
+wayback_20261010151502.html,Garvies,ecoli,2026-10-01,30
+wayback_20261010151502.html,Garvies,enterococcus,2026-10-01,10
+wayback_20261010151502.html,Treasure,ecoli,2026-10-01,52
+wayback_20261010151502.html,Treasure,enterococcus,2026-10-01,10
+wayback_20261010151502.html,Umlaas,ecoli,2026-10-02,10
+wayback_20261010151502.html,Umlaas,enterococcus,2026-10-01,2489
+wayback_20261010151502.html,Addington,ecoli,2026-09-28,148
+wayback_20261010151502.html,Addington,enterococcus,2026-09-28,10
+wayback_20261010151502.html,Battery,ecoli,2026-09-29,41
+wayback_20261010151502.html,Battery,enterococcus,2026-09-28,272
+wayback_20261010151502.html,Bay Of Plenty,ecoli,2026-09-28,161
+wayback_20261010151502.html,Bay Of Plenty,enterococcus,2026-09-28,31
+wayback_20261010151502.html,Blue Lagoon - Umgeni,ecoli,2026-09-28,462
+wayback_20261010151502.html,Blue Lagoon - Umgeni,enterococcus,2026-09-28,52
+wayback_20261010151502.html,Country Club,ecoli,2026-09-28,317
+wayback_20261010151502.html,Country Club,enterococcus,2026-09-28,31
+wayback_20261010151502.html,Dunes - Suncoast,ecoli,2026-09-29,10
+wayback_20261010151502.html,Dunes - Suncoast,enterococcus,2026-09-28,161
+wayback_20261010151502.html,Laguna,ecoli,2026-10-08,3609
+wayback_20261010151502.html,Laguna,enterococcus,2026-09-28,52
+wayback_20261010151502.html,North,ecoli,2026-09-28,75
+wayback_20261010151502.html,North,enterococcus,2026-09-28,20
+wayback_20261010151502.html,South,ecoli,2026-10-08,313
+wayback_20261010151502.html,South,enterococcus,2026-09-28,10
+wayback_20261010151502.html,Thekwini,ecoli,2026-10-08,5794
+wayback_20261010151502.html,Thekwini,enterococcus,2026-09-28,31
+wayback_20261010151502.html,Vetches,ecoli,2026-09-28,63
+wayback_20261010151502.html,Vetches,enterococcus,2026-09-28,10
+wayback_20261010151502.html,Wedge,ecoli,2026-09-28,246
+wayback_20261010151502.html,Wedge,enterococcus,2026-09-28,86
+wayback_20261010151502.html,UShaka,ecoli,2026-09-28,31
+wayback_20261010151502.html,UShaka,enterococcus,2026-09-28,20
+wayback_20261010151502.html,Casuerina(Tongaat),ecoli,2026-09-29,359
+wayback_20261010151502.html,Casuerina(Tongaat),enterococcus,2026-09-29,41
+wayback_20261012045555.html,Beachwood,ecoli,2026-09-30,373
+wayback_20261012045555.html,Beachwood,enterococcus,2026-09-29,504
+wayback_20261012045555.html,Umhlanga Rocks Bronze,ecoli,2026-09-30,63
+wayback_20261012045555.html,Umhlanga Rocks Bronze,enterococcus,2026-09-29,121
+wayback_20261012045555.html,Glenashley,ecoli,2026-09-30,299
+wayback_20261012045555.html,Glenashley,enterococcus,2026-09-29,110
+wayback_20261012045555.html,La Mercy,ecoli,2026-09-30,161
+wayback_20261012045555.html,La Mercy,enterococcus,2026-09-29,437
+wayback_20261012045555.html,Umdloti Main,ecoli,2026-09-29,487
+wayback_20261012045555.html,Umdloti Main,enterococcus,2026-09-29,31
+wayback_20261012045555.html,Umdloti South,ecoli,2026-09-29,443
+wayback_20261012045555.html,Umdloti South,enterococcus,2026-09-29,20
+wayback_20261012045555.html,Umdloti Tidal Area,ecoli,2026-09-29,464
+wayback_20261012045555.html,Umdloti Tidal Area,enterococcus,2026-09-29,20
+wayback_20261012045555.html,Umhlanga Rocks Grannys Pool,ecoli,2026-09-30,318
+wayback_20261012045555.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-09-29,331
+wayback_20261012045555.html,Umhlanga Rocks Lighthouse,ecoli,2026-09-30,145
+wayback_20261012045555.html,Umhlanga Rocks Lighthouse,enterococcus,2026-09-29,41
+wayback_20261012045555.html,Umhlanga Rocks Main,ecoli,2026-09-30,185
+wayback_20261012045555.html,Umhlanga Rocks Main,enterococcus,2026-09-29,41
+wayback_20261012045555.html,Virginia,ecoli,2026-09-30,189
+wayback_20261012045555.html,Virginia,enterococcus,2026-09-29,620
+wayback_20261012045555.html,Westbrook,ecoli,2026-09-30,31
+wayback_20261012045555.html,Westbrook,enterococcus,2026-09-29,63
+wayback_20261012045555.html,Amanzimtoti Main,ecoli,2026-09-30,246
+wayback_20261012045555.html,Amanzimtoti Main,enterococcus,2026-09-30,86
+wayback_20261012045555.html,Amanzimtoti Pipeline,ecoli,2026-10-01,31
+wayback_20261012045555.html,Amanzimtoti Pipeline,enterococcus,2026-09-30,52
+wayback_20261012045555.html,Dakota (Umbogintwini),ecoli,2026-10-02,650
+wayback_20261012045555.html,Dakota (Umbogintwini),enterococcus,2026-10-01,279
+wayback_20261012045555.html,Isipingo,ecoli,2026-10-01,121
+wayback_20261012045555.html,Isipingo,enterococcus,2026-10-01,41
+wayback_20261012045555.html,Karridene,ecoli,2026-09-30,10
+wayback_20261012045555.html,Karridene,enterococcus,2026-09-30,30
+wayback_20261012045555.html,Reunion,ecoli,2026-10-08,408
+wayback_20261012045555.html,Reunion,enterococcus,2026-09-30,9804
+wayback_20261012045555.html,Umgababa,ecoli,2026-09-30,10
+wayback_20261012045555.html,Umgababa,enterococcus,2026-09-30,20
+wayback_20261012045555.html,Umkomaas,ecoli,2026-09-30,85
+wayback_20261012045555.html,Umkomaas,enterococcus,2026-09-30,197
+wayback_20261012045555.html,Warner,ecoli,2026-10-01,31
+wayback_20261012045555.html,Warner,enterococcus,2026-09-30,20
+wayback_20261012045555.html,Winklespruit Beach,ecoli,2026-10-06,52
+wayback_20261012045555.html,Winklespruit Beach,enterococcus,2026-09-30,10
+wayback_20261012045555.html,Ansteys,ecoli,2026-09-30,134
+wayback_20261012045555.html,Ansteys,enterococcus,2026-09-30,31
+wayback_20261012045555.html,Ansteys (Right side of pools),ecoli,2026-09-30,85
+wayback_20261012045555.html,Ansteys (Right side of pools),enterococcus,2026-09-30,10
+wayback_20261012045555.html,Brighton,ecoli,2026-09-30,275
+wayback_20261012045555.html,Brighton,enterococcus,2026-09-30,63
+wayback_20261012045555.html,Garvies,ecoli,2026-10-01,30
+wayback_20261012045555.html,Garvies,enterococcus,2026-10-01,10
+wayback_20261012045555.html,Treasure,ecoli,2026-10-01,52
+wayback_20261012045555.html,Treasure,enterococcus,2026-10-01,10
+wayback_20261012045555.html,Umlaas,ecoli,2026-10-02,10
+wayback_20261012045555.html,Umlaas,enterococcus,2026-10-01,2489
+wayback_20261012045555.html,Addington,ecoli,2026-09-28,148
+wayback_20261012045555.html,Addington,enterococcus,2026-09-28,10
+wayback_20261012045555.html,Battery,ecoli,2026-09-29,41
+wayback_20261012045555.html,Battery,enterococcus,2026-09-28,272
+wayback_20261012045555.html,Bay Of Plenty,ecoli,2026-09-28,161
+wayback_20261012045555.html,Bay Of Plenty,enterococcus,2026-09-28,31
+wayback_20261012045555.html,Blue Lagoon - Umgeni,ecoli,2026-09-28,462
+wayback_20261012045555.html,Blue Lagoon - Umgeni,enterococcus,2026-09-28,52
+wayback_20261012045555.html,Country Club,ecoli,2026-09-28,317
+wayback_20261012045555.html,Country Club,enterococcus,2026-09-28,31
+wayback_20261012045555.html,Dunes - Suncoast,ecoli,2026-09-29,10
+wayback_20261012045555.html,Dunes - Suncoast,enterococcus,2026-09-28,161
+wayback_20261012045555.html,Laguna,ecoli,2026-10-08,3609
+wayback_20261012045555.html,Laguna,enterococcus,2026-09-28,52
+wayback_20261012045555.html,North,ecoli,2026-09-28,75
+wayback_20261012045555.html,North,enterococcus,2026-09-28,20
+wayback_20261012045555.html,South,ecoli,2026-10-08,313
+wayback_20261012045555.html,South,enterococcus,2026-09-28,10
+wayback_20261012045555.html,Thekwini,ecoli,2026-10-08,5794
+wayback_20261012045555.html,Thekwini,enterococcus,2026-09-28,31
+wayback_20261012045555.html,Vetches,ecoli,2026-09-28,63
+wayback_20261012045555.html,Vetches,enterococcus,2026-09-28,10
+wayback_20261012045555.html,Wedge,ecoli,2026-09-28,246
+wayback_20261012045555.html,Wedge,enterococcus,2026-09-28,86
+wayback_20261012045555.html,UShaka,ecoli,2026-09-28,31
+wayback_20261012045555.html,UShaka,enterococcus,2026-09-28,20
+wayback_20261012045555.html,Casuerina(Tongaat),ecoli,2026-09-29,359
+wayback_20261012045555.html,Casuerina(Tongaat),enterococcus,2026-09-29,41
+wayback_20261021182552.html,Beachwood,ecoli,2026-10-13,135
+wayback_20261021182552.html,Beachwood,enterococcus,2026-10-13,41
+wayback_20261021182552.html,Umhlanga Rocks Bronze,ecoli,2026-10-20,2187
+wayback_20261021182552.html,Umhlanga Rocks Bronze,enterococcus,2026-10-13,75
+wayback_20261021182552.html,Glenashley,ecoli,2026-10-13,10
+wayback_20261021182552.html,Glenashley,enterococcus,2026-10-13,30
+wayback_20261021182552.html,La Mercy,ecoli,2026-10-13,10
+wayback_20261021182552.html,La Mercy,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Umdloti Main,ecoli,2026-10-19,30
+wayback_20261021182552.html,Umdloti Main,enterococcus,2026-10-13,30
+wayback_20261021182552.html,Umdloti South,ecoli,2026-10-13,10
+wayback_20261021182552.html,Umdloti South,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Umdloti Tidal Area,ecoli,2026-10-13,10
+wayback_20261021182552.html,Umdloti Tidal Area,enterococcus,2026-10-13,14136
+wayback_20261021182552.html,Umhlanga Rocks Grannys Pool,ecoli,2026-10-13,20
+wayback_20261021182552.html,Umhlanga Rocks Grannys Pool,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Umhlanga Rocks Lighthouse,ecoli,2026-10-13,10
+wayback_20261021182552.html,Umhlanga Rocks Lighthouse,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Umhlanga Rocks Main,ecoli,2026-10-20,399
+wayback_20261021182552.html,Umhlanga Rocks Main,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Virginia,ecoli,2026-10-13,109
+wayback_20261021182552.html,Virginia,enterococcus,2026-10-13,10
+wayback_20261021182552.html,Westbrook,ecoli,2026-10-19,20
+wayback_20261021182552.html,Westbrook,enterococcus,2026-10-13,63
+wayback_20261021182552.html,Amanzimtoti Main,ecoli,2026-10-19,109
+wayback_20261021182552.html,Amanzimtoti Main,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Amanzimtoti Pipeline,ecoli,2026-10-19,10
+wayback_20261021182552.html,Amanzimtoti Pipeline,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Dakota (Umbogintwini),ecoli,2026-10-16,185
+wayback_20261021182552.html,Dakota (Umbogintwini),enterococcus,2026-10-15,15531
+wayback_20261021182552.html,Isipingo,ecoli,2026-10-16,318
+wayback_20261021182552.html,Isipingo,enterococcus,2026-10-15,275
+wayback_20261021182552.html,Karridene,ecoli,2026-10-14,41
+wayback_20261021182552.html,Karridene,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Reunion,ecoli,2026-10-20,2247
+wayback_20261021182552.html,Reunion,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Umgababa,ecoli,2026-10-19,75
+wayback_20261021182552.html,Umgababa,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Umkomaas,ecoli,2026-10-14,31
+wayback_20261021182552.html,Umkomaas,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Warner,ecoli,2026-10-15,4884
+wayback_20261021182552.html,Warner,enterococcus,2026-10-14,85
+wayback_20261021182552.html,Winklespruit Beach,ecoli,2026-10-19,148
+wayback_20261021182552.html,Winklespruit Beach,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Ansteys,ecoli,2026-10-19,41
+wayback_20261021182552.html,Ansteys,enterococcus,2026-10-14,10
+wayback_20261021182552.html,Ansteys (Right side of pools),ecoli,2026-10-14,52
+wayback_20261021182552.html,Ansteys (Right side of pools),enterococcus,2026-10-14,10
+wayback_20261021182552.html,Brighton,ecoli,2026-10-19,134
+wayback_20261021182552.html,Brighton,enterococcus,2026-10-14,20
+wayback_20261021182552.html,Garvies,ecoli,2026-10-15,10
+wayback_20261021182552.html,Garvies,enterococcus,2026-10-15,10
+wayback_20261021182552.html,Treasure,ecoli,2026-10-15,489
+wayback_20261021182552.html,Treasure,enterococcus,2026-10-15,52
+wayback_20261021182552.html,Umlaas,ecoli,2026-10-15,41
+wayback_20261021182552.html,Umlaas,enterococcus,2026-10-15,10
+wayback_20261021182552.html,Addington,ecoli,2026-10-19,288
+wayback_20261021182552.html,Addington,enterococcus,2026-10-12,73
+wayback_20261021182552.html,Battery,ecoli,2026-10-19,728
+wayback_20261021182552.html,Battery,enterococcus,2026-10-12,75
+wayback_20261021182552.html,Bay Of Plenty,ecoli,2026-10-19,1039
+wayback_20261021182552.html,Bay Of Plenty,enterococcus,2026-10-12,31
+wayback_20261021182552.html,Blue Lagoon - Umgeni,ecoli,2026-10-12,457
+wayback_20261021182552.html,Blue Lagoon - Umgeni,enterococcus,2026-10-12,97
+wayback_20261021182552.html,Country Club,ecoli,2026-10-19,2064
+wayback_20261021182552.html,Country Club,enterococcus,2026-10-12,75
+wayback_20261021182552.html,Dunes - Suncoast,ecoli,2026-10-12,285
+wayback_20261021182552.html,Dunes - Suncoast,enterococcus,2026-10-12,52
+wayback_20261021182552.html,Laguna,ecoli,2026-10-19,2495
+wayback_20261021182552.html,Laguna,enterococcus,2026-10-12,20
+wayback_20261021182552.html,North,ecoli,2026-10-19,627
+wayback_20261021182552.html,North,enterococcus,2026-10-12,52
+wayback_20261021182552.html,South,ecoli,2026-10-19,233
+wayback_20261021182552.html,South,enterococcus,2026-10-12,10
+wayback_20261021182552.html,Thekwini,ecoli,2026-10-19,2909
+wayback_20261021182552.html,Thekwini,enterococcus,2026-10-12,52
+wayback_20261021182552.html,Vetches,ecoli,2026-10-19,41
+wayback_20261021182552.html,Vetches,enterococcus,2026-10-12,86
+wayback_20261021182552.html,Wedge,ecoli,2026-10-19,368
+wayback_20261021182552.html,Wedge,enterococcus,2026-10-12,30
+wayback_20261021182552.html,UShaka,ecoli,2026-10-19,41
+wayback_20261021182552.html,UShaka,enterococcus,2026-10-12,132
+wayback_20261021182552.html,Casuerina(Tongaat),ecoli,2026-10-13,426
+wayback_20261021182552.html,Casuerina(Tongaat),enterococcus,2026-10-13,41

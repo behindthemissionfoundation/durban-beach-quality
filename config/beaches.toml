@@ -1,0 +1,404 @@
+# Register of beaches. The engine refuses results for a beach not listed here (docs/STANDARDS.md 2.3).
+# id: permanent identifier (never reuse or rename). name: as on beachwater.durban.gov.za.
+# aliases: every other spelling seen in a source (lessons L4, L11). position: 'city' = from the city page; 'approximate' = read
+# from a map (L19). Listed north to south.
+
+[[beach]]
+id = "westbrook"
+name = "Westbrook"
+lat = -29.59286
+lon = 31.17074
+position = "city"
+aliases = ["WESTBROOK", "Westbrook Beach", "Westbrook Main Beach"]
+cwqm = false
+
+[[beach]]
+id = "casuerina-tongaat"
+name = "Casuerina(Tongaat)"
+lat = -29.60180
+lon = 31.16556
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "la-mercy"
+name = "La Mercy"
+lat = -29.64778
+lon = 31.13099
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "umdloti-tidal-area"
+name = "Umdloti Tidal Area"
+lat = -29.66580
+lon = 31.12253
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "umdloti-main"
+name = "Umdloti Main"
+lat = -29.67137
+lon = 31.11787
+position = "city"
+aliases = ["UMDLOTI MAIN", "Umdloti Beach"]
+cwqm = false
+
+[[beach]]
+id = "umdloti-south"
+name = "Umdloti South"
+lat = -29.67990
+lon = 31.11390
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "umhlanga-rocks-bronze"
+name = "Umhlanga Rocks Bronze"
+lat = -29.71775
+lon = 31.09229
+position = "city"
+aliases = ["BRONZE BEACH", "Bronze Beach", "Umhlanga Bronze Beach"]
+cwqm = false
+
+[[beach]]
+id = "umhlanga-rocks-main"
+name = "Umhlanga Rocks Main"
+lat = -29.72354
+lon = 31.08953
+position = "city"
+aliases = ["UMHLANGA MAIN", "Umhlanga Beach", "Umhlanga Main", "Umhlanga Main Beach"]
+cwqm = false
+
+[[beach]]
+id = "umhlanga-rocks-grannys-pool"
+name = "Umhlanga Rocks Grannys Pool"
+lat = -29.72421
+lon = 31.08960
+position = "city"
+aliases = ["Granny's Pool"]
+cwqm = false
+
+[[beach]]
+id = "umhlanga-rocks-lighthouse"
+name = "Umhlanga Rocks Lighthouse"
+lat = -29.72880
+lon = 31.08812
+position = "city"
+aliases = ["Umhlanga Lighthouse"]
+cwqm = false
+
+[[beach]]
+id = "glenashley"
+name = "Glenashley"
+lat = -29.76442
+lon = 31.06411
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "virginia"
+name = "Virginia"
+lat = -29.77572
+lon = 31.05654
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "beachwood"
+name = "Beachwood"
+lat = -29.78257
+lon = 31.05245
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "blue-lagoon-umgeni"
+name = "Blue Lagoon - Umgeni"
+lat = -29.81250
+lon = 31.04113
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "laguna"
+name = "Laguna"
+lat = -29.82047
+lon = 31.03853
+position = "city"
+aliases = ["LAGUNA BEACH", "Laguna Beach"]
+cwqm = false
+
+[[beach]]
+id = "thekwini"
+name = "Thekwini"
+lat = -29.82175
+lon = 31.03827
+position = "city"
+aliases = ["THEKWINI BEACH", "Thekwini Beach"]
+cwqm = false
+
+[[beach]]
+id = "country-club"
+name = "Country Club"
+lat = -29.82683
+lon = 31.03773
+position = "city"
+aliases = ["COUNTRY CLUB", "Country Club Beach"]
+cwqm = true
+
+[[beach]]
+id = "dunes-suncoast"
+name = "Dunes - Suncoast"
+lat = -29.83672
+lon = 31.03678
+position = "city"
+aliases = ["Sun Coast"]
+cwqm = false
+
+[[beach]]
+id = "battery"
+name = "Battery"
+lat = -29.83810
+lon = 31.03692
+position = "city"
+aliases = ["BATTERY BEACH", "Battery Beach"]
+cwqm = true
+
+[[beach]]
+id = "bay-of-plenty"
+name = "Bay Of Plenty"
+lat = -29.84019
+lon = 31.03706
+position = "city"
+aliases = ["BAY OF PLENTY", "Bay of Plenty"]
+cwqm = false
+
+[[beach]]
+id = "north"
+name = "North"
+lat = -29.84909
+lon = 31.03873
+position = "city"
+aliases = ["NORTH BEACH", "North Beach"]
+cwqm = true
+
+[[beach]]
+id = "wedge"
+name = "Wedge"
+lat = -29.85406
+lon = 31.04061
+position = "city"
+aliases = ["WEDGE", "WEDGE BEACH"]
+cwqm = false
+
+[[beach]]
+id = "south"
+name = "South"
+lat = -29.85513
+lon = 31.04041
+position = "city"
+aliases = ["SOUTH BEACH", "South Beach"]
+cwqm = true
+
+[[beach]]
+id = "addington"
+name = "Addington"
+lat = -29.86339
+lon = 31.04434
+position = "city"
+aliases = ["ADDINGTON", "ADDINGTON BEACH"]
+cwqm = false
+
+[[beach]]
+id = "ushaka"
+name = "UShaka"
+lat = -29.86659
+lon = 31.04707
+position = "city"
+aliases = ["USHAKA", "USHAKA BEACH", "uShaka", "uShaka Beach"]
+cwqm = true
+
+[[beach]]
+id = "vetches"
+name = "Vetches"
+lat = -29.86741
+lon = 31.04807
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "point"
+name = "Point"
+lat = -29.86890
+lon = 31.05130
+position = "approximate"
+aliases = ["POINT", "POINT BEACH", "Point Beach"]
+cwqm = true
+
+[[beach]]
+id = "garvies"
+name = "Garvies"
+lat = -29.91279
+lon = 31.03153
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "ansteys"
+name = "Ansteys"
+lat = -29.92935
+lon = 31.01479
+position = "city"
+aliases = ["ANSTEY'S BEACH", "ANSTEYS", "ANSTEYS BEACH"]
+cwqm = false
+
+[[beach]]
+id = "ansteys-right-side-of-pools"
+name = "Ansteys (Right side of pools)"
+lat = -29.93024
+lon = 31.01437
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "brighton"
+name = "Brighton"
+lat = -29.93288
+lon = 31.01264
+position = "city"
+aliases = ["BRIGHTON", "BRIGHTON BEACH"]
+cwqm = false
+
+[[beach]]
+id = "treasure"
+name = "Treasure"
+lat = -29.95364
+lon = 30.99282
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "umlaas"
+name = "Umlaas"
+lat = -29.96820
+lon = 30.97953
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "reunion"
+name = "Reunion"
+lat = -29.99465
+lon = 30.95229
+position = "city"
+aliases = ["REUNION", "REUNION BEACH"]
+cwqm = false
+
+[[beach]]
+id = "isipingo"
+name = "Isipingo"
+lat = -29.99507
+lon = 30.95166
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "dakota-umbogintwini"
+name = "Dakota (Umbogintwini)"
+lat = -30.01141
+lon = 30.93342
+position = "city"
+aliases = []
+cwqm = false
+
+[[beach]]
+id = "amanzimtoti-pipeline"
+name = "Amanzimtoti Pipeline"
+lat = -30.04102
+lon = 30.89810
+position = "city"
+aliases = ["PIPELINE", "PIPELINE BEACH", "Pipeline"]
+cwqm = false
+
+[[beach]]
+id = "amanzimtoti-main"
+name = "Amanzimtoti Main"
+lat = -30.04971
+lon = 30.89090
+position = "city"
+aliases = ["TOTI MAIN", "TOTI MAIN BEACH", "Toti Main"]
+cwqm = false
+
+[[beach]]
+id = "doonside"
+name = "Doonside"
+lat = -30.06900
+lon = 30.87600
+position = "approximate"
+aliases = ["DOONSIDE", "DOONSIDE BEACH", "Doonside Beach"]
+cwqm = false
+
+[[beach]]
+id = "warner"
+name = "Warner"
+lat = -30.07449
+lon = 30.87348
+position = "city"
+aliases = ["Warner Beach"]
+cwqm = false
+
+[[beach]]
+id = "winklespruit-beach"
+name = "Winklespruit Beach"
+lat = -30.09630
+lon = 30.86159
+position = "city"
+aliases = ["WINKLESPRUIT", "Winkelspruit", "Winklespruit"]
+cwqm = false
+
+[[beach]]
+id = "karridene"
+name = "Karridene"
+lat = -30.12531
+lon = 30.84781
+position = "city"
+aliases = ["KARRIDENE", "KARRIDENE BEACH", "Karridene Beach"]
+cwqm = false
+
+[[beach]]
+id = "umgababa"
+name = "Umgababa"
+lat = -30.14581
+lon = 30.83491
+position = "city"
+aliases = ["UMGABABA"]
+cwqm = false
+
+[[beach]]
+id = "umkomaas"
+name = "Umkomaas"
+lat = -30.19958
+lon = 30.80317
+position = "city"
+aliases = []
+cwqm = false
+
+# Listed on the city page but always a copy of another beach's result (lesson L3).
+[duplicates]
+"Warner-Baggies" = "warner"
