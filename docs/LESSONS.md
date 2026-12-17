@@ -91,3 +91,14 @@ covered by a test that names the lesson.
   against the thesis: in 4 of 240 months the page shows a high result (e.g. Umlaas E. coli 4,100, May 2009) where
   the thesis rates the month not poor, so the thesis data set is not identical to what the city published. Treat
   the thesis ratings as approximate labels.
+- L42. City E. coli results were unsafe far less often from December 2025 to August 2026 (2-4% a month, against
+  10-30% before, including summer months), then rose again (13% in October 2026). The cause is unknown (cleaner
+  water, a lab or method change, or different sampling; "<10" starts appearing in August 2026). The archive also has
+  whole months missing (for example January-March 2023, March-May 2026). Models must follow recent conditions, and a
+  score over the whole period mixes two regimes.
+- L43. On lab results alone, the best a model does is a little better than the beach's track record (Engine v1,
+  penalty 0.539 against 0.566). Adding the last three results, or dropping inputs, made it no better. The next gains
+  must come from new information (rain, rivers, spills), not from reshaping the same results.
+- L44. Where CWQM runs (6 central beaches, 273 beach-days, 35 unsafe), CWQM catches 1 unsafe day in 35; Engine v1
+  and CWQM score the same (0.652 against 0.659), and "same as last time" scores best (0.480). With only 35 unsafe days
+  no difference there is proven yet.

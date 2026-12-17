@@ -10,6 +10,7 @@ from __future__ import annotations
 import bisect
 import datetime as dt
 import itertools
+import math
 from collections import Counter
 from collections.abc import Callable, Iterable
 
@@ -34,6 +35,7 @@ class BeachDay(BaseModel):
     day: dt.date
     unsafe: bool
     public_by: dt.date
+    level: float | None = None  # log10 of the count (a limit counts as its number); None if not known
 
 
 class Fold(BaseModel):
@@ -63,7 +65,8 @@ def targets(results: Iterable[Result], threshold: int) -> tuple[list[BeachDay], 
         if unsafe is None:
             left[f"limit {r.printed!r} cannot say which side of {threshold} it is"] += 1
             continue
-        days.append(BeachDay(beach_id=r.beach_id, day=r.sample_date, unsafe=unsafe, public_by=r.public_by))
+        level = math.log10(max(r.measurement.value, 1))
+        days.append(BeachDay(beach_id=r.beach_id, day=r.sample_date, unsafe=unsafe, public_by=r.public_by, level=level))
     days.sort(key=lambda d: (d.day, d.beach_id))
     return days, left
 
@@ -85,10 +88,14 @@ class Knowledge:
     def __init__(self, days: Iterable[BeachDay], statuses: Iterable[tuple[str, dt.date, str]] = ()) -> None:
         """``days``: every scorable result. ``statuses``: (beach, public_by, OPEN/CLOSED) from the city sheets."""
         self._by_public: dict[str, list[tuple[dt.date, dt.date, bool]]] = {}
+        self._levels: dict[tuple[str, dt.date], float | None] = {}
         for d in days:
             self._by_public.setdefault(d.beach_id, []).append((d.public_by, d.day, d.unsafe))
+            self._levels[d.beach_id, d.day] = d.level
         for rows in self._by_public.values():
             rows.sort()
+        self._all = sorted(row for rows in self._by_public.values() for row in rows)
+        self._everywhere: dict[tuple[dt.date, dt.date], tuple[int, int]] = {}
         self._status: dict[str, list[tuple[dt.date, str]]] = {}
         for beach, public_by, status in statuses:
             self._status.setdefault(beach, []).append((public_by, status.upper()))
@@ -101,15 +108,22 @@ class Knowledge:
         cut = bisect.bisect_left(rows, (before,))
         return sorted((day, unsafe) for _, day, unsafe in rows[:cut])
 
+    def level(self, beach: str, day: dt.date) -> float | None:
+        """log10 of the count sampled at ``beach`` on ``day`` (only ask for a day that ``known`` returned)."""
+        return self._levels.get((beach, day))
+
+    def beaches(self) -> list[str]:
+        """Every beach with at least one result."""
+        return sorted(self._by_public)
+
     def known_everywhere(self, before: dt.date, since: dt.date) -> tuple[int, int]:
         """(unsafe, all) for results at every beach published before ``before`` and sampled on or after ``since``."""
-        bad = total = 0
-        for beach in self._by_public:
-            for day, unsafe in self.known(beach, before):
-                if day >= since:
-                    total += 1
-                    bad += unsafe
-        return bad, total
+        key = (before, since)
+        if key not in self._everywhere:
+            cut = bisect.bisect_left(self._all, (before,))
+            picked = [unsafe for _, day, unsafe in self._all[:cut] if day >= since]
+            self._everywhere[key] = (sum(picked), len(picked))
+        return self._everywhere[key]
 
     def last_status(self, beach: str, before: dt.date) -> str | None:
         """The last OPEN/CLOSED status published for ``beach`` before ``before``, if any."""

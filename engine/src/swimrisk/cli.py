@@ -11,12 +11,12 @@ import httpx
 import structlog
 import typer
 
-from swimrisk import collect, quality
+from swimrisk import collect, model, quality
 from swimrisk.archive import Archive, ArchiveError
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
 from swimrisk.db import engine as db_engine
-from swimrisk.evaluation import bench
+from swimrisk.evaluation import bench, cwqm
 from swimrisk.evaluation import report as evaluation_report
 from swimrisk.inputs import inputs
 from swimrisk.results import gather, merge
@@ -204,13 +204,13 @@ evaluate_app = typer.Typer(help="The test bench (docs/EVALUATION.md).", no_args_
 app.add_typer(evaluate_app, name="evaluate")
 
 
-@evaluate_app.command("yardsticks")
-def evaluate_yardsticks(
+@evaluate_app.command("run")
+def evaluate_run(
     out: Annotated[Path | None, typer.Option(help="Where to write the report.")] = None,
     until: Annotated[str | None, typer.Option(help="Last sample day scored (YYYY-MM-DD); default today.")] = None,
     rounds: Annotated[int | None, typer.Option(help="Bootstrap rounds; default from settings.")] = None,
 ) -> None:
-    """Score the simple guesses on every past city E. coli sample and write the report."""
+    """Score the engine, the simple guesses and CWQM on every past city E. coli sample and write the report."""
     settings = load_settings()
     today = dt.datetime.now(settings.forecast.zone).date()
     last = dt.date.fromisoformat(until) if until else today
@@ -219,7 +219,12 @@ def evaluate_yardsticks(
     days, left = bench.targets(merge(copies), settings.thresholds.unsafe_ecoli)
     fold_list = bench.folds(last, settings.evaluation.development_start)
     leads = range(settings.forecast.horizon_days + 1)
-    forecasts = bench.run(days, bench.Knowledge(days, bench.statuses_from(copies)), fold_list, leads)
+    knowledge = bench.Knowledge(days, bench.statuses_from(copies))
+    forecasts = [
+        *model.walk_forward(days, knowledge, fold_list, leads),
+        *bench.run(days, knowledge, fold_list, leads),
+        *cwqm.forecasts(cwqm.load(cwqm.REPLAY_FILES, reg), days, fold_list, settings.thresholds.unsafe_ecoli),
+    ]
     text = evaluation_report.write(
         forecasts,
         days,
@@ -237,7 +242,7 @@ def evaluate_yardsticks(
             today=today,
         ),
     )
-    target = out or REPO_ROOT / "reports" / f"evaluation-yardsticks-{today.isoformat()}.md"
+    target = out or REPO_ROOT / "reports" / f"evaluation-v{model.VERSION}-{today.isoformat()}.md"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(text, encoding="utf-8")
     typer.echo(f"Wrote {target}")

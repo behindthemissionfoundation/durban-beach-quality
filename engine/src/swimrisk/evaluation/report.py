@@ -31,6 +31,8 @@ class Setup(BaseModel):
 
 
 _BEST_CANDIDATES = ("Same as last time", "Beach track record")
+_PER_BEACH = ("Engine v1", "Same as last time", "Beach track record", "Always safe")
+CWQM = "CWQM (Woz'olwandle)"
 
 
 def _pct(x: float | None) -> str:
@@ -55,7 +57,12 @@ def _rows(forecasts: Sequence[Forecast], lead: int, keep: set[tuple[str, dt.date
 
 
 def _table(
-    per: dict[str, list[Forecast]], warn_at: float, miss_cost: float, rounds: int, seed: int
+    per: dict[str, list[Forecast]],
+    warn_at: float,
+    miss_cost: float,
+    rounds: int,
+    seed: int,
+    against: str | None = None,
 ) -> tuple[list[str], dict[str, Scores]]:
     """The scores table, with 95% ranges for the penalty and for each difference with the best simple guess."""
     scores = {
@@ -71,7 +78,7 @@ def _table(
         for f in per[name]:
             chances[name][index[f.beach_id, f.day]] = f.chance
     outcome = [f.unsafe for f in base]
-    best = min((n for n in _BEST_CANDIDATES if n in full), key=lambda n: scores[n].penalty, default=None)
+    best = against or min((n for n in _BEST_CANDIDATES if n in full), key=lambda n: scores[n].penalty, default=None)
 
     def stat(rows: list[int]) -> dict[str, float]:
         y = [outcome[i] for i in rows]
@@ -128,15 +135,15 @@ def write(
     scored = {(d.beach_id, d.day) for d in days if fold_list[0].start <= d.day <= fold_list[-1].end}
     unflagged = scored - flagged
     lines = [
-        "# Test bench: the simple guesses (yardsticks)",
+        "# Test bench: the engine against the simple guesses and CWQM",
         "",
-        f"Made {today.isoformat()} by `swimrisk evaluate yardsticks` under evaluation protocol version {PROTOCOL}"
+        f"Made {today.isoformat()} by `swimrisk evaluate run` under evaluation protocol version {PROTOCOL}"
         " (docs/EVALUATION.md). Do not edit by hand.",
         "",
         "## In plain words",
         "",
-        "Each simple guess forecast every past city E. coli sample, using only what was public before the forecast"
-        " day. This sets the score any model must beat. Lower penalty is better. A miss counts"
+        "The engine and each simple guess forecast every past city E. coli sample, using only what was public before"
+        " the forecast day. The engine must beat the simple guesses and CWQM. Lower penalty is better. A miss counts"
         f" {miss_cost:g} times as much as a false alarm; a warning is raised at a chance of {warn_at:.0%} or more.",
         "",
         "## What was scored",
@@ -149,12 +156,26 @@ def write(
         f"- Left out (limit cannot tell): {sum(left.values())}"
         + (f" ({'; '.join(f'{n} x {r}' for r, n in left.most_common())})" if left else "")
         + ".",
-        "- CWQM: not scored yet. Its replay outputs are not in the archive (yardstick 5 waits for them).",
-        "- Hindsight inputs: none. Every guess here uses only published lab results and statuses.",
+        "- CWQM: replayed on a copy for past sampling dates; it covers {cwqm_n} of these beach-days (6 central beaches,"
+        " same day only). It is compared with everything else on exactly those beach-days in its own section.",
+        "- Hindsight inputs: none. Every forecast here uses only published lab results and statuses.",
         "- The city open/closed status is scored only on beach-days where a status had already been published, so its"
         " penalty is on fewer beach-days and has no range.",
         "",
     ]
+    cwqm_rows = [f for f in forecasts if f.forecaster == CWQM]
+    cwqm_n = len(cwqm_rows)
+    lines = [line.replace("{cwqm_n}", str(cwqm_n)) for line in lines]
+    others = [f for f in forecasts if f.forecaster != CWQM]
+    if cwqm_rows:
+        covered = {(f.beach_id, f.day) for f in cwqm_rows}
+        lines += [
+            "## Against CWQM (Woz'olwandle), where it runs (lead 0)",
+            "",
+            *_table(_rows(forecasts, 0, covered), warn_at, miss_cost, rounds, seed, against=CWQM)[0],
+            "",
+        ]
+    forecasts = others
     all_scores: dict[int, dict[str, Scores]] = {}
     for lead in leads:
         table, scores = _table(_rows(forecasts, lead, None), warn_at, miss_cost, rounds, seed)
@@ -171,8 +192,8 @@ def write(
         "",
         "## Per beach (lead 0)",
         "",
-        "| Beach | Beach-days | Unsafe | Same as last time | Beach track record | Always safe |",
-        "|---|---|---|---|---|---|",
+        "| Beach | Beach-days | Unsafe | " + " | ".join(_PER_BEACH) + " |",
+        "|---|---|---|" + "---|" * len(_PER_BEACH),
     ]
     per_beach: dict[str, dict[str, list[Forecast]]] = {}
     for f in forecasts:
@@ -183,14 +204,16 @@ def write(
         base = mine["Always safe"]
         pens = {
             name: measures.penalty([f.chance for f in mine[name]], [f.unsafe for f in mine[name]], warn_at, miss_cost)
-            for name in ("Same as last time", "Beach track record", "Always safe")
+            for name in _PER_BEACH
+            if name in mine
         }
         lines.append(
-            f"| {beach_names.get(beach, beach)} | {len(base)} | {sum(f.unsafe for f in base)} |"
-            f" {pens['Same as last time']:.2f} | {pens['Beach track record']:.2f} | {pens['Always safe']:.2f} |"
+            f"| {beach_names.get(beach, beach)} | {len(base)} | {sum(f.unsafe for f in base)} | "
+            + " | ".join(f"{pens[n]:.2f}" if n in pens else "-" for n in _PER_BEACH)
+            + " |"
         )
     lines += ["", "## Reliability (lead 0): is the chance honest?", ""]
-    for name in _BEST_CANDIDATES:
+    for name in (n for n in _PER_BEACH if n in all_scores[0] and n != "Always safe"):
         picked = _rows(forecasts, 0, None)[name]
         lines += [f"**{name}**", "", "| Beach-days | Average chance given | Share unsafe |", "|---|---|---|"]
         for n, given, seen in measures.reliability([f.chance for f in picked], [f.unsafe for f in picked]):

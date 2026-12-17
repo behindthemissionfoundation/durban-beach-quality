@@ -9,8 +9,9 @@ from hypothesis import strategies as st
 from typer.testing import CliRunner
 
 from swimrisk import cli
+from swimrisk.beaches import register
 from swimrisk.domain import Indicator, Measurement
-from swimrisk.evaluation import bench, measures, report
+from swimrisk.evaluation import bench, cwqm, measures, report
 from swimrisk.results import Copy, merge
 
 D = dt.date
@@ -254,8 +255,20 @@ def test_evaluate_command(tmp_path, monkeypatch):
     monkeypatch.setattr(cli, "gather", lambda *_: ([], Counter()))
     monkeypatch.setattr(cli.bench, "targets", lambda *_: (days, Counter()))
     out = tmp_path / "y.md"
-    r = CliRunner().invoke(
-        cli.app, ["evaluate", "yardsticks", "--out", str(out), "--until", "2024-02-20", "--rounds", "20"]
-    )
+    r = CliRunner().invoke(cli.app, ["evaluate", "run", "--out", str(out), "--until", "2024-02-20", "--rounds", "20"])
     assert r.exit_code == 0, r.output
     assert "## Lead 3 (3 days ahead)" in out.read_text()
+
+
+def test_cwqm_replay(tmp_path):
+    f = tmp_path / "r.csv"
+    f.write_text(
+        "sample_date,beach,version,samples_used,at_sample_hour,at_noon,day_max\n"
+        "2024-01-01,North,lagged,0,600,1,1\n2024-01-01,North,none,0,1,1,1\n2024-01-08,North,lagged,0,20,1,1\n"
+    )
+    est = cwqm.load([f], register())
+    north = register().resolve("North")
+    assert est == {(north, D(2024, 1, 1)): 600.0, (north, D(2024, 1, 8)): 20.0}
+    days = [_day(north, D(2024, 1, 1), True), _day(north, D(2024, 1, 8), True), _day(north, D(2024, 1, 15), False)]
+    out = cwqm.forecasts(est, days, bench.folds(D(2024, 2, 1), D(2023, 10, 1)), 500)
+    assert [(f.day, f.chance) for f in out] == [(D(2024, 1, 1), 1.0), (D(2024, 1, 8), 0.0)]

@@ -78,3 +78,13 @@ rebuild and restructure is allowed. No deadline: get it right.
   **behindthemissionfoundation/durban-beach-quality-data** (created 17 December 2026 at Andrew's request). Server 2
   pushes new raw files twice a day with a write key for that repository only; Claude merges them with
   `swimrisk archive merge`. It also serves as an off-site copy until the Google Drive backup is switched on.
+
+## Website (Andrew, 17 December 2026)
+- The engine and the first website are built today (Engine v1 on lab results; weather comes in v2).
+- The site runs on **server 2**, at **swim.behindthemission.co.za**, as its own small site in the look of
+  behindthemission.co.za. It does not touch WordPress or server 1; no CloudPanel or WordPress login is needed.
+  DNS is on Cloudflare (Andrew adds the record).
+- **Public, with a clear trial notice.** This replaces the earlier "private until specialist review". Claude pointed
+  out the legal risk (eThekwini called redflagbeach.com "fraudulent"); Andrew chose public. The site shows its method,
+  sources and scores, says plainly it is a trial and not official advice, and points to the city's own results.
+- The site uses open fonts, not the main site's commercial fonts, whose licences may not cover another site.
