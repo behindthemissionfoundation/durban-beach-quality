@@ -156,9 +156,9 @@ async function main() {
     const box = document.getElementById("swim-accuracy");
     const period = fmtDate(a.period[0], { month: "long", year: "numeric" }) + " to " + fmtDate(a.period[1], { month: "long", year: "numeric" });
     const all = a.all_beaches["Engine v1"];
-    box.replaceChildren(
-      scoreTable("All " + all.beach_days + " city tests, " + period + ": every beach", a.all_beaches),
-      a.where_cwqm_runs ? scoreTable("Only where Woz'olwandle forecasts (6 central beaches)", a.where_cwqm_runs) : null);
+    const tables = [scoreTable("All " + all.beach_days + " city tests, " + period + ": every beach", a.all_beaches)];
+    if (a.where_cwqm_runs) tables.push(scoreTable("Only where Woz'olwandle forecasts (6 central beaches)", a.where_cwqm_runs));
+    box.replaceChildren(...tables.filter(Boolean));
   } catch (err) {
     document.getElementById("swim-accuracy").textContent = "The scores could not be loaded.";
   }
