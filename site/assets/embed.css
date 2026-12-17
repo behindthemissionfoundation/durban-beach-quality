@@ -211,3 +211,5 @@
   .swim-map { height: 52vh; }
   .swim-panel { padding: 16px; }
 }
+/* Chrome's automatic dark mode flips some colours and not others; this page is designed in fixed brand colours. */
+:root { color-scheme: only light; }
