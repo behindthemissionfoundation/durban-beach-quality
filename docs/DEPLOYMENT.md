@@ -299,7 +299,7 @@ The public page is https://behindthemission.co.za/swim/ (WordPress page 285, pub
 When `site/assets/embed.css` or `app.js` changes, raise the `?v=` number in the page so browsers fetch the new file
 (server 2 lets browsers keep assets for an hour).
 
-- Menu: "Safe to Swim" is a top-level item in "MFOL primary", after "Our Work". "Home" was removed (the logo goes home).
+- Menu: "Swim" is a top-level item in "MFOL primary", after "Our Work". "Home" was removed (the logo goes home).
 - Pattern "BTM page header with breadcrumb" (blue header, no photo) is saved in WordPress for other pages;
   source `site/wordpress-page-header-pattern.html`.
 - Site-wide banners (pop-down, alert bar) are hidden with one line in Appearance > Customise > Additional CSS.
