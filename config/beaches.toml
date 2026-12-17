@@ -18,7 +18,7 @@ name = "Casuerina(Tongaat)"
 lat = -29.60180
 lon = 31.16556
 position = "city"
-aliases = ["Casuarina"]
+aliases = ["Casuarina", "Casuerina Beach Tongaat"]
 cwqm = false
 
 [[beach]]
@@ -27,7 +27,7 @@ name = "La Mercy"
 lat = -29.64778
 lon = 31.13099
 position = "city"
-aliases = []
+aliases = ["La Mercy Beach"]
 cwqm = false
 
 [[beach]]
@@ -36,7 +36,7 @@ name = "Umdloti Tidal Area"
 lat = -29.66580
 lon = 31.12253
 position = "city"
-aliases = ["Umdloti Tidal"]
+aliases = ["Umdloti Tidal", "Umdloti Beach tidal area"]
 cwqm = false
 
 [[beach]]
@@ -54,7 +54,7 @@ name = "Umdloti South"
 lat = -29.67990
 lon = 31.11390
 position = "city"
-aliases = []
+aliases = ["Umdloti South Beach"]
 cwqm = false
 
 [[beach]]
@@ -63,7 +63,7 @@ name = "Umhlanga Rocks Bronze"
 lat = -29.71775
 lon = 31.09229
 position = "city"
-aliases = ["BRONZE BEACH", "Bronze Beach", "Umhlanga Bronze Beach", "Bronze"]
+aliases = ["BRONZE BEACH", "Bronze Beach", "Umhlanga Bronze Beach", "Bronze", "Umhlanga Rocks Bronze beach"]
 cwqm = false
 
 [[beach]]
@@ -72,7 +72,7 @@ name = "Umhlanga Rocks Main"
 lat = -29.72354
 lon = 31.08953
 position = "city"
-aliases = ["UMHLANGA MAIN", "Umhlanga Beach", "Umhlanga Main", "Umhlanga Main Beach"]
+aliases = ["UMHLANGA MAIN", "Umhlanga Beach", "Umhlanga Main", "Umhlanga Main Beach", "Umhlanga Rocks Main beach"]
 cwqm = false
 
 [[beach]]
@@ -81,7 +81,7 @@ name = "Umhlanga Rocks Grannys Pool"
 lat = -29.72421
 lon = 31.08960
 position = "city"
-aliases = ["Granny's Pool", "Umhlanga Rocks Granny's Pool"]
+aliases = ["Granny's Pool", "Umhlanga Rocks Granny's Pool", "Umhlanga Rocks Granny's Pool beach"]
 cwqm = false
 
 [[beach]]
@@ -90,7 +90,7 @@ name = "Umhlanga Rocks Lighthouse"
 lat = -29.72880
 lon = 31.08812
 position = "city"
-aliases = ["Umhlanga Lighthouse"]
+aliases = ["Umhlanga Lighthouse", "Umhlanga Rocks Lighthouse beach"]
 cwqm = false
 
 [[beach]]
@@ -99,7 +99,7 @@ name = "Glenashley"
 lat = -29.76442
 lon = 31.06411
 position = "city"
-aliases = []
+aliases = ["Glenashley Beach"]
 cwqm = false
 
 [[beach]]
@@ -108,7 +108,7 @@ name = "Virginia"
 lat = -29.77572
 lon = 31.05654
 position = "city"
-aliases = []
+aliases = ["Beach at Virginia Airport"]
 cwqm = false
 
 [[beach]]
@@ -117,7 +117,7 @@ name = "Beachwood"
 lat = -29.78257
 lon = 31.05245
 position = "city"
-aliases = []
+aliases = ["Beach at Beachwood Mangrove"]
 cwqm = false
 
 [[beach]]
@@ -126,7 +126,7 @@ name = "Blue Lagoon - Umgeni"
 lat = -29.81250
 lon = 31.04113
 position = "city"
-aliases = ["Blue Lagoon"]
+aliases = ["Blue Lagoon", "Beach south of Mgeni River mouth"]
 cwqm = false
 
 [[beach]]
@@ -162,7 +162,7 @@ name = "Dunes - Suncoast"
 lat = -29.83672
 lon = 31.03678
 position = "city"
-aliases = ["Sun Coast", "Dunes"]
+aliases = ["Sun Coast", "Dunes", "Dunes Suncoast Beach"]
 cwqm = false
 
 [[beach]]
@@ -180,7 +180,7 @@ name = "Bay Of Plenty"
 lat = -29.84019
 lon = 31.03706
 position = "city"
-aliases = ["BAY OF PLENTY", "Bay of Plenty"]
+aliases = ["BAY OF PLENTY", "Bay of Plenty", "Bay of Plenty Beach"]
 cwqm = false
 
 [[beach]]
@@ -234,7 +234,7 @@ name = "Vetches"
 lat = -29.86741
 lon = 31.04807
 position = "city"
-aliases = ["Vetch's"]
+aliases = ["Vetch's", "Beach at Vetchs Pier"]
 cwqm = false
 
 [[beach]]
@@ -252,7 +252,7 @@ name = "Garvies"
 lat = -29.91279
 lon = 31.03153
 position = "city"
-aliases = []
+aliases = ["Garvies Beach"]
 cwqm = false
 
 [[beach]]
@@ -270,7 +270,7 @@ name = "Ansteys (Right side of pools)"
 lat = -29.93024
 lon = 31.01437
 position = "city"
-aliases = []
+aliases = ["Ansteys Beach (Right side of Pools)"]
 cwqm = false
 
 [[beach]]
@@ -288,7 +288,7 @@ name = "Treasure"
 lat = -29.95364
 lon = 30.99282
 position = "city"
-aliases = []
+aliases = ["Treasure Beach"]
 cwqm = false
 
 [[beach]]
@@ -297,7 +297,7 @@ name = "Umlaas"
 lat = -29.96820
 lon = 30.97953
 position = "city"
-aliases = []
+aliases = ["Umlaas Beach"]
 cwqm = false
 
 [[beach]]
@@ -315,7 +315,7 @@ name = "Isipingo"
 lat = -29.99507
 lon = 30.95166
 position = "city"
-aliases = []
+aliases = ["Isipingo Beach"]
 cwqm = false
 
 [[beach]]
@@ -324,7 +324,7 @@ name = "Dakota (Umbogintwini)"
 lat = -30.01141
 lon = 30.93342
 position = "city"
-aliases = []
+aliases = ["Umbogintwini Beach"]
 cwqm = false
 
 [[beach]]
@@ -333,7 +333,7 @@ name = "Amanzimtoti Pipeline"
 lat = -30.04102
 lon = 30.89810
 position = "city"
-aliases = ["PIPELINE", "PIPELINE BEACH", "Pipeline", "Toti Pipeline"]
+aliases = ["PIPELINE", "PIPELINE BEACH", "Pipeline", "Toti Pipeline", "Amanzimtoti Beach Pipeline"]
 cwqm = false
 
 [[beach]]
@@ -342,7 +342,7 @@ name = "Amanzimtoti Main"
 lat = -30.04971
 lon = 30.89090
 position = "city"
-aliases = ["TOTI MAIN", "TOTI MAIN BEACH", "Toti Main"]
+aliases = ["TOTI MAIN", "TOTI MAIN BEACH", "Toti Main", "Amanzimtoti Beach Main"]
 cwqm = false
 
 [[beach]]
@@ -369,7 +369,7 @@ name = "Winklespruit Beach"
 lat = -30.09630
 lon = 30.86159
 position = "city"
-aliases = ["WINKLESPRUIT", "Winkelspruit", "Winklespruit"]
+aliases = ["WINKLESPRUIT", "Winkelspruit", "Winklespruit", "Winkelspruit Beach"]
 cwqm = false
 
 [[beach]]
@@ -387,7 +387,7 @@ name = "Umgababa"
 lat = -30.14581
 lon = 30.83491
 position = "city"
-aliases = ["UMGABABA"]
+aliases = ["UMGABABA", "Umgababa Beach"]
 cwqm = false
 
 [[beach]]
@@ -396,7 +396,7 @@ name = "Umkomaas"
 lat = -30.19958
 lon = 30.80317
 position = "city"
-aliases = []
+aliases = ["Umkomaas Beach"]
 cwqm = false
 
 # Listed on the city page but always a copy of another beach's result (lesson L3).

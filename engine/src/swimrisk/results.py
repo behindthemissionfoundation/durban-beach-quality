@@ -20,7 +20,7 @@ from swimrisk.archive import Archive, Entry
 from swimrisk.beaches import Register
 from swimrisk.corrections import Corrections, corrections
 from swimrisk.domain import Indicator, Measurement
-from swimrisk.sources import city_pdf, city_site, pdf_text, secondary
+from swimrisk.sources import city_pdf, city_site, city_site_old, pdf_text, secondary
 
 SECONDARY_FILE = "secondary/readings.csv"
 _NAME_DAY = re.compile(r"_(\d{8})(?:\d{6})?\.html$")
@@ -94,7 +94,7 @@ def gather(
     only: Callable[[Entry], bool] = lambda _: True,
     fixes: Corrections | None = None,
 ) -> tuple[list[Copy], list[Left]]:
-    """Every copy of every result in the archive's city pages, city sheets and other-lab readings."""
+    """Every copy of every result in the archive's city pages (current and 2009), city sheets and other-lab readings."""
     fixes = corrections() if fixes is None else fixes
     copies: list[Copy] = []
     left: list[Left] = []
@@ -109,6 +109,13 @@ def gather(
                 Copy(lab="city", public_by=day, where=entry.path, **r.model_dump(include=_COMMON)) for r in found
             ]
             left += [Left(where=entry.path, what=s.beach_name, reason=s.reason) for s in skipped]
+        elif entry.source == "city_site_old" and entry.path.startswith("site_old/"):
+            day = page_day(entry)
+            found_old, skipped_old = city_site_old.parse(path.read_bytes(), register)
+            copies += [
+                Copy(lab="city", public_by=day, where=entry.path, **r.model_dump(include=_COMMON)) for r in found_old
+            ]
+            left += [Left(where=entry.path, what=s.beach_name, reason=s.reason) for s in skipped_old]
         elif entry.source == "city_pdf" and entry.path.startswith("pdf/"):
             day = city_pdf.published_on(entry.path)
             rows, bad = city_pdf.parse_text(read_pdf(path), day, register, fixes.for_sheet(entry.path))

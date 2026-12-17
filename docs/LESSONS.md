@@ -86,3 +86,8 @@ covered by a test that names the lesson.
   apostrophes with a reversed double quote. All 9,361 ratings agreed between two different PDF text readers.
 - L40. Warner Baggies was a separate sampling site in 2003-2013; today the city prints Warner's result under that name
   (L3). Its thesis tables are left out rather than merged into Warner.
+- L41. Only the 2009 captures of the old city page print test dates (248 results, Feb to May 2009). Late-2008 and
+  2010 pages print counts without dates; 2011-2016 pages load results with scripts that were not saved. Checked
+  against the thesis: in 4 of 240 months the page shows a high result (e.g. Umlaas E. coli 4,100, May 2009) where
+  the thesis rates the month not poor, so the thesis data set is not identical to what the city published. Treat
+  the thesis ratings as approximate labels.
