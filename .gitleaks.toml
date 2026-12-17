@@ -1,0 +1,10 @@
+# Secret scanning settings (docs/STANDARDS.md, section 4.1).
+# data/raw/ holds third-party pages and documents saved exactly as published, as evidence. They contain the publishers'
+# own image signatures and viewer links, which look like keys but are not ours, and the files may never be edited.
+# Our own secrets never belong there; everything else in the repository is scanned with the full default rules.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Archived third-party originals (immutable evidence)"
+paths = ['''^data/raw/''']
