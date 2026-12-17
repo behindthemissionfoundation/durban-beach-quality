@@ -11,7 +11,11 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Delivery: public website / web app, plus open data and an API.
 - Rating: each beach shows its national grade (SA guideline: Excellent / Good / Sufficient / Poor, from recent samples)
   plus the chance of unsafe water today and on each of the next days.
-- Caution level (`miss_cost`): not decided. Show Andrew real examples of each choice first.
+- Caution level (`miss_cost`): **5**, decided by Claude at Andrew's request after he saw the examples. In plain words:
+  warn when the chance of unsafe water is about 1 in 6 or more. Reasons: calling unsafe water safe is the worst error;
+  higher levels warn on most days and people stop trusting warnings; lower levels miss most unsafe days. Recheck when the
+  new engine is scored (a better engine keeps this level but raises fewer false alarms) and when a specialist reviews it.
+  The public always sees the chance itself, not only the label.
 - Beaches: all eThekwini beaches, plus nearby (KwaDukuza/Ballito, Ugu south coast) where data exists.
 - Name: will sit under the foundation's public accountability name (not yet chosen); use a placeholder.
 - Languages: the main KZN languages: English, isiZulu, Afrikaans (translations to be checked by people).
