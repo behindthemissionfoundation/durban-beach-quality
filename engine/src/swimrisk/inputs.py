@@ -23,6 +23,7 @@ class Dataset(_Strict):
     """One Open-Meteo dataset and the variables asked of it."""
 
     url: HttpUrl
+    model: str | None = Field(default=None, pattern=r"^[a-z0-9_]+$")  # Open-Meteo "models" choice; None = default
     step: Literal["hourly", "daily"]
     variables: tuple[str, ...] = Field(min_length=1)
     first_date: dt.date

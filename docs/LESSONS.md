@@ -66,3 +66,5 @@ covered by a test that names the lesson.
 - L31. Open-Meteo's free daily limit is shared by everyone behind the cloud machine's address and can run out early in
   the day. The fetcher stops cleanly and resumes; the servers will have their own address.
 - L32. Off Durban, Open-Meteo's marine sea temperature and sea level are empty; waves and currents have values.
+- L34. Open-Meteo's default ocean models start in October 2021 (earlier years come back empty). Wave history before
+  that comes from ERA5 ocean (`models=era5_ocean`, about 50 km grid, waves only, no currents).

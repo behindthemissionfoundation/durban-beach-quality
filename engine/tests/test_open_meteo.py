@@ -28,7 +28,7 @@ def _reply(ds, start, days, *, value=1.0):
 
 def test_config_loads_and_every_dataset_is_https():
     cfg = inputs()
-    assert {"weather_forecast", "weather_reanalysis", "marine", "river"} <= set(cfg.datasets)
+    assert {"weather_forecast", "weather_reanalysis", "marine", "marine_reanalysis", "river"} <= set(cfg.datasets)
     assert len(cfg.rivers) == 8
     assert cfg.datasets["weather_forecast"].hindsight is False
 
@@ -69,6 +69,8 @@ def test_params_fix_units_and_time_zone():
     p = om.params(c, ds)
     assert p["timezone"] == "GMT" and p["wind_speed_unit"] == "ms" and p["precipitation_unit"] == "mm"
     assert "wind_speed_unit" not in om.params(c, DS["river"])
+    assert "models" not in p
+    assert om.params(c, DS["marine_reanalysis"])["models"] == "era5_ocean"
 
 
 def test_parse_hourly_and_daily():

@@ -116,6 +116,8 @@ def params(chunk: Chunk, ds: Dataset) -> dict[str, str]:
         ds.step: ",".join(ds.variables),
         "timezone": "GMT",
     }
+    if ds.model is not None:
+        p["models"] = ds.model
     if "wind_speed_10m" in ds.variables:
         p["wind_speed_unit"] = "ms"
     if "precipitation" in ds.variables:
