@@ -1,0 +1,28 @@
+# All choices a person may want to change live here.
+
+[thresholds]
+# E. coli, CFU per 100 mL. A sample is "unsafe" (an exceedance) at or above this value.
+# 500 matches both CWQM ("Bad" >= 500) and the municipal sheet ("Poor" > 500), apart from exactly 500.
+unsafe = 500
+good_below = 250        # CWQM scale: Good < 250, Accept 250-499, Bad >= 500
+
+[scoring]
+# Hour of the day (South African time) at which a sample is assumed to be taken. Times are not published.
+sample_hour = 9
+# Days between sampling and the result being public. Only results older than this may be used for a prediction.
+publication_lag_days = 7
+# First date scored. Earlier samples are only used as history.
+test_start = "2024-01-01"
+# Rain rules: predict unsafe when at least this much rain (mm) fell in the window before sampling.
+rain_rule_mm = { 24 = 5, 48 = 10, 72 = 10 }
+bootstrap_rounds = 2000
+seed = 20261217
+
+[weather]
+source = "https://historical-forecast-api.open-meteo.com/v1/forecast"
+start = "2021-11-01"
+
+[decision]
+# How many false alarms are as bad as one missed unsafe day. 5 means: warn when the chance of unsafe
+# water is above 1 in 6. This is a value judgement for the foundation, not a scientific result.
+miss_cost = 5

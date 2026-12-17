@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="tZqLgcnGs1txc2myMca6uQp0Bdu6yuaOIHWIowkX">
+    
+    <link rel="icon" type="image/png" href="https://www.durban.gov.za/uploads/0000/6/2025/08/01/logo.png" />
+    
+    <title>EThekwini Corporate Website</title>
+    <meta name="description" content=""/>
+
+    <link href="https://www.durban.gov.za/libs/select2/css/select2.min.css" rel="stylesheet">
+    <link href="https://www.durban.gov.za/dist/frontend/css/notification.css" rel="newest stylesheet">
+    <link href="https://www.durban.gov.za/dist/frontend/css/app.css?_ver=4.0" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel='stylesheet' id='google-font-css-css'
+        href='https://fonts.googleapis.com/css?family=Poppins%3A300%2C400%2C500%2C600&display=swap' type='text/css'
+        media='all' />
+
+
+    <link rel='stylesheet' href='/pages/css/thegov-css-main.css'>
+
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link href="/assets/css/grudger.css" rel="stylesheet" />
+    <link href="/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/icofont/icofont.min.css" rel="stylesheet">
+    <link href="/assets/animate.css/animate.min.css" rel="stylesheet">
+    <link href="/assets/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link rel='stylesheet' href='/pages/css/thegov-style.css'>
+    <link rel='stylesheet' href='/pages/css/thegov-fonts-flaticon-flaticon.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-font-awesome-css-font-awesome.min.css'>
+
+    <link rel='stylesheet' href='/pages/css/thegov-js-swipebox-css-swipebox.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-eicons-css-elementor-icons.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-animations-animations.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-css-frontend.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-post-13.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-global.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-post-2487.css'>
+    <link rel='stylesheet' href='/pages/css/8175.css'>
+    <link href="/assets/venobox/venobox.css" rel="stylesheet">
+    <link href="/assets/css/moloflowsh.css" rel="stylesheet" />
+    <link href="/css/metioning.css" rel="stylesheet"/>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <style>
+
+html, body {
+    font-family: 'GothamPro', sans-serif !important;
+    font-size: 0.9rem;
+    /*background: linear-gradient(0deg, #fff 50%, #ffcb05 50%);*/
+    /*background: linear-gradient(0deg, #ffcb05 50%, #fff 50%) !important;*/
+    background: #ffcb05 !important;
+    width:100%;
+
+}
+
+.fa, .far, .fas {
+    font-family: "FontAwesome" !important;
+}
+
+@media (min-resolution: 120dpi) {
+    html {
+        font-size: 80%;
+    }
+
+    .hotfigg video {
+        height: 100vh !important;
+    }
+
+    .slides {
+        max-height: 100% !important;
+    }
+
+    .nav-menu .drop-down ul a {
+        font-size: 1rem !important;
+    }
+}
+
+
+.sortout {
+    background-color: #ff4990;
+    /*     backdrop-filter: blur(5px);*/
+}
+.d-flex{
+    margin: 0px;
+    padding-bottom: 250px;
+
+}
+.hotfigg video{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.hotfigg .navigationss{
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hotfigg .navigationss .li{
+    list-style: none;
+    cursor: pointer;
+    margin: 0 10px;
+    border-radius: 4px;
+    background: #fff;
+    padding: 3px 3px 0;
+    opacity: 0.7;
+}
+
+.img-thumbnail{
+    background: #fff;
+    box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
+}
+.fixed-top{
+    padding-bottom: 70px;
+    /*            background: #fcb678;*/
+}
+#header{
+    width: 100%;
+    margin: 0 auto;
+    border-width: 0px;
+    -webkit-box-shadow: 0px 0px;
+    box-shadow: 0px 0px;
+    background: transparent
+}
+.img-fluid{
+    margin-right: -80px;
+}
+.respo{
+    width: 90%;
+    height: auto;
+}
+.custom_fc_frame {
+    right: 50px !important;
+    bottom: 30px !important;
+}
+.geoforms{
+    float: right;
+}
+.pac-container {
+    background-color: #FFF;
+    z-index: 20;
+    position: fixed;
+    display: inline-block;
+    float: left;
+}
+.modal{
+    z-index: 20;
+}
+.modal-backdrop{
+    z-index: 10;
+
+}
+#disired-spakled-tuning{
+    width: 100%;
+    height: auto;
+}
+.main {
+    width: 50%;
+    margin: 50px auto;
+}
+
+.has-search .form-control {
+    padding-left: 2.375rem;
+}
+
+.has-search .form-control-feedback {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 2.375rem;
+    height: 2.375rem;
+    line-height: 2.375rem;
+    text-align: center;
+    pointer-events: none;
+    color: #aaa;
+}
+.form-control-borderless {
+    border: none;
+}
+
+.form-control-borderless:hover, .form-control-borderless:active, .form-control-borderless:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+.twitter-timeline {
+    height: 20vw !important;
+}
+/*
+      .card > .row > .col-auto > .btn-sm > .fa {  transition: font-size 0.35s ease;   }
+
+*/
+
+.services-box h4 {
+    color: white !important;
+}
+
+.poll-icon-container {
+    height: 80px;
+    width: 80px;
+    position: relative;
+    border-radius: 50%;
+    background-color: #004fa3;
+    margin: 0 auto;
+    padding: 18px;
+    margin-bottom: 10px;
+}
+
+body .bc-login-page input.form-control,
+body .bc-form-register input.form-control,
+body input.form-control {
+    height: 45px !important;
+    box-shadow: none !important;
+    border: 1px solid #DAE1E7 !important;
+    border-bottom: 1px solid #DAE1E7 !important;
+    border-radius: 3px !important;
+    font-size: 14px !important;
+    color: #5E6D77;
+}
+.bc-login-form-page .form-title,
+.modal-title
+{
+    font-size: 28px !important;
+    font-weight: 500;
+    color: #32328c !important;
+    text-transform: uppercase;
+}
+.articleButton {
+    background-color: #ffcb05;
+    min-width: 220px;
+    margin: 8px 0 11px;
+    width: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    letter-spacing: 0;
+    padding: 12px 0;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+}
+</style>
+
+
+            <link rel="stylesheet" href="https://www.durban.gov.za/libs/cookie-consent/cookieconsent.css" media="print"
+            onload="this.media='all'">
+    
+    
+    
+    <script>
+    var bookingCore = {
+        url:'https://www.durban.gov.za',
+        url_root:'https://www.durban.gov.za',
+        admin_url:'https://www.durban.gov.za/admin',
+        booking_decimals:0,
+        thousand_separator:'.',
+        decimal_separator:',',
+        currency_position:'left',
+        currency_symbol:'$',
+        currency_rate:'1',
+        date_format:'MM/DD/YYYY',
+        map_provider:'gmap',
+        map_gmap_key:'',
+        map_options:{
+            map_lat_default:'',
+            map_lng_default:'',
+            map_clustering: false,
+            map_fit_bounds: false,
+        },
+        routes:{
+            login:'https://www.durban.gov.za/login',
+            register:'https://www.durban.gov.za/register',
+        },
+        currentUser: 0,
+        isAdmin : 0,
+        rtl: false,
+        markAsRead:'https://www.durban.gov.za/notify/markAsRead',
+        markAllAsRead:'https://www.durban.gov.za/notify/markAllAsRead',
+        loadNotify : 'https://www.durban.gov.za/notify/notifications',
+        pusher_api_key : '',
+        pusher_cluster : '',
+        language: 'en',
+        module:{}
+    };
+            var i18n = {
+        warning:"Warning",
+        success:"Success",
+        confirm_delete:"Do you want to delete?",
+        confirm:"Confirm",
+        cancel:"Cancel",
+    };
+    var daterangepickerLocale = {
+        "applyLabel": "Apply",
+        "cancelLabel": "Cancel",
+        "fromLabel": "From",
+        "toLabel": "To",
+        "customRangeLabel": "Custom",
+        "weekLabel": "W",
+        "first_day_of_week": 1,
+        "daysOfWeek": [
+            "Su",
+            "Mo",
+            "Tu",
+            "We",
+            "Th",
+            "Fr",
+            "Sa"
+        ],
+        "monthNames": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ],
+    };
+    window.currentUrl = 'https://www.durban.gov.za/press-statement/Update+on+Closed+Beaches';
+</script>
+    <!-- Styles -->
+        
+    <link href="https://www.durban.gov.za/custom-css" rel="stylesheet">
+    <link href="https://www.durban.gov.za/libs/carousel-2/owl.carousel.css" rel="stylesheet">
+                
+        
+    
+<!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak] {display: none !important;}[wire\:cloak] {display: none !important;}</style>
+</head>
+
+<body
+    class="frontend-page header-normal   ">
+            
+        
+    
+    
+    <div class="bc_wrap">
+        <link rel="stylesheet" href="https://www.durban.gov.za/assets/mobileMediaQueries/index.css">
+<div class="d-flex notificationTxt">
+    <div id="clockwise" style="margin-left:10px" class="notificationTxt-covid">
+        <h6 id="portaling-graph-humbs" style="color:#fff; font-weight: normal !important; font-size: 1rem;margin-top: 4px;">
+            <a href="https://www.durban.gov.za/page/asimile-siyaqhuba"style="color:#333; font-weight: 700">Asimile Siyaqhuba!</a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.durban.gov.za/uploads/0000/12/2026/12/10/beachresults10dec2026.pdf"style="color:#333; font-weight: 700">Beach Status</a>&nbsp;&nbsp;&nbsp;
+<a href="/mayors-blog" style="color:#333; font-weight: 700">Mayor's Blog</a>&nbsp;&nbsp;&nbsp;
+                            <a wire:navigate href="https://www.durban.gov.za/login" style="color:#333; font-weight: 700">Login</a>
+                    </h6>
+    </div>
+    <div class="cyclone" style="background: transparent; float:right;color:black; font-weight: 100"
+         id="notificationTxt-left">
+        
+        <strong style="color: black"></strong>&nbsp;&nbsp;
+        <button class="btn btn-sm btn-warning rounded" id="google_translate_element"
+                style="height:30px; background:transparent; border:none;"></button>
+        <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({
+                    pageLanguage: 'en',
+                    includedLanguages: 'zu,en',
+                    autoDisplay: false
+                }, 'google_translate_element');
+            }
+        </script>
+        <script type="text/javascript"
+                src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    </div>
+</div>
+
+        <a class="em-logo mobile-nav-logo" style="padding: 0;background: #32328c; width: 79px" href="/">
+        <img id="disired-spakled-tuning" src="https://www.durban.gov.za/uploads/0000/6/2025/08/01/logo.png" alt="Logo" class="img-fluid">
+    </a>
+<link rel="stylesheet" href="https://www.durban.gov.za/assets/mobileMediaQueries/index.css">
+<header id="header" class="position-absolute ">
+    <div class="container d-flex slim-header-background" style="margin: 0 auto;     max-width: 100%;">
+                    <a wire:navigate class="em-logo municipalityLogo" style="padding: 0;background: #32328c;top: 51px;position: absolute;" href="/">
+            <img id="disired-spakled-tuning" src="https://www.durban.gov.za/uploads/0000/6/2025/08/01/logo.png" alt="Home Page" class="img-fluid">
+            </a>
+                <div id="roaster-logo" class="logo mr-auto ks-feed-logo-zone-whide">
+        </div>
+        <nav class="nav-menu d-none d-lg-block">
+            <ul class="main-menu menu-generated"><li class=" drop-down depth-0"><a   target="" href="#" >RESIDENTS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/accounts-payments" >Accounts &amp; Payments</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/applications-licenses-permits" >Applications, Licenses &amp; Permits</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/cleansing-and-solid-waste" >Cleansing and Solid Waste</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/city-integrity-investigations" ></a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/climate-change-department" >Climate Change Department</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/community-health" >Community Health</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/community-services" >Community Services</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/sizakala-customer-services" >Customer Relations Management</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/durban-municipal-thrift-fund" >Durban Municipal Thrift Fund</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/durban-pension-fund" >Durban Pension Fund</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/electricity" >Electricity</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/engineering" >Engineering</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/ethekwini-integrated-development-plan" >EThekwini Integrated Development Plan</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/human-settlements" >Human Settlements</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/indigenous-plants-for-your-garden" >Indigenous Plants For You Garden</a></li><li class=" depth-1"><a   target="" href="https://zaf01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fplentify.io%2Fproject-smart-solar&amp;data=05%7C02%7CLungelo.Makhoba%40durban.gov.za%7Cd39bdb8be57d4b452c1f08debb3cb26f%7C81a424ae2d4e4ee58de371aa99ed128c%7C0%7C0%7C639154066533161906%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=aeZTXqrnHVkrft9MnXm78xUKZnulY45TVD7j7Bf%2FLj4%3D&amp;reserved=0" >Project Smart Solar</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/public-safety-emergency-services" >Public Safety &amp; Emergency Services</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/community-participation" >Social and Community Development</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/development-planning-environment-and-management" >Spatial Planning and Land Use Management</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/transportation" >Transportation</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/valuation-roll" >Valuation Roll</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/water-and-sanitation-services" >Water And Sanitation Services</a></li></ul></li><li class=" drop-down depth-0"><a   target="" href="#" >BUSINESS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/catalytic-projects" >Catalytic Projects</a></li><li class=" depth-1"><a   target="" href="https://icc.co.za/" >Durban ICC</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/durban-fresh-produce-market" >Durban Fresh Produce Market</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/economic-development" >Economic Development</a></li><li class=" depth-1"><a   target="" href="https://gis.durban.gov.za/portal/apps/sites/#/ethekwini-corporate-gis" >eThekwini Municipality GIS</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/smme-development" >SMME Development</a></li><li class=" depth-1"><a   target="" href="/uploads/0000/6/2025/10/06/spaza-shops-query.pdf" >Spaza Shops Query - English</a></li><li class=" depth-1"><a   target="" href="/uploads/0000/6/2025/10/06/ethekwini-business-license-renewal-rfqs-isizulu.pdf" >Spaza Shops Query - IsiZulu</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/supply-chain-management-scm" >Supply Chain Management (SCM)</a></li></ul></li><li class=" drop-down depth-0"><a   target="" href="#" >VISITORS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="_blank" href="https://www.durban.gov.za/uploads/0000/12/2026/12/10/beachresults10dec2026.pdf" >Beach Status</a></li><li class=" depth-1"><a   target="" href="https://icc.co.za/" >Durban ICC</a></li><li class=" depth-1"><a   target="" href="https://visitdurban.travel" >Durban Tourism</a></li><li class=" depth-1"><a   target="" href="https://durbangreencorridor.co.za/" >Green Corridor</a></li><li class=" depth-1"><a   target="" href="https://www.mmstadium.com/" >Moses Mabhida Stadium</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/parks-recreation-culture-amenities" >Parks, Recreation &amp; Culture Amenities</a></li><li class=" depth-1"><a   target="" href="https://ushakamarineworld.co.za/" >uShaka Marine</a></li></ul></li><li class=" depth-0"><a   target="" href="https://visitdurban.travel/page/upcoming-events" >EVENTS</a></li><li class=" depth-0"><a   target="" href="https://www.durban.gov.za/page/jobs" >JOBS</a></li><li class=" drop-down depth-0"><a   target="" href="#" >GOVERNMENT</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/about-ethekwini" >About EThekwini</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/administrative-clusters" >Administrative Departments</a></li><li class=" depth-1"><a   target="" href="/page/annual-reports" >Annual Reports</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Medium%20Term%20Revenue%20and%20Expenditure%20Framework" >Budget</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/by-laws" >By-Laws</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents" >Documents</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/pages/government/documents?d=Grant-In-Aid" >Grant in Aid 2026</a></li><li class=" depth-1"><a   target="" href="/pages/government/media" >Press Statements</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/public-access-to-information" >Public Access to Information</a></li><li class=" depth-1"><a   target="" href="/pages/government/reports-and-publications" >Publications</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Performance%20Monitoring%20and%20Evaluation" >Performance Monitoring and Evaluation</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Mayors%20Speeches" >Speeches</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Sustainable%20Development%20Goals" >Sustainable Development Goals</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/ethekwini-municipality-ward-maps" >Ward Demarcation Maps</a></li></ul></li><li class=" depth-0"><a   target="" href="https://www.durban.gov.za/page/report-a-problem" >REPORT A PROBLEM</a></li></ul>        </nav>
+    </div>
+</header>
+
+                
+        <style>
+            .article-hero {
+                position: relative;
+                display: flex;
+                align-items: flex-end;
+                min-height: 420px;
+                padding: 90px 0 56px;
+                background-position: center;
+                background-size: cover;
+                color: #fff;
+            }
+            .article-hero:before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(180deg, rgba(0, 31, 55, .12), rgba(0, 31, 55, .68));
+            }
+            .article-hero .container {
+                position: relative;
+                z-index: 1;
+            }
+            .article-kicker {
+                margin-bottom: 12px;
+                color: #ffcb05;
+                font-size: 14px;
+                font-weight: 700;
+                text-transform: uppercase;
+            }
+            .article-title {
+                max-width: 920px;
+                margin: 0;
+                color: #fff;
+                font-size: 44px;
+                font-weight: 800;
+                line-height: 1.12;
+            }
+            .article-meta {
+                margin-top: 16px;
+                color: rgba(255, 255, 255, .86);
+                font-size: 15px;
+            }
+            .article-body-wrap {
+                background: #f4f6f8;
+                padding: 34px 0 54px;
+            }
+            .article-body {
+                max-width: 920px;
+                margin: 0 auto;
+                padding: 30px;
+                border-radius: 6px;
+                background: #fff;
+                box-shadow: 0 12px 28px rgba(15, 23, 42, .08);
+            }
+            .article-content {
+                color: #1f2933;
+                font-size: 17px;
+                line-height: 1.75;
+            }
+            .article-content img,
+            .article-content iframe {
+                max-width: 100%;
+            }
+            .article-share {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 10px;
+                margin-bottom: 24px;
+                padding-bottom: 20px;
+                border-bottom: 1px solid #e5e8ec;
+            }
+            .article-share-title {
+                margin-right: 4px;
+                color: #64748b;
+                font-weight: 700;
+            }
+            .article-share-link {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 42px;
+                height: 40px;
+                padding: 0 13px;
+                border-radius: 4px;
+                background: #eef2f7;
+                color: #1f2933;
+                font-weight: 700;
+                text-decoration: none;
+            }
+            .article-share-link:hover {
+                background: #ffcb05;
+                color: #000;
+                text-decoration: none;
+            }
+            @media (max-width: 767px) {
+                .article-hero {
+                    min-height: 320px;
+                    padding: 70px 0 36px;
+                }
+                .article-title {
+                    font-size: 30px;
+                }
+                .article-body-wrap {
+                    padding: 18px 0 34px;
+                }
+                .article-body {
+                    padding: 20px;
+                    border-radius: 0;
+                    box-shadow: none;
+                }
+                .article-content {
+                    font-size: 16px;
+                }
+                .article-share-link {
+                    flex: 1 1 42%;
+                }
+            }
+        </style>
+
+        <section style="padding: 0">
+            <div class="article-hero" style="background-image: url('/images/city_hall_bg.JPG'), url('/images/city_hall_bg.JPG')">
+                <div class="container">
+                    <div class="article-kicker">Press Statement</div>
+                    <h1 class="article-title">Update on Closed Beaches</h1>
+                    <div class="article-meta">
+                        Date: 01/11/2022
+                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                    </div>
+                </div>
+            </div>
+
+            <div class="article-body-wrap">
+                <div class="container">
+                    <article class="article-body">
+                        <div class="article-share">
+                            <span class="article-share-title">Share</span>
+                            <a class="article-share-link" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.durban.gov.za%2Fpress-statement%2Fupdate-on-closed-beaches" target="_blank" rel="noopener" aria-label="Share on Facebook">
+                                <i class="fa fa-facebook"></i>
+                            </a>
+                            <a class="article-share-link" href="https://twitter.com/share?url=https%3A%2F%2Fwww.durban.gov.za%2Fpress-statement%2Fupdate-on-closed-beaches&text=Update+on+Closed+Beaches" target="_blank" rel="noopener" aria-label="Share on X">
+                                <i class="fa fa-twitter"></i>
+                            </a>
+                            <a class="article-share-link" href="https://wa.me/?text=Update+on+Closed+Beaches%20https%3A%2F%2Fwww.durban.gov.za%2Fpress-statement%2Fupdate-on-closed-beaches" target="_blank" rel="noopener" aria-label="Share on WhatsApp">
+                                <i class="fa fa-whatsapp"></i>
+                            </a>
+                            <a class="article-share-link" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.durban.gov.za%2Fpress-statement%2Fupdate-on-closed-beaches" target="_blank" rel="noopener" aria-label="Share on LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                            <a class="article-share-link" href="mailto:?subject=Update+on+Closed+Beaches&body=https%3A%2F%2Fwww.durban.gov.za%2Fpress-statement%2Fupdate-on-closed-beaches" aria-label="Share by Email">
+                                <i class="fa fa-envelope"></i>
+                            </a>
+                        </div>
+                        <div class="article-content">
+                            <div><strong>ETHEKWINI NEWSFLASH </strong><br><br><strong>IMMEDIATE RELEASE</strong><br><br><strong>11 JANUARY 2022</strong><br><br>The City is pleased to announce that the levels of E-coli in all beaches that have been closed, is decreasing. This is in accordance with the results of latest tests that the city has done in all beaches affected.<br><br>In the meanwhile, all affected beaches remain closed for bathing and all other sporting activities. The public is urged to use other beaches that are free of the bacteria. These beaches are:<br><br><strong>NORTHERN BEACHES</strong>:<br><br>Umhlanga main Beach, Bronze Beach, Westbrook Beach and Umdloti Beach<br><br><strong>CENTRAL BEACHES</strong>:<br><br>Point Beach, Ushaka Beach, Addington Beach, South Beach and Wedge Beach<br><br><strong>BLUFF BEACHES</strong>:<br><br>Brighton Beach and Ansteys Beach<br><br><strong>SOUTHERN BEACHES</strong>:<br><br>Reunion ParkBeach, Pipeline Beach, Amanzimtoti Main Beach, Warner Beach, Winkle Beach and Umgababa Beach<br><br>Work to install a new transformer at the Johana Road sewerage pump station has commenced and is at an advanced stage. The pump is expected to start operating in full swing before the end of this week.<br><br>The city profusely thanks the public for its unrelenting cooperation and assures the public that, it is doing everything in its power to ensure that all beaches are safe for the public to use soon.<br><br>The closure of beaches is not intended at frustrating the public but is a precautionary measure by the city to guard against members of the public bearing the brunt of contaminated water by falling ill.<br><br>More tests are going to be carried out and eThekwini will continuously update the public in the event of new developments.<br><br>EThekwini Municipality again sincerely apologises to the public and the business community for the inconvenience this unfortunate situation has caused.<br><br>ENDS<br><br>Issued by Communications Unit<br><br>Media enquiries: Msawakhe Mayisela 0609664220.</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    
+        <style type="text/css">
+    #nav-news, #nav-online, #nav-career{
+        padding: 33px!important;
+        font-size: 16px!important;
+    }
+</style>
+<footer>
+    <div class="footer-area" style="background:#01273a;" >
+        <div class="container">
+            <div class="row">
+                                                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">CONTACT US</h4>
+                                    <div class="context">
+                                        <p>
+	City Hall, 263 Dr Pixley Ka Seme St<br> Durban 4000 <br>Tel: 031 311 1111 <br>Email: sizakala@durban.gov.za
+</p>
+<p>
+	Monday-Friday 8 am to 5 pm
+</p>
+<p>
+</p>
+<p>
+	<a style="color: #ffab17" href="https://www.surveymonkey.com/r/X5K9RXL">Submit Feedback about Ethekwini Municipality</a>
+</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">Share &amp; Connect</h4>
+                                    <div class="context">
+                                        <div class="footer-contacts">
+	<a href="https://www.facebook.com/eThekwiniM/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-facebook"></i></strong>&nbsp;&nbsp;Like us on Facebook</p></a>
+	<a href="https://x.com/eThekwiniM" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-x-twitter" aria-hidden="true"></i></strong>&nbsp;&nbsp;Follow us on X</p></a>
+	<a href="https://za.linkedin.com/company/ethekwinim/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-linkedin"></i></strong>&nbsp;&nbsp;Reach us on LinkedIn</p></a>
+	<a href="https://www.youtube.com/user/ethekwinimuni/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-youtube"></i></strong>&nbsp;&nbsp;Youtube Channel</p></a>
+	<a href="https://www.instagram.com/ethekwinim" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-instagram" aria-hidden="true"></i></strong>&nbsp;&nbsp;Instagram</p></a>
+	<a href="https://www.tiktok.com/@ethekwinimuni" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-tiktok" aria-hidden="true"></i></strong>&nbsp;&nbsp;Follow us on TikTok</p></a>
+</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">Visit Our Other Sites</h4>
+                                    <div class="context">
+                                        <a href="https://www.mmstadium.com" style="color:#fff"><p>Moses Mabhida Stadium</p></a>
+	<a href="https://icc.co.za" style="color:#fff"><p>Durban ICC</p></a>
+	<a href="https://www.durbanfilmoffice.co.za" style="color:#fff"><p>Durban Film Office</p></a>
+	<a href="https://ushakamarineworld.co.za" style="color:#fff"><p>UShaka Marine World</p></a>
+	<a href="https://mile.org.za/" style="color:#fff"><p>Municipal Institute of Learning</p></a>
+	<a href="https://www.durban.gov.za/page/privacy-policy" style="color:#fff"><p>Privacy Policy</p></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                                </div>
+        </div>
+    </div>
+    <div class="footer-area-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-sm-12 col-xs-12">
+                    <div class="copyright text-center">
+                        <p>
+                            <p>&copy; Copyright 2025 <strong>EThekwini Municipality&nbsp;</strong>| All Rights Reserved |&nbsp;<a href="/page/privacy-policy">Terms &amp; Conditions</a></p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Add Font Awesome 6.x CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<script src="/assets/js/kinetic.js"></script>
+<script src="/assets/js/jquery.final-countdown.js"></script>
+
+
+<script src="/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/jquery.easing/jquery.easing.min.js"></script>
+<script src="/assets/php-email-form/validate.js"></script>
+<script src="/assets/appear/jquery.appear.js"></script>
+<script src="/assets/knob/jquery.knob.js"></script>
+<script src="/assets/parallax/parallax.js"></script>
+<script src="/assets/wow/wow.min.js"></script>
+<script src="/assets/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/assets/nivo-slider/js/jquery.nivo.slider.js"></script>
+<script src="/assets/owl.carousel/owl.carousel.min.js"></script>
+<script src="/assets/venobox/venobox.min.js"></script>
+
+
+<script src="/assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/notiflix/dist/AIO/notiflix-aio-2.1.2.min.js"></script>
+
+<div class="modal fade login" id="login" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Log In</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://www.durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body relative">
+                <form class="bc-form-login" method="POST" action="https://www.durban.gov.za/login">
+    <input type="hidden" name="redirect" value="">
+    <input type="hidden" name="_token" value="tZqLgcnGs1txc2myMca6uQp0Bdu6yuaOIHWIowkX" autocomplete="off">    <div class="form-group">
+        <input type="text" class="form-control" name="email" autocomplete="off" placeholder="Email address">
+        <i class="input-icon icofont-mail"></i>
+        <span class="invalid-feedback error error-email"></span>
+    </div>
+    <div class="form-group">
+        <input type="password" class="form-control" name="password" autocomplete="off"  placeholder="Password">
+        <i class="input-icon icofont-ui-password"></i>
+        <span class="invalid-feedback error error-password"></span>
+    </div>
+    <div class="form-group">
+        <div class="d-flex justify-content-between">
+            <label for="remember-me" class="mb0">
+                <input type="checkbox" name="remember" id="remember-me" value="1"> Remember me <span class="checkmark fcheckbox"></span>
+            </label>
+            <a href="https://www.durban.gov.za/forgot-password">Forgot Password?</a>
+        </div>
+    </div>
+        <div class="error message-error invalid-feedback"></div>
+    <div class="form-group">
+        <button class="btn btn-primary form-submit" type="submit">
+            Login
+            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+        </button>
+    </div>
+        </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade login" id="register" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Sign Up</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://www.durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body">
+                <form class="form bc-form-register" method="post" action="https://www.durban.gov.za/register">
+    <input type="hidden" name="_token" value="tZqLgcnGs1txc2myMca6uQp0Bdu6yuaOIHWIowkX" autocomplete="off">    <div class="row">
+        <div class="col-lg-6 col-md-12">
+            <div class="form-group">
+                <input type="text" class="form-control" name="first_name" autocomplete="off" placeholder="First Name">
+                <i class="input-icon field-icon icofont-waiter-alt"></i>
+                <span class="invalid-feedback error error-first_name"></span>
+            </div>
+        </div>
+        <div class="col-lg-6 col-md-12">
+            <div class="form-group">
+                <input type="text" class="form-control" name="last_name" autocomplete="off" placeholder="Last Name">
+                <i class="input-icon field-icon icofont-waiter-alt"></i>
+                <span class="invalid-feedback error error-last_name"></span>
+            </div>
+        </div>
+    </div>
+    <div class="form-group">
+        <input type="text" class="form-control" name="phone" autocomplete="off" placeholder="Phone">
+        <i class="input-icon field-icon icofont-ui-touch-phone"></i>
+        <span class="invalid-feedback error error-phone"></span>
+    </div>
+    <div class="form-group">
+        <input type="email" class="form-control" name="email" autocomplete="off" placeholder="Email address">
+        <i class="input-icon field-icon icofont-mail"></i>
+        <span class="invalid-feedback error error-email"></span>
+    </div>
+    <div class="form-group">
+        <input type="password" class="form-control" name="password" autocomplete="off" placeholder="Password">
+        <i class="input-icon field-icon icofont-ui-password"></i>
+        <span class="invalid-feedback error error-password"></span>
+    </div>
+    <div class="form-group">
+        <label for="term">
+            <input id="term" type="checkbox" name="term" class="mr5">
+            I have read and accept the <a href='' target='_blank'>Terms and Privacy Policy</a>
+            <span class="checkmark fcheckbox"></span>
+        </label>
+        <div><span class="invalid-feedback error error-term"></span></div>
+    </div>
+            <div class="form-group">
+            
+        </div>
+        <div><span class="invalid-feedback error error-g-recaptcha-response"></span></div>
+        <div class="error message-error invalid-feedback"></div>
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary form-submit">
+            Sign Up
+            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+        </button>
+    </div>
+        <div class="c-grey f14 text-center">
+        Already have an account?
+        <a href="#" data-target="#login" data-toggle="modal">Log In</a>
+    </div>
+</form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="https://www.durban.gov.za/libs/lazy-load/intersection-observer.js"></script>
+<script async src="https://www.durban.gov.za/libs/lazy-load/lazyload.min.js"></script>
+<script>
+    // Set the options to make LazyLoad self-initialize
+    window.lazyLoadOptions = {
+        elements_selector: ".lazy",
+        // ... more custom settings?
+    };
+
+    // Listen to the initialization event and get the instance of LazyLoad
+    window.addEventListener('LazyLoad::Initialized', function(event) {
+        window.lazyLoadInstance = event.detail.instance;
+    }, false);
+</script>
+
+
+<script src="https://www.durban.gov.za/libs/lodash.min.js"></script>
+<script src="https://www.durban.gov.za/libs/vue/vue.min.js"></script>
+<script src="https://www.durban.gov.za/libs/bootbox/bootbox.min.js"></script>
+<script src="https://www.durban.gov.za/libs/carousel-2/owl.carousel.min.js"></script>
+<script src="https://www.durban.gov.za/js/functions.js?_ver=4.0"></script>
+
+<script src="https://www.durban.gov.za/libs/pusher.min.js"></script>
+<script src="https://www.durban.gov.za/js/home.js?_ver=4.0"></script>
+
+
+<script defer src="https://www.durban.gov.za/libs/cookie-consent/cookieconsent.js"></script>
+<script>
+    window.addEventListener('load', function () {
+
+        // obtain plugin
+        var cc = initCookieConsent();
+
+        // run plugin with your configuration
+        cc.run({
+            current_lang: 'en',
+            autoclear_cookies: true,                   // default: false
+            page_scripts: true,                        // default: false
+
+            onFirstAction: function (user_preferences, cookie) {
+                // callback triggered only once on the first accept/reject action
+            },
+
+            onAccept: function (cookie) {
+                // callback triggered on the first accept/reject action, and after each page load
+            },
+
+            onChange: function (cookie, changed_categories) {
+                // callback triggered when user changes preferences after consent has already been given
+            },
+
+            languages: {
+                'en': {
+                    consent_modal: {
+                        title: 'We use cookies!',
+                        description: '',
+                        primary_btn: {
+                            text: 'Accept all',
+                            role: 'Accept all', // 'accept_selected' or 'accept_all'
+                        },
+                        secondary_btn: {
+                            text: 'Settings',
+                            role: 'Settings', // 'settings' or 'accept_necessary'
+                        }
+                    },
+                    settings_modal: {
+                        title: 'Cookie preferences',
+                        save_settings_btn: 'Save settings',
+                        accept_all_btn: 'Accept All',
+                        reject_all_btn: 'Reject All',
+                        close_btn_label: 'Close',
+                        blocks: [{"title":null,"description":"Our website uses cookies. They are placed by software that operates on our servers, and by software operated by third parties whose services we use.\r\nWhen you first visit our website, we ask you whether you wish us to use cookies. If you choose not to accept them, we shall not use them for your visit except to record that you have not consented to their use for any other purpose. \r\nIf you choose not to use cookies or you prevent their use through your browser settings, you will not be able to use all the functionality of our website.\r\n\r\nWe use cookies in the following ways:\r\n\u2022 To track how you use our website;\r\n12\r\n\u2022 To record whether you have seen specific messages we display on our website;\r\n\u2022 To keep you signed in to our website;\r\n\u2022 To record your answers to surveys and questionnaires on our website while you\r\ncomplete them;\r\n\u2022 To record the conversation thread during a live chat with our support team."},{"title":"Information We Collect from Your Browsing","description":"Requests by your web browser to our servers for web pages and other content on our website\r\nare recorded. We record information such as your geographical location, your internet service\r\nprovider and your IP address. We also record information about the software you are using to\r\nbrowse our website, such as the type of computer or device and the screen resolution.\r\nWe use this information in aggregate to assess the popularity of the webpages on our website\r\nand how we perform in providing content to you. If combined with other information we know\r\nabout you from previous visits, the information possibly could be used to identify you\r\npersonally, even if you are not signed in to our website.","toggle":{"value":"2","enabled":true,"readonly":false}},{"title":"User registration website cookies","description":"You can use our registration website to create and manage your account with eThekwini Municipal services account. When using this website, the following cookie will be created.\r\n\r\nGoogle Analytics Cookies\r\n\r\nGoogle Analytics is a web analytics service provided by Google, Inc. Google Analytics sets cookies in order to allow us to evaluate and report on the use of our website. It is widely used across the web and all data is anonymised meaning the cookies carry no personally identifiable information. These cookies help us to understand our visitor's behaviour and allow us to make improvements to better our user's experience. It's a win-win relationship.\r\n\r\nWe may use Google Analytics for the following purposes:\r\n\r\nRemarketing (showing our ads on third party websites). EThwkwini Municiplaity and third-party vendors, including Google, use cookies to inform, optimise and serve ads based on someone's past visits to our website.\r\n\r\nGoogle Display Network Impression Reporting. EThekwini Municipality and third-party vendors, use cookies to report how our ad impressions, other uses of ad services and interactions with these ad impressions and ad services are related to visits to our site.\r\n\r\nGoogle Analytics Demographics and Interest Reporting. EThekwini Municipality use data from Google's Interest-based advertising or 3rd-party audience data (such as age, gender and interests) with Google Analytics to inform our marketing strategy.\r\n\r\nFurther information on data protection in connection with Google Analytics can be found in the Google Analytics Help (https:\/\/support.google.com\/analytics\/answer\/6004245)","toggle":{"value":"3","enabled":true,"readonly":false}},{"title":"durban.gov.za 'share' tools","description":"If you 'share' EThekwini Municipality content with friends through social networks, such as Facebook and Twitter, you may be sent cookies from these websites. We don't control the setting of any third-party cookies, so we suggest you check the third-party websites for more information about their cookies and how to manage them.\r\n\r\nLinks from durbab.gov.za to third party websites\r\n\r\nEThekwini Municipality can\u2019t be responsible for the cookies used on any third-party website that is linked or referenced from Durban.gov.za."},{"title":"Third-party cookies","description":"When you visit a page on durban.gov.za you may be sent cookies from third party advertisers. These include, but aren\u2019t limited to, Facebook, LinkedIn and twitter. You may also be sent cookies from websites which contain embedded content (for example YouTube). You can manage the settings of these cookies here or you check the respective third-party websites for more information about their cookies and how to manage them.\r\n\r\nFurther information about cookies\r\n\r\nIf you'd like to learn more about cookies in general and how to manage them, visit http:\/\/www.aboutcookies.org\/, please note that we can't be responsible for the content of external websites.\r\n\r\nYou have the right to correct, update or delete your data. If you have an online account, for example a e-Services ID Account, these can be fulfilled directly by logging into your Account profile. For further questions and requests about eThekwini Municipal Privacy, including the right of access, please contact us at info@durban.gov.za"}]
+                    }
+                }
+            }
+        });
+    });
+</script>
+
+
+    <div class="modal fade login" id="confirm_password" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Confirm password</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://www.durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body relative">
+                <form class="bc-form-confirm-password bc-form" method="POST" action="https://www.durban.gov.za/user/confirm-password">
+                    <div class="form-group">
+                        <input type="password" class="form-control" name="password"  placeholder="Password">
+                        <span class="invalid-feedback error error-password"></span>
+                    </div>
+                    <div class="error message-error invalid-feedback"></div>
+                    <div class="form-group">
+                        <button class="btn btn-primary form-submit" type="submit">
+                            Confirm
+                            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="https://www.durban.gov.za/module/user/js/2fa.js"></script>
+
+
+
+
+    </div>
+            
+        
+        <script src="/livewire/livewire.min.js?id=df3a17f2"   data-csrf="tZqLgcnGs1txc2myMca6uQp0Bdu6yuaOIHWIowkX" data-update-uri="/livewire/update" data-navigate-once="true"></script>
+</body>
+
+</html>
+<script src="https://cdn.commoninja.com/sdk/latest/commonninja.js" defer></script>
+

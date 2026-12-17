@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="ez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM">
+    
+    <link rel="icon" type="image/png" href="https://durban.gov.za/uploads/0000/6/2025/08/01/logo.png" />
+    
+    <title>EThekwini Corporate Website</title>
+    <meta name="description" content=""/>
+
+    <link href="https://durban.gov.za/libs/select2/css/select2.min.css" rel="stylesheet">
+    <link href="https://durban.gov.za/dist/frontend/css/notification.css" rel="newest stylesheet">
+    <link href="https://durban.gov.za/dist/frontend/css/app.css?_ver=4.0" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel='stylesheet' id='google-font-css-css'
+        href='https://fonts.googleapis.com/css?family=Poppins%3A300%2C400%2C500%2C600&display=swap' type='text/css'
+        media='all' />
+
+
+    <link rel='stylesheet' href='/pages/css/thegov-css-main.css'>
+
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link href="/assets/css/grudger.css" rel="stylesheet" />
+    <link href="/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/icofont/icofont.min.css" rel="stylesheet">
+    <link href="/assets/animate.css/animate.min.css" rel="stylesheet">
+    <link href="/assets/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link rel='stylesheet' href='/pages/css/thegov-style.css'>
+    <link rel='stylesheet' href='/pages/css/thegov-fonts-flaticon-flaticon.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-font-awesome-css-font-awesome.min.css'>
+
+    <link rel='stylesheet' href='/pages/css/thegov-js-swipebox-css-swipebox.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-eicons-css-elementor-icons.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-lib-animations-animations.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-assets-css-frontend.min.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-post-13.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-global.css'>
+    <link rel='stylesheet' href='/pages/css/elementor-css-post-2487.css'>
+    <link rel='stylesheet' href='/pages/css/8175.css'>
+    <link href="/assets/venobox/venobox.css" rel="stylesheet">
+    <link href="/assets/css/moloflowsh.css" rel="stylesheet" />
+    <link href="/css/metioning.css" rel="stylesheet"/>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <style>
+
+html, body {
+    font-family: 'GothamPro', sans-serif !important;
+    font-size: 0.9rem;
+    /*background: linear-gradient(0deg, #fff 50%, #ffcb05 50%);*/
+    /*background: linear-gradient(0deg, #ffcb05 50%, #fff 50%) !important;*/
+    background: #ffcb05 !important;
+    width:100%;
+
+}
+
+.fa, .far, .fas {
+    font-family: "FontAwesome" !important;
+}
+
+@media (min-resolution: 120dpi) {
+    html {
+        font-size: 80%;
+    }
+
+    .hotfigg video {
+        height: 100vh !important;
+    }
+
+    .slides {
+        max-height: 100% !important;
+    }
+
+    .nav-menu .drop-down ul a {
+        font-size: 1rem !important;
+    }
+}
+
+
+.sortout {
+    background-color: #ff4990;
+    /*     backdrop-filter: blur(5px);*/
+}
+.d-flex{
+    margin: 0px;
+    padding-bottom: 250px;
+
+}
+.hotfigg video{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.hotfigg .navigationss{
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hotfigg .navigationss .li{
+    list-style: none;
+    cursor: pointer;
+    margin: 0 10px;
+    border-radius: 4px;
+    background: #fff;
+    padding: 3px 3px 0;
+    opacity: 0.7;
+}
+
+.img-thumbnail{
+    background: #fff;
+    box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
+}
+.fixed-top{
+    padding-bottom: 70px;
+    /*            background: #fcb678;*/
+}
+#header{
+    width: 100%;
+    margin: 0 auto;
+    border-width: 0px;
+    -webkit-box-shadow: 0px 0px;
+    box-shadow: 0px 0px;
+    background: transparent
+}
+.img-fluid{
+    margin-right: -80px;
+}
+.respo{
+    width: 90%;
+    height: auto;
+}
+.custom_fc_frame {
+    right: 50px !important;
+    bottom: 30px !important;
+}
+.geoforms{
+    float: right;
+}
+.pac-container {
+    background-color: #FFF;
+    z-index: 20;
+    position: fixed;
+    display: inline-block;
+    float: left;
+}
+.modal{
+    z-index: 20;
+}
+.modal-backdrop{
+    z-index: 10;
+
+}
+#disired-spakled-tuning{
+    width: 100%;
+    height: auto;
+}
+.main {
+    width: 50%;
+    margin: 50px auto;
+}
+
+.has-search .form-control {
+    padding-left: 2.375rem;
+}
+
+.has-search .form-control-feedback {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 2.375rem;
+    height: 2.375rem;
+    line-height: 2.375rem;
+    text-align: center;
+    pointer-events: none;
+    color: #aaa;
+}
+.form-control-borderless {
+    border: none;
+}
+
+.form-control-borderless:hover, .form-control-borderless:active, .form-control-borderless:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+.twitter-timeline {
+    height: 20vw !important;
+}
+/*
+      .card > .row > .col-auto > .btn-sm > .fa {  transition: font-size 0.35s ease;   }
+
+*/
+
+.services-box h4 {
+    color: white !important;
+}
+
+.poll-icon-container {
+    height: 80px;
+    width: 80px;
+    position: relative;
+    border-radius: 50%;
+    background-color: #004fa3;
+    margin: 0 auto;
+    padding: 18px;
+    margin-bottom: 10px;
+}
+
+body .bc-login-page input.form-control,
+body .bc-form-register input.form-control,
+body input.form-control {
+    height: 45px !important;
+    box-shadow: none !important;
+    border: 1px solid #DAE1E7 !important;
+    border-bottom: 1px solid #DAE1E7 !important;
+    border-radius: 3px !important;
+    font-size: 14px !important;
+    color: #5E6D77;
+}
+.bc-login-form-page .form-title,
+.modal-title
+{
+    font-size: 28px !important;
+    font-weight: 500;
+    color: #32328c !important;
+    text-transform: uppercase;
+}
+.articleButton {
+    background-color: #ffcb05;
+    min-width: 220px;
+    margin: 8px 0 11px;
+    width: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    letter-spacing: 0;
+    padding: 12px 0;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+}
+</style>
+
+
+            <link rel="stylesheet" href="https://durban.gov.za/libs/cookie-consent/cookieconsent.css" media="print"
+            onload="this.media='all'">
+    
+    
+    
+    <script>
+    var bookingCore = {
+        url:'https://durban.gov.za',
+        url_root:'https://durban.gov.za',
+        admin_url:'https://durban.gov.za/admin',
+        booking_decimals:0,
+        thousand_separator:'.',
+        decimal_separator:',',
+        currency_position:'left',
+        currency_symbol:'$',
+        currency_rate:'1',
+        date_format:'MM/DD/YYYY',
+        map_provider:'gmap',
+        map_gmap_key:'',
+        map_options:{
+            map_lat_default:'',
+            map_lng_default:'',
+            map_clustering: false,
+            map_fit_bounds: false,
+        },
+        routes:{
+            login:'https://durban.gov.za/login',
+            register:'https://durban.gov.za/register',
+        },
+        currentUser: 0,
+        isAdmin : 0,
+        rtl: false,
+        markAsRead:'https://durban.gov.za/notify/markAsRead',
+        markAllAsRead:'https://durban.gov.za/notify/markAllAsRead',
+        loadNotify : 'https://durban.gov.za/notify/notifications',
+        pusher_api_key : '',
+        pusher_cluster : '',
+        language: 'en',
+        module:{}
+    };
+            var i18n = {
+        warning:"Warning",
+        success:"Success",
+        confirm_delete:"Do you want to delete?",
+        confirm:"Confirm",
+        cancel:"Cancel",
+    };
+    var daterangepickerLocale = {
+        "applyLabel": "Apply",
+        "cancelLabel": "Cancel",
+        "fromLabel": "From",
+        "toLabel": "To",
+        "customRangeLabel": "Custom",
+        "weekLabel": "W",
+        "first_day_of_week": 1,
+        "daysOfWeek": [
+            "Su",
+            "Mo",
+            "Tu",
+            "We",
+            "Th",
+            "Fr",
+            "Sa"
+        ],
+        "monthNames": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ],
+    };
+    window.currentUrl = 'https://durban.gov.za/press-statement/City+Reopens+Some+Beaches';
+</script>
+    <!-- Styles -->
+        
+    <link href="https://durban.gov.za/custom-css" rel="stylesheet">
+    <link href="https://durban.gov.za/libs/carousel-2/owl.carousel.css" rel="stylesheet">
+                
+        
+    
+<link rel='stylesheet' type='text/css' property='stylesheet' href='/_debugbar/assets/stylesheets?v=1753192890' data-turbolinks-eval='false' data-turbo-eval='false'><script src='/_debugbar/assets/javascript?v=1753192890' data-turbolinks-eval='false' data-turbo-eval='false'></script><script data-turbo-eval='false'>jQuery.noConflict(true);</script>
+<script> Sfdump = window.Sfdump || (function (doc) { doc.documentElement.classList.add('sf-js-enabled'); var rxEsc = /([.*+?^${}()|\[\]\/\\])/g, idRx = /\bsf-dump-\d+-ref[012]\w+\b/, keyHint = 0 <= navigator.platform.toUpperCase().indexOf('MAC') ? 'Cmd' : 'Ctrl', addEventListener = function (e, n, cb) { e.addEventListener(n, cb, false); }; if (!doc.addEventListener) { addEventListener = function (element, eventName, callback) { element.attachEvent('on' + eventName, function (e) { e.preventDefault = function () {e.returnValue = false;}; e.target = e.srcElement; callback(e); }); }; } function toggle(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className, arrow, newClass; if (/\bsf-dump-compact\b/.test(oldClass)) { arrow = '▼'; newClass = 'sf-dump-expanded'; } else if (/\bsf-dump-expanded\b/.test(oldClass)) { arrow = '▶'; newClass = 'sf-dump-compact'; } else { return false; } if (doc.createEvent && s.dispatchEvent) { var event = doc.createEvent('Event'); event.initEvent('sf-dump-expanded' === newClass ? 'sfbeforedumpexpand' : 'sfbeforedumpcollapse', true, false); s.dispatchEvent(event); } a.lastChild.innerHTML = arrow; s.className = s.className.replace(/\bsf-dump-(compact|expanded)\b/, newClass); if (recursive) { try { a = s.querySelectorAll('.'+oldClass); for (s = 0; s < a.length; ++s) { if (-1 == a[s].className.indexOf(newClass)) { a[s].className = newClass; a[s].previousSibling.lastChild.innerHTML = arrow; } } } catch (e) { } } return true; }; function collapse(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className; if (/\bsf-dump-expanded\b/.test(oldClass)) { toggle(a, recursive); return true; } return false; }; function expand(a, recursive) { var s = a.nextSibling || {}, oldClass = s.className; if (/\bsf-dump-compact\b/.test(oldClass)) { toggle(a, recursive); return true; } return false; }; function collapseAll(root) { var a = root.querySelector('a.sf-dump-toggle'); if (a) { collapse(a, true); expand(a); return true; } return false; } function reveal(node) { var previous, parents = []; while ((node = node.parentNode || {}) && (previous = node.previousSibling) && 'A' === previous.tagName) { parents.push(previous); } if (0 !== parents.length) { parents.forEach(function (parent) { expand(parent); }); return true; } return false; } function highlight(root, activeNode, nodes) { resetHighlightedNodes(root); Array.from(nodes||[]).forEach(function (node) { if (!/\bsf-dump-highlight\b/.test(node.className)) { node.className = node.className + ' sf-dump-highlight'; } }); if (!/\bsf-dump-highlight-active\b/.test(activeNode.className)) { activeNode.className = activeNode.className + ' sf-dump-highlight-active'; } } function resetHighlightedNodes(root) { Array.from(root.querySelectorAll('.sf-dump-str, .sf-dump-key, .sf-dump-public, .sf-dump-protected, .sf-dump-private')).forEach(function (strNode) { strNode.className = strNode.className.replace(/\bsf-dump-highlight\b/, ''); strNode.className = strNode.className.replace(/\bsf-dump-highlight-active\b/, ''); }); } return function (root, x) { root = doc.getElementById(root); var indentRx = new RegExp('^('+(root.getAttribute('data-indent-pad') || ' ').replace(rxEsc, '\\$1')+')+', 'm'), options = {"maxDepth":1,"maxStringLength":160,"fileLinkFormat":false}, elt = root.getElementsByTagName('A'), len = elt.length, i = 0, s, h, t = []; while (i < len) t.push(elt[i++]); for (i in x) { options[i] = x[i]; } function a(e, f) { addEventListener(root, e, function (e, n) { if ('A' == e.target.tagName) { f(e.target, e); } else if ('A' == e.target.parentNode.tagName) { f(e.target.parentNode, e); } else { n = /\bsf-dump-ellipsis\b/.test(e.target.className) ? e.target.parentNode : e.target; if ((n = n.nextElementSibling) && 'A' == n.tagName) { if (!/\bsf-dump-toggle\b/.test(n.className)) { n = n.nextElementSibling || n; } f(n, e, true); } } }); }; function isCtrlKey(e) { return e.ctrlKey || e.metaKey; } function xpathString(str) { var parts = str.match(/[^'"]+|['"]/g).map(function (part) { if ("'" == part) { return '"\'"'; } if ('"' == part) { return "'\"'"; } return "'" + part + "'"; }); return "concat(" + parts.join(",") + ", '')"; } function xpathHasClass(className) { return "contains(concat(' ', normalize-space(@class), ' '), ' " + className +" ')"; } a('mouseover', function (a, e, c) { if (c) { e.target.style.cursor = "pointer"; } }); a('click', function (a, e, c) { if (/\bsf-dump-toggle\b/.test(a.className)) { e.preventDefault(); if (!toggle(a, isCtrlKey(e))) { var r = doc.getElementById(a.getAttribute('href').slice(1)), s = r.previousSibling, f = r.parentNode, t = a.parentNode; t.replaceChild(r, a); f.replaceChild(a, s); t.insertBefore(s, r); f = f.firstChild.nodeValue.match(indentRx); t = t.firstChild.nodeValue.match(indentRx); if (f && t && f[0] !== t[0]) { r.innerHTML = r.innerHTML.replace(new RegExp('^'+f[0].replace(rxEsc, '\\$1'), 'mg'), t[0]); } if (/\bsf-dump-compact\b/.test(r.className)) { toggle(s, isCtrlKey(e)); } } if (c) { } else if (doc.getSelection) { try { doc.getSelection().removeAllRanges(); } catch (e) { doc.getSelection().empty(); } } else { doc.selection.empty(); } } else if (/\bsf-dump-str-toggle\b/.test(a.className)) { e.preventDefault(); e = a.parentNode.parentNode; e.className = e.className.replace(/\bsf-dump-str-(expand|collapse)\b/, a.parentNode.className); } }); elt = root.getElementsByTagName('SAMP'); len = elt.length; i = 0; while (i < len) t.push(elt[i++]); len = t.length; for (i = 0; i < len; ++i) { elt = t[i]; if ('SAMP' == elt.tagName) { a = elt.previousSibling || {}; if ('A' != a.tagName) { a = doc.createElement('A'); a.className = 'sf-dump-ref'; elt.parentNode.insertBefore(a, elt); } else { a.innerHTML += ' '; } a.title = (a.title ? a.title+'\n[' : '[')+keyHint+'+click] Expand all children'; a.innerHTML += elt.className == 'sf-dump-compact' ? '<span>▶</span>' : '<span>▼</span>'; a.className += ' sf-dump-toggle'; x = 1; if ('sf-dump' != elt.parentNode.className) { x += elt.parentNode.getAttribute('data-depth')/1; } } else if (/\bsf-dump-ref\b/.test(elt.className) && (a = elt.getAttribute('href'))) { a = a.slice(1); elt.className += ' sf-dump-hover'; elt.className += ' '+a; if (/[\[{]$/.test(elt.previousSibling.nodeValue)) { a = a != elt.nextSibling.id && doc.getElementById(a); try { s = a.nextSibling; elt.appendChild(a); s.parentNode.insertBefore(a, s); if (/^[@#]/.test(elt.innerHTML)) { elt.innerHTML += ' <span>▶</span>'; } else { elt.innerHTML = '<span>▶</span>'; elt.className = 'sf-dump-ref'; } elt.className += ' sf-dump-toggle'; } catch (e) { if ('&' == elt.innerHTML.charAt(0)) { elt.innerHTML = '…'; elt.className = 'sf-dump-ref'; } } } } } if (doc.evaluate && Array.from && root.children.length > 1) { root.setAttribute('tabindex', 0); SearchState = function () { this.nodes = []; this.idx = 0; }; SearchState.prototype = { next: function () { if (this.isEmpty()) { return this.current(); } this.idx = this.idx < (this.nodes.length - 1) ? this.idx + 1 : 0; return this.current(); }, previous: function () { if (this.isEmpty()) { return this.current(); } this.idx = this.idx > 0 ? this.idx - 1 : (this.nodes.length - 1); return this.current(); }, isEmpty: function () { return 0 === this.count(); }, current: function () { if (this.isEmpty()) { return null; } return this.nodes[this.idx]; }, reset: function () { this.nodes = []; this.idx = 0; }, count: function () { return this.nodes.length; }, }; function showCurrent(state) { var currentNode = state.current(), currentRect, searchRect; if (currentNode) { reveal(currentNode); highlight(root, currentNode, state.nodes); if ('scrollIntoView' in currentNode) { currentNode.scrollIntoView(true); currentRect = currentNode.getBoundingClientRect(); searchRect = search.getBoundingClientRect(); if (currentRect.top < (searchRect.top + searchRect.height)) { window.scrollBy(0, -(searchRect.top + searchRect.height + 5)); } } } counter.textContent = (state.isEmpty() ? 0 : state.idx + 1) + ' of ' + state.count(); } var search = doc.createElement('div'); search.className = 'sf-dump-search-wrapper sf-dump-search-hidden'; search.innerHTML = ' <input type="text" class="sf-dump-search-input"> <span class="sf-dump-search-count">0 of 0<\/span> <button type="button" class="sf-dump-search-input-previous" tabindex="-1"> <svg viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path d="M1683 1331l-166 165q-19 19-45 19t-45-19L896 965l-531 531q-19 19-45 19t-45-19l-166-165q-19-19-19-45.5t19-45.5l742-741q19-19 45-19t45 19l742 741q19 19 19 45.5t-19 45.5z"\/><\/svg> <\/button> <button type="button" class="sf-dump-search-input-next" tabindex="-1"> <svg viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path d="M1683 808l-742 741q-19 19-45 19t-45-19L109 808q-19-19-19-45.5t19-45.5l166-165q19-19 45-19t45 19l531 531 531-531q19-19 45-19t45 19l166 165q19 19 19 45.5t-19 45.5z"\/><\/svg> <\/button> '; root.insertBefore(search, root.firstChild); var state = new SearchState(); var searchInput = search.querySelector('.sf-dump-search-input'); var counter = search.querySelector('.sf-dump-search-count'); var searchInputTimer = 0; var previousSearchQuery = ''; addEventListener(searchInput, 'keyup', function (e) { var searchQuery = e.target.value; /* Don't perform anything if the pressed key didn't change the query */ if (searchQuery === previousSearchQuery) { return; } previousSearchQuery = searchQuery; clearTimeout(searchInputTimer); searchInputTimer = setTimeout(function () { state.reset(); collapseAll(root); resetHighlightedNodes(root); if ('' === searchQuery) { counter.textContent = '0 of 0'; return; } var classMatches = [ "sf-dump-str", "sf-dump-key", "sf-dump-public", "sf-dump-protected", "sf-dump-private", ].map(xpathHasClass).join(' or '); var xpathResult = doc.evaluate('.//span[' + classMatches + '][contains(translate(child::text(), ' + xpathString(searchQuery.toUpperCase()) + ', ' + xpathString(searchQuery.toLowerCase()) + '), ' + xpathString(searchQuery.toLowerCase()) + ')]', root, null, XPathResult.ORDERED_NODE_ITERATOR_TYPE, null); while (node = xpathResult.iterateNext()) state.nodes.push(node); showCurrent(state); }, 400); }); Array.from(search.querySelectorAll('.sf-dump-search-input-next, .sf-dump-search-input-previous')).forEach(function (btn) { addEventListener(btn, 'click', function (e) { e.preventDefault(); -1 !== e.target.className.indexOf('next') ? state.next() : state.previous(); searchInput.focus(); collapseAll(root); showCurrent(state); }) }); addEventListener(root, 'keydown', function (e) { var isSearchActive = !/\bsf-dump-search-hidden\b/.test(search.className); if ((114 === e.keyCode && !isSearchActive) || (isCtrlKey(e) && 70 === e.keyCode)) { /* F3 or CMD/CTRL + F */ if (70 === e.keyCode && document.activeElement === searchInput) { /* * If CMD/CTRL + F is hit while having focus on search input, * the user probably meant to trigger browser search instead. * Let the browser execute its behavior: */ return; } e.preventDefault(); search.className = search.className.replace(/\bsf-dump-search-hidden\b/, ''); searchInput.focus(); } else if (isSearchActive) { if (27 === e.keyCode) { /* ESC key */ search.className += ' sf-dump-search-hidden'; e.preventDefault(); resetHighlightedNodes(root); searchInput.value = ''; } else if ( (isCtrlKey(e) && 71 === e.keyCode) /* CMD/CTRL + G */ || 13 === e.keyCode /* Enter */ || 114 === e.keyCode /* F3 */ ) { e.preventDefault(); e.shiftKey ? state.previous() : state.next(); collapseAll(root); showCurrent(state); } } }); } if (0 >= options.maxStringLength) { return; } try { elt = root.querySelectorAll('.sf-dump-str'); len = elt.length; i = 0; t = []; while (i < len) t.push(elt[i++]); len = t.length; for (i = 0; i < len; ++i) { elt = t[i]; s = elt.innerText || elt.textContent; x = s.length - options.maxStringLength; if (0 < x) { h = elt.innerHTML; elt[elt.innerText ? 'innerText' : 'textContent'] = s.substring(0, options.maxStringLength); elt.className += ' sf-dump-str-collapse'; elt.innerHTML = '<span class=sf-dump-str-collapse>'+h+'<a class="sf-dump-ref sf-dump-str-toggle" title="Collapse"> ◀</a></span>'+ '<span class=sf-dump-str-expand>'+elt.innerHTML+'<a class="sf-dump-ref sf-dump-str-toggle" title="'+x+' remaining characters"> ▶</a></span>'; } } } catch (e) { } }; })(document); </script><style> .sf-js-enabled .phpdebugbar pre.sf-dump .sf-dump-compact, .sf-js-enabled .sf-dump-str-collapse .sf-dump-str-collapse, .sf-js-enabled .sf-dump-str-expand .sf-dump-str-expand { display: none; } .sf-dump-hover:hover { background-color: #B729D9; color: #FFF !important; border-radius: 2px; } .phpdebugbar pre.sf-dump { display: block; white-space: pre; padding: 5px; overflow: initial !important; } .phpdebugbar pre.sf-dump:after { content: ""; visibility: hidden; display: block; height: 0; clear: both; } .phpdebugbar pre.sf-dump .sf-dump-ellipsization { display: inline-flex; } .phpdebugbar pre.sf-dump a { text-decoration: none; cursor: pointer; border: 0; outline: none; color: inherit; } .phpdebugbar pre.sf-dump img { max-width: 50em; max-height: 50em; margin: .5em 0 0 0; padding: 0; background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAHUlEQVQY02O8zAABilCaiQEN0EeA8QuUcX9g3QEAAjcC5piyhyEAAAAASUVORK5CYII=) #D3D3D3; } .phpdebugbar pre.sf-dump .sf-dump-ellipsis { text-overflow: ellipsis; white-space: nowrap; overflow: hidden; } .phpdebugbar pre.sf-dump .sf-dump-ellipsis-tail { flex-shrink: 0; } .phpdebugbar pre.sf-dump code { display:inline; padding:0; background:none; } .sf-dump-public.sf-dump-highlight, .sf-dump-protected.sf-dump-highlight, .sf-dump-private.sf-dump-highlight, .sf-dump-str.sf-dump-highlight, .sf-dump-key.sf-dump-highlight { background: rgba(111, 172, 204, 0.3); border: 1px solid #7DA0B1; border-radius: 3px; } .sf-dump-public.sf-dump-highlight-active, .sf-dump-protected.sf-dump-highlight-active, .sf-dump-private.sf-dump-highlight-active, .sf-dump-str.sf-dump-highlight-active, .sf-dump-key.sf-dump-highlight-active { background: rgba(253, 175, 0, 0.4); border: 1px solid #ffa500; border-radius: 3px; } .phpdebugbar pre.sf-dump .sf-dump-search-hidden { display: none !important; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper { font-size: 0; white-space: nowrap; margin-bottom: 5px; display: flex; position: -webkit-sticky; position: sticky; top: 5px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > * { vertical-align: top; box-sizing: border-box; height: 21px; font-weight: normal; border-radius: 0; background: #FFF; color: #757575; border: 1px solid #BBB; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > input.sf-dump-search-input { padding: 3px; height: 21px; font-size: 12px; border-right: none; border-top-left-radius: 3px; border-bottom-left-radius: 3px; color: #000; min-width: 15px; width: 100%; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next, .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-previous { background: #F2F2F2; outline: none; border-left: none; font-size: 0; line-height: 0; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next { border-top-right-radius: 3px; border-bottom-right-radius: 3px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-next > svg, .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-input-previous > svg { pointer-events: none; width: 12px; height: 12px; } .phpdebugbar pre.sf-dump .sf-dump-search-wrapper > .sf-dump-search-count { display: inline-block; padding: 0 5px; margin: 0; border-left: none; line-height: 21px; font-size: 12px; }.phpdebugbar pre.sf-dump, .phpdebugbar pre.sf-dump .sf-dump-default{word-wrap: break-word; white-space: pre-wrap; word-break: normal}.phpdebugbar pre.sf-dump .sf-dump-num{font-weight:bold; color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-const{font-weight:bold}.phpdebugbar pre.sf-dump .sf-dump-str{font-weight:bold; color:#3A9B26}.phpdebugbar pre.sf-dump .sf-dump-note{color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-ref{color:#7B7B7B}.phpdebugbar pre.sf-dump .sf-dump-public{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-protected{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-private{color:#000000}.phpdebugbar pre.sf-dump .sf-dump-meta{color:#B729D9}.phpdebugbar pre.sf-dump .sf-dump-key{color:#3A9B26}.phpdebugbar pre.sf-dump .sf-dump-index{color:#1299DA}.phpdebugbar pre.sf-dump .sf-dump-ellipsis{color:#A0A000}.phpdebugbar pre.sf-dump .sf-dump-virtual{font-style:italic}.phpdebugbar pre.sf-dump .sf-dump-ns{user-select:none;}.phpdebugbar pre.sf-dump .sf-dump-ellipsis-note{color:#1299DA}.phpdebugbar[data-theme='dark'] pre.sf-dump, pre.sf-dump .sf-dump-default{background-color:#18171B; color:#FF8400; line-height:1.2em; font:12px Menlo, Monaco, Consolas, monospace; word-wrap: break-word; white-space: pre-wrap; position:relative; z-index:99999; word-break: break-all}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-num{font-weight:bold; color:#1299DA}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-const{font-weight:bold}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-virtual{font-style:italic}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-str{font-weight:bold; color:#56DB3A}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-note{color:#1299DA}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-ref{color:#A0A0A0}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-public{color:#FFFFFF}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-protected{color:#FFFFFF}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-private{color:#FFFFFF}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-meta{color:#B729D9}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-key{color:#56DB3A}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-index{color:#1299DA}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-ellipsis{color:#FF8400}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-ns{user-select:none;}.phpdebugbar[data-theme='dark'] pre.sf-dump .sf-dump-ellipsis-note{color:#1299DA}</style>
+<!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak] {display: none !important;}[wire\:cloak] {display: none !important;}</style>
+</head>
+
+<body
+    class="frontend-page header-normal   ">
+            
+        
+    
+    
+    <div class="bc_wrap">
+        <link rel="stylesheet" href="https://durban.gov.za/assets/mobileMediaQueries/index.css">
+<div class="d-flex notificationTxt">
+    <div id="clockwise" style="margin-left:10px" class="notificationTxt-covid">
+        <h6 id="portaling-graph-humbs" style="color:#fff; font-weight: normal !important; font-size: 1rem;margin-top: 4px;">
+            <a href="/uploads/0000/13/2026/04/30/beach-water-quality-results-28-april-2026.pdf"style="color:#333; font-weight: 700">Beach Status</a>&nbsp;&nbsp;&nbsp;
+<a href="/mayors-blog" style="color:#333; font-weight: 700">Mayor's Blog</a>&nbsp;&nbsp;&nbsp;
+                            <a wire:navigate href="https://durban.gov.za/login" style="color:#333; font-weight: 700">Login</a>
+                    </h6>
+    </div>
+    <div class="cyclone" style="background: transparent; float:right;color:black; font-weight: 100"
+         id="notificationTxt-left">
+        
+        <strong style="color: black"></strong>&nbsp;&nbsp;
+        <button class="btn btn-sm btn-warning rounded" id="google_translate_element"
+                style="height:30px; background:transparent; border:none;"></button>
+        <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({
+                    pageLanguage: 'en',
+                    includedLanguages: 'zu,en',
+                    autoDisplay: false
+                }, 'google_translate_element');
+            }
+        </script>
+        <script type="text/javascript"
+                src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    </div>
+</div>
+
+        <a class="em-logo mobile-nav-logo" style="padding: 0;background: #32328c; width: 79px" href="/">
+        <img id="disired-spakled-tuning" src="https://durban.gov.za/uploads/0000/6/2025/08/01/logo.png" alt="Logo" class="img-fluid">
+    </a>
+<link rel="stylesheet" href="https://durban.gov.za/assets/mobileMediaQueries/index.css">
+<header id="header" class="position-absolute ">
+    <div class="container d-flex slim-header-background" style="margin: 0 auto;     max-width: 100%;">
+                    <a wire:navigate class="em-logo municipalityLogo" style="padding: 0;background: #32328c;top: 51px;position: absolute;" href="/">
+            <img id="disired-spakled-tuning" src="https://durban.gov.za/uploads/0000/6/2025/08/01/logo.png" alt="Home Page" class="img-fluid">
+            </a>
+                <div id="roaster-logo" class="logo mr-auto ks-feed-logo-zone-whide">
+        </div>
+        <nav class="nav-menu d-none d-lg-block">
+            <ul class="main-menu menu-generated"><li class=" drop-down depth-0"><a   target="" href="#" >RESIDENTS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/accounts-payments" >Accounts &amp; Payments</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/applications-licenses-permits" >Applications, Licenses &amp; Permits</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/cleansing-and-solid-waste" >Cleansing and Solid Waste</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/city-integrity-investigations" >City Integrity &amp; Investigations</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/community-health" >Community Health</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/community-participation" >Community Participation</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/community-services" >Community Services</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/climate-change-department" >Climate Change Department</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/page/indigenous-plants-for-your-garden" >Indigenous Plants For You Garden</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/durban-pension-fund" >Durban Pension Fund</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/development-planning-environment-and-management" >Spatial Planning and Land Use Management</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/durban-municipal-thrift-fund" >Durban Municipal Thrift Fund</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/ethekwini-integrated-development-plan" >EThekwini Integrated Development Plan</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/electricity" >Electricity</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/engineering" >Engineering</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/human-settlements" >Human Settlements</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/public-safety-emergency-services" >Public Safety &amp; Emergency Services</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/sizakala-customer-services" >Sizakala Customer Services</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/transportation" >Transportation</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/valuation-roll" >Valuation Roll</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/water-and-sanitation-services" >Water And Sanitation Services</a></li></ul></li><li class=" drop-down depth-0"><a   target="" href="#" >BUSINESS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="/uploads/0000/6/2025/10/06/spaza-shops-query.pdf" >Spaza Shops Query - English</a></li><li class=" depth-1"><a   target="" href="/uploads/0000/6/2025/10/06/ethekwini-business-license-renewal-rfqs-isizulu.pdf" >Spaza Shops Query - IsiZulu</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/catalytic-projects" >Catalytic Projects</a></li><li class=" depth-1"><a   target="" href="https://icc.co.za/" >Durban ICC</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/durban-fresh-produce-market" >Durban Fresh Produce Market</a></li><li class=" depth-1"><a   target="" href="https://gis.durban.gov.za/portal/apps/sites/#/ethekwini-corporate-gis" >eThekwini Municipality GIS</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/economic-development" >Economic Development</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/smme-development" >SMME Development</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/supply-chain-management-scm" >Supply Chain Management (SCM)</a></li></ul></li><li class=" drop-down depth-0"><a   target="" href="#" >VISITORS</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="/uploads/0000/13/2026/04/30/beach-water-quality-results-28-april-2026.pdf" >Beach Status</a></li><li class=" depth-1"><a   target="" href="https://visitdurban.travel" >Durban Tourism</a></li><li class=" depth-1"><a   target="" href="https://icc.co.za/" >Durban ICC</a></li><li class=" depth-1"><a   target="" href="https://durbangreencorridor.co.za/" >Green Corridor</a></li><li class=" depth-1"><a   target="" href="https://www.mmstadium.com/" >Moses Mabhida Stadium</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/parks-recreation-culture-amenities" >Parks, Recreation &amp; Culture Amenities</a></li><li class=" depth-1"><a   target="" href="https://ushakamarineworld.co.za/" >uShaka Marine</a></li></ul></li><li class=" depth-0"><a   target="" href="https://durban.gov.za/page/jobs" >JOBS</a></li><li class=" drop-down depth-0"><a   target="" href="#" >GOVERNMENT</a><ul class="children-menu menu-dropdown"><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/about-ethekwini" >About EThekwini</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/administrative-clusters" >Administrative Clusters</a></li><li class=" depth-1"><a   target="" href="/page/annual-reports" >Annual Reports</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/by-laws" >By-Laws</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/council" >Council</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents" >Documents</a></li><li class=" depth-1"><a   target="" href="https://www.durban.gov.za/pages/government/documents?d=Grant-In-Aid" >Grant in Aid 2026</a></li><li class=" depth-1"><a   target="" href="/pages/government/media" >Press Statements</a></li><li class=" depth-1"><a   target="" href="/pages/government/reports-and-publications" >Publications</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Mayors%20Speeches" >Speeches</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Medium%20Term%20Revenue%20and%20Expenditure%20Framework" >Budget</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Performance%20Monitoring%20and%20Evaluation" >Performance Monitoring and Evaluation</a></li><li class=" depth-1"><a   target="" href="/pages/government/documents?d=Sustainable%20Development%20Goals" >Sustainable Development Goals</a></li><li class=" depth-1"><a   target="" href="https://durban.gov.za/page/public-access-to-information" >Public Access to Information</a></li><li class=" depth-1"><a   target="" href="/uploads/0000/13/2026/03/09/updated-2526-tarrif-booklet.pdf" >Tariffs Book 2025 - 2026</a></li></ul></li><li class=" depth-0"><a   target="" href="https://durban.gov.za/page/report-a-problem" >REPORT A PROBLEM</a></li></ul>        </nav>
+    </div>
+</header>
+
+                
+        <style>
+            .article-hero {
+                position: relative;
+                display: flex;
+                align-items: flex-end;
+                min-height: 420px;
+                padding: 90px 0 56px;
+                background-position: center;
+                background-size: cover;
+                color: #fff;
+            }
+            .article-hero:before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(180deg, rgba(0, 31, 55, .12), rgba(0, 31, 55, .68));
+            }
+            .article-hero .container {
+                position: relative;
+                z-index: 1;
+            }
+            .article-kicker {
+                margin-bottom: 12px;
+                color: #ffcb05;
+                font-size: 14px;
+                font-weight: 700;
+                text-transform: uppercase;
+            }
+            .article-title {
+                max-width: 920px;
+                margin: 0;
+                color: #fff;
+                font-size: 44px;
+                font-weight: 800;
+                line-height: 1.12;
+            }
+            .article-meta {
+                margin-top: 16px;
+                color: rgba(255, 255, 255, .86);
+                font-size: 15px;
+            }
+            .article-body-wrap {
+                background: #f4f6f8;
+                padding: 34px 0 54px;
+            }
+            .article-body {
+                max-width: 920px;
+                margin: 0 auto;
+                padding: 30px;
+                border-radius: 6px;
+                background: #fff;
+                box-shadow: 0 12px 28px rgba(15, 23, 42, .08);
+            }
+            .article-content {
+                color: #1f2933;
+                font-size: 17px;
+                line-height: 1.75;
+            }
+            .article-content img,
+            .article-content iframe {
+                max-width: 100%;
+            }
+            .article-share {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 10px;
+                margin-bottom: 24px;
+                padding-bottom: 20px;
+                border-bottom: 1px solid #e5e8ec;
+            }
+            .article-share-title {
+                margin-right: 4px;
+                color: #64748b;
+                font-weight: 700;
+            }
+            .article-share-link {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 42px;
+                height: 40px;
+                padding: 0 13px;
+                border-radius: 4px;
+                background: #eef2f7;
+                color: #1f2933;
+                font-weight: 700;
+                text-decoration: none;
+            }
+            .article-share-link:hover {
+                background: #ffcb05;
+                color: #000;
+                text-decoration: none;
+            }
+            @media (max-width: 767px) {
+                .article-hero {
+                    min-height: 320px;
+                    padding: 70px 0 36px;
+                }
+                .article-title {
+                    font-size: 30px;
+                }
+                .article-body-wrap {
+                    padding: 18px 0 34px;
+                }
+                .article-body {
+                    padding: 20px;
+                    border-radius: 0;
+                    box-shadow: none;
+                }
+                .article-content {
+                    font-size: 16px;
+                }
+                .article-share-link {
+                    flex: 1 1 42%;
+                }
+            }
+        </style>
+
+        <section style="padding: 0">
+            <div class="article-hero" style="background-image: url('/images/city_hall_bg.JPG'), url('/images/city_hall_bg.JPG')">
+                <div class="container">
+                    <div class="article-kicker">Press Statement</div>
+                    <h1 class="article-title">City Reopens Some Beaches</h1>
+                    <div class="article-meta">
+                        Date: 09/10/2022
+                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                    </div>
+                </div>
+            </div>
+
+            <div class="article-body-wrap">
+                <div class="container">
+                    <article class="article-body">
+                        <div class="article-share">
+                            <span class="article-share-title">Share</span>
+                            <a class="article-share-link" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdurban.gov.za%2Fpress-statement%2Fcity-reopens-some-beaches" target="_blank" rel="noopener" aria-label="Share on Facebook">
+                                <i class="fa fa-facebook"></i>
+                            </a>
+                            <a class="article-share-link" href="https://twitter.com/share?url=https%3A%2F%2Fdurban.gov.za%2Fpress-statement%2Fcity-reopens-some-beaches&text=City+Reopens+Some+Beaches" target="_blank" rel="noopener" aria-label="Share on X">
+                                <i class="fa fa-twitter"></i>
+                            </a>
+                            <a class="article-share-link" href="https://wa.me/?text=City+Reopens+Some+Beaches%20https%3A%2F%2Fdurban.gov.za%2Fpress-statement%2Fcity-reopens-some-beaches" target="_blank" rel="noopener" aria-label="Share on WhatsApp">
+                                <i class="fa fa-whatsapp"></i>
+                            </a>
+                            <a class="article-share-link" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdurban.gov.za%2Fpress-statement%2Fcity-reopens-some-beaches" target="_blank" rel="noopener" aria-label="Share on LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                            <a class="article-share-link" href="mailto:?subject=City+Reopens+Some+Beaches&body=https%3A%2F%2Fdurban.gov.za%2Fpress-statement%2Fcity-reopens-some-beaches" aria-label="Share by Email">
+                                <i class="fa fa-envelope"></i>
+                            </a>
+                        </div>
+                        <div class="article-content">
+                            <div><strong>ETHEKWINI NEWSFLASH<br><br>10 SEPTEMBER 2022</strong><br><br>The public is informed that the City has opened some beaches following extensive water testing.<br><br>Beaches that are now open include Bay Beach, North Beach, Wedge Beach, South Beach, Addington Beach, uShaka Beach, Point Beach (Vetchies), Brighton Beach, Amanzimtoti Main Beach, Pipeline Beach, Warner Beach, Winklespruit Beach, and Umgababa Beach.<br><br>Testing has confirmed that the water quality at these beaches is now at an acceptable standard.<br><br>Beaches that remain closed include eThekwini Beach, Laguna Seasonal Beach, Ansteys Beach, Reunion Beach, and Baggies Beach. All water activities such as swimming, surfing, fishing, bathing, and canoeing are therefore prohibited at the above-mentioned beaches. &nbsp;<br><br>Beachgoers are urged to avoid water-related activities at beaches that are closed.<br><br>The public will be notified when the closed beaches are reopened and safe for public use.&nbsp;<br><br>ENDS.<br><br>Issued by the eThekwini Municipality Communications Unit.</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    
+        <style type="text/css">
+    #nav-news, #nav-online, #nav-career{
+        padding: 33px!important;
+        font-size: 16px!important;
+    }
+</style>
+<footer>
+    <div class="footer-area" style="background:#01273a;" >
+        <div class="container">
+            <div class="row">
+                                                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">CONTACT US</h4>
+                                    <div class="context">
+                                        <p>
+	City Hall, 263 Dr Pixley Ka Seme St<br> Durban 4000 <br>Tel: 031 311 1111 <br>Email: sizakala@durban.gov.za
+</p>
+<p>
+	Monday-Friday 8 am to 5 pm
+</p>
+<p>
+</p>
+<p>
+	<a style="color: #ffab17" href="https://www.surveymonkey.com/r/X5K9RXL">Submit Feedback about Ethekwini Municipality</a>
+</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">Share &amp; Connect</h4>
+                                    <div class="context">
+                                        <div class="footer-contacts">
+	<a href="https://www.facebook.com/eThekwiniM/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-facebook"></i></strong>&nbsp;&nbsp;Like us on Facebook</p></a>
+	<a href="https://x.com/eThekwiniM" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-x-twitter" aria-hidden="true"></i></strong>&nbsp;&nbsp;Follow us on X</p></a>
+	<a href="https://za.linkedin.com/company/ethekwinim/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-linkedin"></i></strong>&nbsp;&nbsp;Reach us on LinkedIn</p></a>
+	<a href="https://www.youtube.com/user/ethekwinimuni/" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-youtube"></i></strong>&nbsp;&nbsp;Youtube Channel</p></a>
+	<a href="https://www.instagram.com/ethekwinim" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-instagram" aria-hidden="true"></i></strong>&nbsp;&nbsp;Instagram</p></a>
+	<a href="https://www.tiktok.com/@ethekwinim" style="color:#fff"><p><strong style="width:80px"><i style="font-size:24px;" class="fa fa-tiktok" aria-hidden="true"></i></strong>&nbsp;&nbsp;Follow us on TikTok</p></a>
+</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-md-4 col-sm-4 col-xs-12">
+                            <div class="footer-content">
+                                <div class="footer-head">
+                                    <h4 style="color:#fff;">Visit Our Other Sites</h4>
+                                    <div class="context">
+                                        <a href="https://www.mmstadium.com" style="color:#fff"><p>Moses Mabhida Stadium</p></a>
+	<a href="https://icc.co.za" style="color:#fff"><p>Durban ICC</p></a>
+	<a href="https://www.durbanfilmoffice.co.za" style="color:#fff"><p>Durban Film Office</p></a>
+	<a href="https://ushakamarineworld.co.za" style="color:#fff"><p>UShaka Marine World</p></a>
+	<a href="https://mile.org.za/" style="color:#fff"><p>Municipal Institute of Learning</p></a>
+	<a href="https://www.durban.gov.za/page/privacy-policy" style="color:#fff"><p>Privacy Policy</p></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                                </div>
+        </div>
+    </div>
+    <div class="footer-area-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-sm-12 col-xs-12">
+                    <div class="copyright text-center">
+                        <p>
+                            <p>&copy; Copyright 2025 <strong>EThekwini Municipality&nbsp;</strong>| All Rights Reserved |&nbsp;<a href="/page/privacy-policy">Terms &amp; Conditions</a></p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Add Font Awesome 6.x CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<script src="/assets/js/kinetic.js"></script>
+<script src="/assets/js/jquery.final-countdown.js"></script>
+
+
+<script src="/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/jquery.easing/jquery.easing.min.js"></script>
+<script src="/assets/php-email-form/validate.js"></script>
+<script src="/assets/appear/jquery.appear.js"></script>
+<script src="/assets/knob/jquery.knob.js"></script>
+<script src="/assets/parallax/parallax.js"></script>
+<script src="/assets/wow/wow.min.js"></script>
+<script src="/assets/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/assets/nivo-slider/js/jquery.nivo.slider.js"></script>
+<script src="/assets/owl.carousel/owl.carousel.min.js"></script>
+<script src="/assets/venobox/venobox.min.js"></script>
+
+
+<script src="/assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/notiflix/dist/AIO/notiflix-aio-2.1.2.min.js"></script>
+
+<div class="modal fade login" id="login" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Log In</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body relative">
+                <form class="bc-form-login" method="POST" action="https://durban.gov.za/login">
+    <input type="hidden" name="redirect" value="">
+    <input type="hidden" name="_token" value="ez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM" autocomplete="off">    <div class="form-group">
+        <input type="text" class="form-control" name="email" autocomplete="off" placeholder="Email address">
+        <i class="input-icon icofont-mail"></i>
+        <span class="invalid-feedback error error-email"></span>
+    </div>
+    <div class="form-group">
+        <input type="password" class="form-control" name="password" autocomplete="off"  placeholder="Password">
+        <i class="input-icon icofont-ui-password"></i>
+        <span class="invalid-feedback error error-password"></span>
+    </div>
+    <div class="form-group">
+        <div class="d-flex justify-content-between">
+            <label for="remember-me" class="mb0">
+                <input type="checkbox" name="remember" id="remember-me" value="1"> Remember me <span class="checkmark fcheckbox"></span>
+            </label>
+            <a href="https://durban.gov.za/forgot-password">Forgot Password?</a>
+        </div>
+    </div>
+            <div class="form-group">
+            
+        </div>
+        <div class="error message-error invalid-feedback"></div>
+    <div class="form-group">
+        <button class="btn btn-primary form-submit" type="submit">
+            Login
+            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+        </button>
+    </div>
+        </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade login" id="register" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Sign Up</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body">
+                <form class="form bc-form-register" method="post" action="https://durban.gov.za/register">
+    <input type="hidden" name="_token" value="ez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM" autocomplete="off">    <div class="row">
+        <div class="col-lg-6 col-md-12">
+            <div class="form-group">
+                <input type="text" class="form-control" name="first_name" autocomplete="off" placeholder="First Name">
+                <i class="input-icon field-icon icofont-waiter-alt"></i>
+                <span class="invalid-feedback error error-first_name"></span>
+            </div>
+        </div>
+        <div class="col-lg-6 col-md-12">
+            <div class="form-group">
+                <input type="text" class="form-control" name="last_name" autocomplete="off" placeholder="Last Name">
+                <i class="input-icon field-icon icofont-waiter-alt"></i>
+                <span class="invalid-feedback error error-last_name"></span>
+            </div>
+        </div>
+    </div>
+    <div class="form-group">
+        <input type="text" class="form-control" name="phone" autocomplete="off" placeholder="Phone">
+        <i class="input-icon field-icon icofont-ui-touch-phone"></i>
+        <span class="invalid-feedback error error-phone"></span>
+    </div>
+    <div class="form-group">
+        <input type="email" class="form-control" name="email" autocomplete="off" placeholder="Email address">
+        <i class="input-icon field-icon icofont-mail"></i>
+        <span class="invalid-feedback error error-email"></span>
+    </div>
+    <div class="form-group">
+        <input type="password" class="form-control" name="password" autocomplete="off" placeholder="Password">
+        <i class="input-icon field-icon icofont-ui-password"></i>
+        <span class="invalid-feedback error error-password"></span>
+    </div>
+    <div class="form-group">
+        <label for="term">
+            <input id="term" type="checkbox" name="term" class="mr5">
+            I have read and accept the <a href='' target='_blank'>Terms and Privacy Policy</a>
+            <span class="checkmark fcheckbox"></span>
+        </label>
+        <div><span class="invalid-feedback error error-term"></span></div>
+    </div>
+            <div class="form-group">
+            
+        </div>
+        <div><span class="invalid-feedback error error-g-recaptcha-response"></span></div>
+        <div class="error message-error invalid-feedback"></div>
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary form-submit">
+            Sign Up
+            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+        </button>
+    </div>
+        <div class="c-grey f14 text-center">
+        Already have an account?
+        <a href="#" data-target="#login" data-toggle="modal">Log In</a>
+    </div>
+</form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="https://durban.gov.za/libs/lazy-load/intersection-observer.js"></script>
+<script async src="https://durban.gov.za/libs/lazy-load/lazyload.min.js"></script>
+<script>
+    // Set the options to make LazyLoad self-initialize
+    window.lazyLoadOptions = {
+        elements_selector: ".lazy",
+        // ... more custom settings?
+    };
+
+    // Listen to the initialization event and get the instance of LazyLoad
+    window.addEventListener('LazyLoad::Initialized', function(event) {
+        window.lazyLoadInstance = event.detail.instance;
+    }, false);
+</script>
+
+
+<script src="https://durban.gov.za/libs/lodash.min.js"></script>
+<script src="https://durban.gov.za/libs/vue/vue.js"></script>
+<script src="https://durban.gov.za/libs/bootbox/bootbox.min.js"></script>
+<script src="https://durban.gov.za/libs/carousel-2/owl.carousel.min.js"></script>
+<script src="https://durban.gov.za/js/functions.js?_ver=4.0"></script>
+
+<script src="https://durban.gov.za/libs/pusher.min.js"></script>
+<script src="https://durban.gov.za/js/home.js?_ver=4.0"></script>
+
+
+<script defer src="https://durban.gov.za/libs/cookie-consent/cookieconsent.js"></script>
+<script>
+    window.addEventListener('load', function () {
+
+        // obtain plugin
+        var cc = initCookieConsent();
+
+        // run plugin with your configuration
+        cc.run({
+            current_lang: 'en',
+            autoclear_cookies: true,                   // default: false
+            page_scripts: true,                        // default: false
+
+            onFirstAction: function (user_preferences, cookie) {
+                // callback triggered only once on the first accept/reject action
+            },
+
+            onAccept: function (cookie) {
+                // callback triggered on the first accept/reject action, and after each page load
+            },
+
+            onChange: function (cookie, changed_categories) {
+                // callback triggered when user changes preferences after consent has already been given
+            },
+
+            languages: {
+                'en': {
+                    consent_modal: {
+                        title: 'We use cookies!',
+                        description: '',
+                        primary_btn: {
+                            text: 'Accept all',
+                            role: 'Accept all', // 'accept_selected' or 'accept_all'
+                        },
+                        secondary_btn: {
+                            text: 'Settings',
+                            role: 'Settings', // 'settings' or 'accept_necessary'
+                        }
+                    },
+                    settings_modal: {
+                        title: 'Cookie preferences',
+                        save_settings_btn: 'Save settings',
+                        accept_all_btn: 'Accept All',
+                        reject_all_btn: 'Reject All',
+                        close_btn_label: 'Close',
+                        blocks: [{"title":null,"description":"Our website uses cookies. They are placed by software that operates on our servers, and by software operated by third parties whose services we use.\r\nWhen you first visit our website, we ask you whether you wish us to use cookies. If you choose not to accept them, we shall not use them for your visit except to record that you have not consented to their use for any other purpose. \r\nIf you choose not to use cookies or you prevent their use through your browser settings, you will not be able to use all the functionality of our website.\r\n\r\nWe use cookies in the following ways:\r\n\u2022 To track how you use our website;\r\n12\r\n\u2022 To record whether you have seen specific messages we display on our website;\r\n\u2022 To keep you signed in to our website;\r\n\u2022 To record your answers to surveys and questionnaires on our website while you\r\ncomplete them;\r\n\u2022 To record the conversation thread during a live chat with our support team."},{"title":"Information We Collect from Your Browsing","description":"Requests by your web browser to our servers for web pages and other content on our website\r\nare recorded. We record information such as your geographical location, your internet service\r\nprovider and your IP address. We also record information about the software you are using to\r\nbrowse our website, such as the type of computer or device and the screen resolution.\r\nWe use this information in aggregate to assess the popularity of the webpages on our website\r\nand how we perform in providing content to you. If combined with other information we know\r\nabout you from previous visits, the information possibly could be used to identify you\r\npersonally, even if you are not signed in to our website.","toggle":{"value":"2","enabled":true,"readonly":false}},{"title":"User registration website cookies","description":"You can use our registration website to create and manage your account with eThekwini Municipal services account. When using this website, the following cookie will be created.\r\n\r\nGoogle Analytics Cookies\r\n\r\nGoogle Analytics is a web analytics service provided by Google, Inc. Google Analytics sets cookies in order to allow us to evaluate and report on the use of our website. It is widely used across the web and all data is anonymised meaning the cookies carry no personally identifiable information. These cookies help us to understand our visitor's behaviour and allow us to make improvements to better our user's experience. It's a win-win relationship.\r\n\r\nWe may use Google Analytics for the following purposes:\r\n\r\nRemarketing (showing our ads on third party websites). EThwkwini Municiplaity and third-party vendors, including Google, use cookies to inform, optimise and serve ads based on someone's past visits to our website.\r\n\r\nGoogle Display Network Impression Reporting. EThekwini Municipality and third-party vendors, use cookies to report how our ad impressions, other uses of ad services and interactions with these ad impressions and ad services are related to visits to our site.\r\n\r\nGoogle Analytics Demographics and Interest Reporting. EThekwini Municipality use data from Google's Interest-based advertising or 3rd-party audience data (such as age, gender and interests) with Google Analytics to inform our marketing strategy.\r\n\r\nFurther information on data protection in connection with Google Analytics can be found in the Google Analytics Help (https:\/\/support.google.com\/analytics\/answer\/6004245)","toggle":{"value":"3","enabled":true,"readonly":false}},{"title":"durban.gov.za 'share' tools","description":"If you 'share' EThekwini Municipality content with friends through social networks, such as Facebook and Twitter, you may be sent cookies from these websites. We don't control the setting of any third-party cookies, so we suggest you check the third-party websites for more information about their cookies and how to manage them.\r\n\r\nLinks from durbab.gov.za to third party websites\r\n\r\nEThekwini Municipality can\u2019t be responsible for the cookies used on any third-party website that is linked or referenced from Durban.gov.za."},{"title":"Third-party cookies","description":"When you visit a page on durban.gov.za you may be sent cookies from third party advertisers. These include, but aren\u2019t limited to, Facebook, LinkedIn and twitter. You may also be sent cookies from websites which contain embedded content (for example YouTube). You can manage the settings of these cookies here or you check the respective third-party websites for more information about their cookies and how to manage them.\r\n\r\nFurther information about cookies\r\n\r\nIf you'd like to learn more about cookies in general and how to manage them, visit http:\/\/www.aboutcookies.org\/, please note that we can't be responsible for the content of external websites.\r\n\r\nYou have the right to correct, update or delete your data. If you have an online account, for example a e-Services ID Account, these can be fulfilled directly by logging into your Account profile. For further questions and requests about eThekwini Municipal Privacy, including the right of access, please contact us at info@durban.gov.za"}]
+                    }
+                }
+            }
+        });
+    });
+</script>
+
+
+    <div class="modal fade login" id="confirm_password" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content relative">
+            <div class="modal-header">
+                <h4 class="modal-title">Confirm password</h4>
+                <span class="c-pointer" data-dismiss="modal" aria-label="Close">
+                    <i class="input-icon field-icon fa">
+                        <img src="https://durban.gov.za/images/ico_close.svg" alt="close">
+                    </i>
+                </span>
+            </div>
+            <div class="modal-body relative">
+                <form class="bc-form-confirm-password bc-form" method="POST" action="https://durban.gov.za/user/confirm-password">
+                    <div class="form-group">
+                        <input type="password" class="form-control" name="password"  placeholder="Password">
+                        <span class="invalid-feedback error error-password"></span>
+                    </div>
+                    <div class="error message-error invalid-feedback"></div>
+                    <div class="form-group">
+                        <button class="btn btn-primary form-submit" type="submit">
+                            Confirm
+                            <span class="spinner-grow spinner-grow-sm icon-loading" role="status" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="https://durban.gov.za/module/user/js/2fa.js"></script>
+
+
+
+
+    </div>
+            
+        
+        <script type="text/javascript">
+var phpdebugbar = new PhpDebugBar.DebugBar({"theme":"auto","hideEmptyTabs":true});
+phpdebugbar.addTab("request", new PhpDebugBar.DebugBar.Tab({"icon":"tags","order":-100,"title":"Request", "widget": new PhpDebugBar.Widgets.HtmlVariableListWidget()}));
+phpdebugbar.addIndicator("php_version", new PhpDebugBar.DebugBar.Indicator({"icon":"code","tooltip":"PHP Version"}), "right");
+phpdebugbar.addTab("messages", new PhpDebugBar.DebugBar.Tab({"icon":"list-alt","title":"Messages", "widget": new PhpDebugBar.Widgets.MessagesWidget()}));
+phpdebugbar.addIndicator("time", new PhpDebugBar.DebugBar.Indicator({"icon":"clock-o","tooltip":"Request Duration","link":"timeline"}), "right");
+phpdebugbar.addTab("timeline", new PhpDebugBar.DebugBar.Tab({"icon":"tasks","title":"Timeline", "widget": new PhpDebugBar.Widgets.TimelineWidget()}));
+phpdebugbar.addIndicator("memory", new PhpDebugBar.DebugBar.Indicator({"icon":"cogs","tooltip":"Memory Usage"}), "right");
+phpdebugbar.addTab("exceptions", new PhpDebugBar.DebugBar.Tab({"icon":"bug","title":"Exceptions", "widget": new PhpDebugBar.Widgets.ExceptionsWidget()}));
+phpdebugbar.addTab("views", new PhpDebugBar.DebugBar.Tab({"icon":"leaf","title":"Views", "widget": new PhpDebugBar.Widgets.TemplatesWidget()}));
+phpdebugbar.addTab("route", new PhpDebugBar.DebugBar.Tab({"icon":"share","title":"Route", "widget": new PhpDebugBar.Widgets.HtmlVariableListWidget()}));
+phpdebugbar.addTab("queries", new PhpDebugBar.DebugBar.Tab({"icon":"database","title":"Queries", "widget": new PhpDebugBar.Widgets.LaravelQueriesWidget()}));
+phpdebugbar.addTab("models", new PhpDebugBar.DebugBar.Tab({"icon":"cubes","title":"Models", "widget": new PhpDebugBar.Widgets.TableVariableListWidget()}));
+phpdebugbar.addTab("livewire", new PhpDebugBar.DebugBar.Tab({"icon":"bolt","title":"Livewire", "widget": new PhpDebugBar.Widgets.VariableListWidget()}));
+phpdebugbar.addTab("emails", new PhpDebugBar.DebugBar.Tab({"icon":"inbox","title":"Mails", "widget": new PhpDebugBar.Widgets.MailsWidget()}));
+phpdebugbar.addTab("auth", new PhpDebugBar.DebugBar.Tab({"icon":"lock","title":"Auth", "widget": new PhpDebugBar.Widgets.VariableListWidget()}));
+phpdebugbar.addIndicator("auth.name", new PhpDebugBar.DebugBar.Indicator({"icon":"user","tooltip":"Auth status"}), "right");
+phpdebugbar.addTab("gate", new PhpDebugBar.DebugBar.Tab({"icon":"list-alt","title":"Gate", "widget": new PhpDebugBar.Widgets.MessagesWidget()}));
+phpdebugbar.addTab("session", new PhpDebugBar.DebugBar.Tab({"icon":"archive","title":"Session", "widget": new PhpDebugBar.Widgets.VariableListWidget()}));
+phpdebugbar.addIndicator("currentrequest", new PhpDebugBar.DebugBar.Indicator({"icon":"share","link":"request"}), "right");
+phpdebugbar.setDataMap({
+"request": ["request.data", {}],
+"php_version": ["php.version", ],
+"messages": ["messages.messages", []],
+"messages:badge": ["messages.count", null],
+"time": ["time.duration_str", '0ms'],
+"timeline": ["time", {}],
+"memory": ["memory.peak_usage_str", '0B'],
+"exceptions": ["exceptions.exceptions", []],
+"exceptions:badge": ["exceptions.count", null],
+"views": ["views", []],
+"views:badge": ["views.nb_templates", 0],
+"route": ["route", {}],
+"queries": ["queries", []],
+"queries:badge": ["queries.nb_statements", 0],
+"models": ["models", {}],
+"models:badge": ["models.count", 0],
+"livewire": ["livewire.data", {}],
+"livewire:badge": ["livewire.count", 0],
+"emails": ["symfonymailer_mails.mails", []],
+"emails:badge": ["symfonymailer_mails.count", null],
+"auth": ["auth.guards", {}],
+"auth.name": ["auth.names", ],
+"gate": ["gate.messages", []],
+"gate:badge": ["gate.count", null],
+"session": ["session", {}],
+"request:badge": ["request.badge", null],
+"currentrequest": ["request.data.uri", ],
+"currentrequest:tooltip": ["request.tooltip", {}]
+});
+phpdebugbar.restoreState();
+phpdebugbar.enableAjaxHandlerTab();
+phpdebugbar.ajaxHandler = new PhpDebugBar.AjaxHandler(phpdebugbar, undefined, true);
+phpdebugbar.ajaxHandler.bindToFetch();
+phpdebugbar.ajaxHandler.bindToXHR();
+phpdebugbar.setOpenHandler(new PhpDebugBar.OpenHandler({"url":"https:\/\/durban.gov.za\/_debugbar\/open"}));
+phpdebugbar.addDataSet({"__meta":{"id":"01MA0Q73ZYAXV9JGQ2P5RFSWN5","datetime":"2026-12-17 00:42:44","utime":1797468164.094594,"method":"GET","uri":"\/press-statement\/City+Reopens+Some+Beaches","ip":"10.200.1.81"},"php":{"version":"8.2.35","interface":"apache2handler"},"messages":{"count":0,"messages":[]},"time":{"count":4,"start":1797468163.998105,"end":1797468164.094607,"duration":0.09650206565856934,"duration_str":"96.5ms","measures":[{"label":"Booting","start":1797468163.998105,"relative_start":0,"end":1797468164.038963,"relative_end":1797468164.038963,"duration":0.04085803031921387,"duration_str":"40.86ms","memory":0,"memory_str":"0B","params":[],"collector":"time","group":null},{"label":"Application","start":1797468164.038974,"relative_start":0.04086899757385254,"end":1797468164.094608,"relative_end":9.5367431640625e-7,"duration":0.0556340217590332,"duration_str":"55.63ms","memory":0,"memory_str":"0B","params":[],"collector":"time","group":null},{"label":"Routing","start":1797468164.039882,"relative_start":0.04177689552307129,"end":1797468164.041492,"relative_end":1797468164.041492,"duration":0.0016100406646728516,"duration_str":"1.61ms","memory":0,"memory_str":"0B","params":[],"collector":null,"group":null},{"label":"Preparing Response","start":1797468164.094324,"relative_start":0.09621906280517578,"end":1797468164.094374,"relative_end":1797468164.094374,"duration":4.982948303222656e-5,"duration_str":"50\u03bcs","memory":0,"memory_str":"0B","params":[],"collector":null,"group":null}]},"memory":{"peak_usage":4046696,"peak_usage_str":"4MB"},"exceptions":{"count":0,"exceptions":[]},"views":{"count":16,"nb_templates":16,"templates":[{"name":"1x Layout::pages.news_single","param_count":null,"params":[],"start":1797468164.047065,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/pages\/news_single.blade.phpLayout::pages.news_single","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fpages%2Fnews_single.blade.php\u0026line=1","ajax":false,"filename":"news_single.blade.php","line":"?"},"render_count":1,"name_original":"Layout::pages.news_single"},{"name":"1x __components::fb053b248f796d2fd5388f5ce7190883","param_count":null,"params":[],"start":1797468164.048643,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/storage\/framework\/views\/fb053b248f796d2fd5388f5ce7190883.blade.php__components::fb053b248f796d2fd5388f5ce7190883","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fstorage%2Fframework%2Fviews%2Ffb053b248f796d2fd5388f5ce7190883.blade.php\u0026line=1","ajax":false,"filename":"fb053b248f796d2fd5388f5ce7190883.blade.php","line":"?"},"render_count":1,"name_original":"__components::fb053b248f796d2fd5388f5ce7190883"},{"name":"1x Layout::app","param_count":null,"params":[],"start":1797468164.049707,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/app.blade.phpLayout::app","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fapp.blade.php\u0026line=1","ajax":false,"filename":"app.blade.php","line":"?"},"render_count":1,"name_original":"Layout::app"},{"name":"1x Layout::parts.favicon","param_count":null,"params":[],"start":1797468164.04986,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/favicon.blade.phpLayout::parts.favicon","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Ffavicon.blade.php\u0026line=1","ajax":false,"filename":"favicon.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.favicon"},{"name":"1x Layout::parts.seo-meta","param_count":null,"params":[],"start":1797468164.050504,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/seo-meta.blade.phpLayout::parts.seo-meta","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Fseo-meta.blade.php\u0026line=1","ajax":false,"filename":"seo-meta.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.seo-meta"},{"name":"1x Layout::parts.global-script","param_count":null,"params":[],"start":1797468164.051066,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/global-script.blade.phpLayout::parts.global-script","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Fglobal-script.blade.php\u0026line=1","ajax":false,"filename":"global-script.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.global-script"},{"name":"1x Layout::partials.notification","param_count":null,"params":[],"start":1797468164.054642,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/partials\/notification.blade.phpLayout::partials.notification","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fpartials%2Fnotification.blade.php\u0026line=1","ajax":false,"filename":"notification.blade.php","line":"?"},"render_count":1,"name_original":"Layout::partials.notification"},{"name":"1x Layout::partials.navigation","param_count":null,"params":[],"start":1797468164.054823,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/partials\/navigation.blade.phpLayout::partials.navigation","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fpartials%2Fnavigation.blade.php\u0026line=1","ajax":false,"filename":"navigation.blade.php","line":"?"},"render_count":1,"name_original":"Layout::partials.navigation"},{"name":"1x Layout::parts.footer","param_count":null,"params":[],"start":1797468164.090044,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/footer.blade.phpLayout::parts.footer","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Ffooter.blade.php\u0026line=1","ajax":false,"filename":"footer.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.footer"},{"name":"1x Layout::parts.login-register-modal","param_count":null,"params":[],"start":1797468164.090479,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/login-register-modal.blade.phpLayout::parts.login-register-modal","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Flogin-register-modal.blade.php\u0026line=1","ajax":false,"filename":"login-register-modal.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.login-register-modal"},{"name":"1x Layout::auth.login-form","param_count":null,"params":[],"start":1797468164.090644,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/modules\/Layout\/auth\/login-form.blade.phpLayout::auth.login-form","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FLayout%2Fauth%2Flogin-form.blade.php\u0026line=1","ajax":false,"filename":"login-form.blade.php","line":"?"},"render_count":1,"name_original":"Layout::auth.login-form"},{"name":"1x Layout::auth.register-form","param_count":null,"params":[],"start":1797468164.091374,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/modules\/Layout\/auth\/register-form.blade.phpLayout::auth.register-form","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FLayout%2Fauth%2Fregister-form.blade.php\u0026line=1","ajax":false,"filename":"register-form.blade.php","line":"?"},"render_count":1,"name_original":"Layout::auth.register-form"},{"name":"1x Popup::frontend.popup","param_count":null,"params":[],"start":1797468164.091836,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Base\/Popup\/Views\/frontend\/popup.blade.phpPopup::frontend.popup","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FBase%2FPopup%2FViews%2Ffrontend%2Fpopup.blade.php\u0026line=1","ajax":false,"filename":"popup.blade.php","line":"?"},"render_count":1,"name_original":"Popup::frontend.popup"},{"name":"1x Layout::parts.cookie-consent-init","param_count":null,"params":[],"start":1797468164.092655,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Layout\/parts\/cookie-consent-init.blade.phpLayout::parts.cookie-consent-init","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FLayout%2Fparts%2Fcookie-consent-init.blade.php\u0026line=1","ajax":false,"filename":"cookie-consent-init.blade.php","line":"?"},"render_count":1,"name_original":"Layout::parts.cookie-consent-init"},{"name":"1x auth.confirm-password-modal","param_count":null,"params":[],"start":1797468164.093679,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/resources\/views\/auth\/confirm-password-modal.blade.phpauth.confirm-password-modal","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fresources%2Fviews%2Fauth%2Fconfirm-password-modal.blade.php\u0026line=1","ajax":false,"filename":"confirm-password-modal.blade.php","line":"?"},"render_count":1,"name_original":"auth.confirm-password-modal"},{"name":"1x demo_script","param_count":null,"params":[],"start":1797468164.094061,"type":"blade","hash":"blade\/var\/www\/durban-cms\/bc-cms\/resources\/views\/demo_script.blade.phpdemo_script","xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fresources%2Fviews%2Fdemo_script.blade.php\u0026line=1","ajax":false,"filename":"demo_script.blade.php","line":"?"},"render_count":1,"name_original":"demo_script"}]},"route":{"uri":"GET press-statement\/{entity}","middleware":"web","uses":"Themes\\Durban\\Statements\\Controllers\\StatementsController@__invoke","controller":"Themes\\Durban\\Statements\\Controllers\\StatementsController@render\u003Ca href=\u0022phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FControllers%2FStatementsController.php\u0026line=19\u0022 class=\u0022phpdebugbar-widgets-editor-link\u0022\u003E\u003C\/a\u003E","namespace":"Themes\\Durban\\Statements\\Controllers","as":"press","file":"\u003Ca href=\u0022phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FControllers%2FStatementsController.php\u0026line=19\u0022 onclick=\u0022\u0022 class=\u0022phpdebugbar-widgets-editor-link\u0022\u003Ethemes\/Durban\/Statements\/Controllers\/StatementsController.php:19-24\u003C\/a\u003E"},"queries":{"count":37,"nb_statements":37,"nb_visible_statements":37,"nb_excluded_statements":0,"nb_failed_statements":0,"accumulated_duration":0.01071,"accumulated_duration_str":"10.71ms","memory_usage":0,"memory_usage_str":null,"statements":[{"sql":"select * from `press_statements` where `slug` = \u0027City+Reopens+Some+Beaches\u0027 or `title` = \u0027City Reopens Some Beaches\u0027 limit 1","type":"query","params":[],"bindings":["City+Reopens+Some+Beaches","City Reopens Some Beaches"],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":16,"namespace":null,"name":"themes\/Durban\/Statements\/Controllers\/StatementsController.php","file":"\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Statements\/Controllers\/StatementsController.php","line":17},{"index":17,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","line":36},{"index":18,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Container\/Util.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Container\/Util.php","line":43},{"index":19,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","line":96},{"index":20,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Container\/BoundMethod.php","line":35}],"start":1797468164.0436518,"duration":0.00184,"duration_str":"1.84ms","memory":0,"memory_str":null,"filename":"StatementsController.php:17","source":{"index":16,"namespace":null,"name":"themes\/Durban\/Statements\/Controllers\/StatementsController.php","file":"\/var\/www\/durban-cms\/bc-cms\/themes\/Durban\/Statements\/Controllers\/StatementsController.php","line":17},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FControllers%2FStatementsController.php\u0026line=17","ajax":false,"filename":"StatementsController.php","line":"17"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 11 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[11],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.056032,"duration":0.00039,"duration_str":"390\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 12 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[12],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.059194,"duration":0.00029,"duration_str":"290\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 13 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[13],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0601268,"duration":0.00026000000000000003,"duration_str":"260\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 14 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[14],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0609698,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 15 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[15],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.061795,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 23 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[23],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.062644,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 216 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[216],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0634398,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 21 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[21],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.06423,"duration":0.00022,"duration_str":"220\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 18 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[18],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0651188,"duration":0.00026000000000000003,"duration_str":"260\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 16 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[16],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.06593,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 17 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[17],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0667539,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 22 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[22],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.067529,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 19 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[19],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0683,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 20 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[20],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0690548,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 24 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[24],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0698118,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 25 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[25],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.070639,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 26 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[26],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0714178,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 27 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[27],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.072197,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 28 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[28],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0729709,"duration":0.00022,"duration_str":"220\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 164 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[164],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.073716,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 32 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[32],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.074986,"duration":0.00026000000000000003,"duration_str":"260\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 31 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[31],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.075918,"duration":0.00025,"duration_str":"250\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 30 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[30],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.076892,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 33 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[33],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.077674,"duration":0.00035999999999999997,"duration_str":"360\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 34 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[34],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.078593,"duration":0.00028000000000000003,"duration_str":"280\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 35 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[35],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.080232,"duration":0.00025,"duration_str":"250\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 48 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[48],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":22,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":25,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/View\/Engines\/PhpEngine.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/View\/Engines\/PhpEngine.php","line":57}],"start":1797468164.081269,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 37 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[37],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0820959,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 42 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[42],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.082922,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 47 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[47],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0838459,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 229 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[229],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.084399,"duration":0.00020999999999999998,"duration_str":"210\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 40 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[40],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.0851529,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 63 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[63],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.086863,"duration":0.00023,"duration_str":"230\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 43 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[43],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.087435,"duration":0.0002,"duration_str":"200\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 46 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[46],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":50},{"index":22,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":23,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124}],"start":1797468164.088137,"duration":0.00025,"duration_str":"250\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null},{"sql":"select * from `core_pages` where `core_pages`.`id` = 151 and `core_pages`.`deleted_at` is null limit 1","type":"query","params":[],"bindings":[151],"hints":["Use \u003Ccode\u003ESELECT *\u003C\/code\u003E only if you need all columns from table","\u003Ccode\u003ELIMIT\u003C\/code\u003E without \u003Ccode\u003EORDER BY\u003C\/code\u003E causes non-deterministic results, depending on the query execution plan"],"show_copy":false,"backtrace":[{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},{"index":21,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":19},{"index":22,"namespace":null,"name":"app\/Helpers\/AppHelper.php","file":"\/var\/www\/durban-cms\/bc-cms\/app\/Helpers\/AppHelper.php","line":123},{"index":25,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/Filesystem\/Filesystem.php","line":124},{"index":26,"namespace":null,"name":"vendor\/laravel\/framework\/src\/Illuminate\/View\/Engines\/PhpEngine.php","file":"\/var\/www\/durban-cms\/bc-cms\/vendor\/laravel\/framework\/src\/Illuminate\/View\/Engines\/PhpEngine.php","line":57}],"start":1797468164.089211,"duration":0.00023999999999999998,"duration_str":"240\u03bcs","memory":0,"memory_str":null,"filename":"MenuWalker.php:36","source":{"index":20,"namespace":null,"name":"modules\/Core\/Walkers\/MenuWalker.php","file":"\/var\/www\/durban-cms\/bc-cms\/modules\/Core\/Walkers\/MenuWalker.php","line":36},"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FCore%2FWalkers%2FMenuWalker.php\u0026line=36","ajax":false,"filename":"MenuWalker.php","line":"36"},"connection":"durban-cms-v2","explain":null}]},"models":{"data":{"Modules\\Page\\Models\\Page":{"retrieved":33,"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fmodules%2FPage%2FModels%2FPage.php\u0026line=1","ajax":false,"filename":"Page.php","line":"?"}},"Themes\\Durban\\Statements\\Models\\Statements":{"retrieved":1,"xdebug_link":{"url":"phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FModels%2FStatements.php\u0026line=1","ajax":false,"filename":"Statements.php","line":"?"}}},"count":34,"key_map":{"retrieved":"Retrieved","created":"Created","updated":"Updated","deleted":"Deleted"},"is_counter":true,"badges":{"retrieved":34}},"livewire":{"data":{"themes.durban.statements.controllers.statements-controller #TZwOqHsDaDu5D4zGv5ln":"array:4 [\n  \u0022data\u0022 =\u003E array:1 [\n    \u0022article\u0022 =\u003E Themes\\Durban\\Statements\\Models\\Statements {#1992\n      #connection: \u0022mysql\u0022\n      #table: \u0022press_statements\u0022\n      #primaryKey: \u0022id\u0022\n      #keyType: \u0022int\u0022\n      +incrementing: true\n      #with: []\n      #withCount: []\n      +preventsLazyLoading: false\n      #perPage: 15\n      +exists: true\n      +wasRecentlyCreated: false\n      #escapeWhenCastingToString: false\n      #attributes: array:9 [\n        \u0022id\u0022 =\u003E 826\n        \u0022title\u0022 =\u003E \u0022City Reopens Some Beaches\u0022\n        \u0022slug\u0022 =\u003E \u0022city-reopens-some-beaches\u0022\n        \u0022description\u0022 =\u003E \u0022\u003Cdiv\u003E\u003Cstrong\u003EETHEKWINI NEWSFLASH\u003Cbr\u003E\u003Cbr\u003E10 SEPTEMBER 2022\u003C\/strong\u003E\u003Cbr\u003E\u003Cbr\u003EThe public is informed that the City has opened some beaches following extensive water testing.\u003Cbr\u003E\u003Cbr\u003EBeaches that are now open include Bay Beach, North Beach, Wedge Beach, South Beach, Addington Beach, uShaka Beach, Point Beach (Vetchies), Brighton Beach, Amanzimtoti Main Beach, Pipeline Beach, Warner Beach, Winklespruit Beach, and Umgababa Beach.\u003Cbr\u003E\u003Cbr\u003ETesting has confirmed that the water quality at these beaches is now at an acceptable standard.\u003Cbr\u003E\u003Cbr\u003EBeaches that remain closed include eThekwini Beach, Laguna Seasonal Beach, Ansteys Beach, Reunion Beach, and Baggies Beach. All water activities such as swimming, surfing, fishing, bathing, and canoeing are therefore prohibited at the above-mentioned beaches. \u0026nbsp;\u003Cbr\u003E\u003Cbr\u003EBeachgoers are urged to avoid water-related activities at beaches that are closed.\u003Cbr\u003E\u003Cbr\u003EThe public will be notified when the closed beaches are reopened and safe for public use.\u0026nbsp;\u003Cbr\u003E\u003Cbr\u003EENDS.\u003Cbr\u003E\u003Cbr\u003EIssued by the eThekwini Municipality Communications Unit.\u003C\/div\u003E\u0022\n        \u0022author\u0022 =\u003E null\n        \u0022image\u0022 =\u003E null\n        \u0022release_date\u0022 =\u003E \u00222022-09-10 00:00:00\u0022\n        \u0022created_at\u0022 =\u003E \u00222022-09-13 13:52:00\u0022\n        \u0022updated_at\u0022 =\u003E \u00222026-05-09 05:33:38\u0022\n      ]\n      #original: array:9 [\n        \u0022id\u0022 =\u003E 826\n        \u0022title\u0022 =\u003E \u0022City Reopens Some Beaches\u0022\n        \u0022slug\u0022 =\u003E \u0022city-reopens-some-beaches\u0022\n        \u0022description\u0022 =\u003E \u0022\u003Cdiv\u003E\u003Cstrong\u003EETHEKWINI NEWSFLASH\u003Cbr\u003E\u003Cbr\u003E10 SEPTEMBER 2022\u003C\/strong\u003E\u003Cbr\u003E\u003Cbr\u003EThe public is informed that the City has opened some beaches following extensive water testing.\u003Cbr\u003E\u003Cbr\u003EBeaches that are now open include Bay Beach, North Beach, Wedge Beach, South Beach, Addington Beach, uShaka Beach, Point Beach (Vetchies), Brighton Beach, Amanzimtoti Main Beach, Pipeline Beach, Warner Beach, Winklespruit Beach, and Umgababa Beach.\u003Cbr\u003E\u003Cbr\u003ETesting has confirmed that the water quality at these beaches is now at an acceptable standard.\u003Cbr\u003E\u003Cbr\u003EBeaches that remain closed include eThekwini Beach, Laguna Seasonal Beach, Ansteys Beach, Reunion Beach, and Baggies Beach. All water activities such as swimming, surfing, fishing, bathing, and canoeing are therefore prohibited at the above-mentioned beaches. \u0026nbsp;\u003Cbr\u003E\u003Cbr\u003EBeachgoers are urged to avoid water-related activities at beaches that are closed.\u003Cbr\u003E\u003Cbr\u003EThe public will be notified when the closed beaches are reopened and safe for public use.\u0026nbsp;\u003Cbr\u003E\u003Cbr\u003EENDS.\u003Cbr\u003E\u003Cbr\u003EIssued by the eThekwini Municipality Communications Unit.\u003C\/div\u003E\u0022\n        \u0022author\u0022 =\u003E null\n        \u0022image\u0022 =\u003E null\n        \u0022release_date\u0022 =\u003E \u00222022-09-10 00:00:00\u0022\n        \u0022created_at\u0022 =\u003E \u00222022-09-13 13:52:00\u0022\n        \u0022updated_at\u0022 =\u003E \u00222026-05-09 05:33:38\u0022\n      ]\n      #changes: []\n      #previous: []\n      #casts: []\n      #classCastCache: []\n      #attributeCastCache: []\n      #dateFormat: \u0022Y-m-d H:i:s\u0022\n      #appends: []\n      #dispatchesEvents: []\n      #observables: []\n      #relations: []\n      #touches: []\n      #relationAutoloadCallback: null\n      #relationAutoloadContext: null\n      +timestamps: true\n      +usesUniqueIds: false\n      #hidden: []\n      #visible: []\n      #fillable: array:6 [\n        0 =\u003E \u0022title\u0022\n        1 =\u003E \u0022slug\u0022\n        2 =\u003E \u0022description\u0022\n        3 =\u003E \u0022author\u0022\n        4 =\u003E \u0022image\u0022\n        5 =\u003E \u0022release_date\u0022\n      ]\n      #guarded: array:1 [\n        0 =\u003E \u0022*\u0022\n      ]\n      #slugField: \u0022\u0022\n      #slugFromField: \u0022\u0022\n      #cleanFields: []\n      #seo_type: null\n      +translationForeignKey: \u0022origin_id\u0022\n      #translation_class: null\n    }\n  ]\n  \u0022name\u0022 =\u003E \u0022themes.durban.statements.controllers.statements-controller\u0022\n  \u0022component\u0022 =\u003E \u0022Themes\\Durban\\Statements\\Controllers\\StatementsController\u0022\n  \u0022id\u0022 =\u003E \u0022TZwOqHsDaDu5D4zGv5ln\u0022\n]"},"count":1},"symfonymailer_mails":{"count":0,"mails":[]},"auth":{"guards":{"web":"null","sanctum":"null"},"names":""},"gate":{"count":0,"messages":[]},"session":{"_token":"ez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM"},"request":{"data":{"status":"200 OK","full_url":"https:\/\/durban.gov.za\/press-statement\/City+Reopens+Some+Beaches","action_name":"press","controller_action":"Themes\\Durban\\Statements\\Controllers\\StatementsController","uri":"GET press-statement\/{entity}","controller":"Themes\\Durban\\Statements\\Controllers\\StatementsController@render\u003Ca href=\u0022phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FControllers%2FStatementsController.php\u0026line=19\u0022 class=\u0022phpdebugbar-widgets-editor-link\u0022\u003E\u003C\/a\u003E","namespace":"Themes\\Durban\\Statements\\Controllers","file":"\u003Ca href=\u0022phpstorm:\/\/open?file=%2Fvar%2Fwww%2Fdurban-cms%2Fbc-cms%2Fthemes%2FDurban%2FStatements%2FControllers%2FStatementsController.php\u0026line=19\u0022 onclick=\u0022\u0022 class=\u0022phpdebugbar-widgets-editor-link\u0022\u003Ethemes\/Durban\/Statements\/Controllers\/StatementsController.php:19-24\u003C\/a\u003E","middleware":"web","duration":"97.29ms","peak_memory":"6MB","response":"text\/html; charset=UTF-8","request_format":"html","request_query":"\u003Cpre class=sf-dump id=sf-dump-211905969 data-indent-pad=\u0022  \u0022\u003E[]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-211905969\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n","request_request":"\u003Cpre class=sf-dump id=sf-dump-2071907177 data-indent-pad=\u0022  \u0022\u003E[]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-2071907177\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n","request_headers":"\u003Cpre class=sf-dump id=sf-dump-266967022 data-indent-pad=\u0022  \u0022\u003E\u003Cspan class=sf-dump-note\u003Earray:3\u003C\/span\u003E [\u003Csamp data-depth=1 class=sf-dump-expanded\u003E\n  \u0022\u003Cspan class=sf-dump-key\u003Ehost\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002213 characters\u0022\u003Edurban.gov.za\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n  \u0022\u003Cspan class=sf-dump-key\u003Euser-agent\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002211 characters\u0022\u003EMozilla\/5.0\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n  \u0022\u003Cspan class=sf-dump-key\u003Eaccept\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u00223 characters\u0022\u003E*\/*\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n\u003C\/samp\u003E]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-266967022\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n","request_cookies":"\u003Cpre class=sf-dump id=sf-dump-460023914 data-indent-pad=\u0022  \u0022\u003E[]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-460023914\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n","response_headers":"\u003Cpre class=sf-dump id=sf-dump-1101913683 data-indent-pad=\u0022  \u0022\u003E\u003Cspan class=sf-dump-note\u003Earray:3\u003C\/span\u003E [\u003Csamp data-depth=1 class=sf-dump-expanded\u003E\n  \u0022\u003Cspan class=sf-dump-key\u003Ecache-control\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002217 characters\u0022\u003Eno-cache, private\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n  \u0022\u003Cspan class=sf-dump-key\u003Edate\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002229 characters\u0022\u003EThu, 17 Dec 2026 00:42:44 GMT\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n  \u0022\u003Cspan class=sf-dump-key\u003Econtent-type\u003C\/span\u003E\u0022 =\u003E \u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=2 class=sf-dump-compact\u003E\n    \u003Cspan class=sf-dump-index\u003E0\u003C\/span\u003E =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002224 characters\u0022\u003Etext\/html; charset=UTF-8\u003C\/span\u003E\u0022\n  \u003C\/samp\u003E]\n\u003C\/samp\u003E]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-1101913683\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n","session_attributes":"\u003Cpre class=sf-dump id=sf-dump-1782350746 data-indent-pad=\u0022  \u0022\u003E\u003Cspan class=sf-dump-note\u003Earray:1\u003C\/span\u003E [\u003Csamp data-depth=1 class=sf-dump-expanded\u003E\n  \u0022\u003Cspan class=sf-dump-key\u003E_token\u003C\/span\u003E\u0022 =\u003E \u0022\u003Cspan class=sf-dump-str title=\u002240 characters\u0022\u003Eez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM\u003C\/span\u003E\u0022\n\u003C\/samp\u003E]\n\u003C\/pre\u003E\u003Cscript\u003ESfdump(\u0022sf-dump-1782350746\u0022, {\u0022maxDepth\u0022:0})\u003C\/script\u003E\n"},"tooltip":{"status":"200 OK","full_url":"https:\/\/durban.gov.za\/press-statement\/City+Reopens+Some+Beaches","action_name":"press","controller_action":"Themes\\Durban\\Statements\\Controllers\\StatementsController"},"badge":null}}, "01MA0Q73ZYAXV9JGQ2P5RFSWN5");
+
+</script>
+<!-- Livewire Scripts -->
+<script src="/livewire/livewire.js?id=df3a17f2"   data-csrf="ez4213nHYpYdd44UMKbs9Q0jkmmwUSldbDmefLfM" data-update-uri="/livewire/update" data-navigate-once="true"></script>
+</body>
+
+</html>
+<script src="https://cdn.commoninja.com/sdk/latest/commonninja.js" defer></script>
+
