@@ -2,6 +2,8 @@
 "use strict";
 
 const ZONE = "Africa/Johannesburg";
+// Data sits next to this script on server 2, so the same script works on the subdomain and inside WordPress.
+const DATA = new URL("../data/", document.currentScript.src);
 const RISK_CLASS = {
   "Lower risk": "risk-lower",
   "Caution": "risk-caution",
@@ -126,21 +128,22 @@ function scoreTable(caption, scores) {
 }
 
 async function load(path) {
-  const reply = await fetch(path, { cache: "no-cache" });
+  const reply = await fetch(new URL(path, DATA), { cache: "no-cache" });
   if (!reply.ok) throw new Error(path + ": " + reply.status);
   return reply.json();
 }
 
 async function main() {
-  const list = document.getElementById("list");
-  const issued = document.getElementById("issued");
+  if (!document.getElementById("swim-list")) return;
+  const list = document.getElementById("swim-list");
+  const issued = document.getElementById("swim-issued");
   try {
-    const f = await load("data/forecast.json");
+    const f = await load("forecast.json");
     const made = new Date(f.made_at).toLocaleString("en-ZA", { timeZone: ZONE, hour: "2-digit", minute: "2-digit" });
     issued.textContent = "Forecast for " + fmtDate(f.issue_date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })
       + " · updated " + made + " · " + f.engine;
     list.replaceChildren(...f.beaches.map((b) => card(b, f.issue_date)));
-    const find = document.getElementById("find");
+    const find = document.getElementById("swim-find");
     find.addEventListener("input", () => {
       const q = find.value.trim().toLowerCase();
       for (const item of list.children) item.hidden = q !== "" && !item.dataset.name.includes(q);
@@ -149,15 +152,15 @@ async function main() {
     issued.textContent = "Today's forecast could not be loaded. Please try again later, or check the city's results.";
   }
   try {
-    const a = await load("data/accuracy.json");
-    const box = document.getElementById("accuracy-tables");
+    const a = await load("accuracy.json");
+    const box = document.getElementById("swim-accuracy");
     const period = fmtDate(a.period[0], { month: "long", year: "numeric" }) + " to " + fmtDate(a.period[1], { month: "long", year: "numeric" });
     const all = a.all_beaches["Engine v1"];
     box.replaceChildren(
       scoreTable("All " + all.beach_days + " city tests, " + period + ": every beach", a.all_beaches),
       a.where_cwqm_runs ? scoreTable("Only where Woz'olwandle forecasts (6 central beaches)", a.where_cwqm_runs) : null);
   } catch (err) {
-    document.getElementById("accuracy-tables").textContent = "The scores could not be loaded.";
+    document.getElementById("swim-accuracy").textContent = "The scores could not be loaded.";
   }
 }
 

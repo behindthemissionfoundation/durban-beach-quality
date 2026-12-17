@@ -35,7 +35,7 @@
   <h1>Safe to swim?</h1>
   <p class="lede">The chance that the sea water at each beach is unsafe to swim in, today and for the next three days.
     Made from every lab result eThekwini has published.</p>
-  <p class="issued" id="issued">Loading today's forecast…</p>
+  <p class="issued" id="swim-issued">Loading today's forecast…</p>
 </section>
 
 <section class="legend" aria-label="What the colours mean">
@@ -47,11 +47,11 @@
 
 <section id="beaches" class="beaches">
   <div class="tools">
-    <label for="find">Find a beach</label>
-    <input id="find" type="search" placeholder="e.g. Umhlanga, North Beach, Amanzimtoti" autocomplete="off">
+    <label for="swim-find">Find a beach</label>
+    <input id="swim-find" type="search" placeholder="e.g. Umhlanga, North Beach, Amanzimtoti" autocomplete="off">
   </div>
   <p class="order">Beaches are listed from north to south.</p>
-  <ol id="list" class="list"></ol>
+  <ol id="swim-list" class="list"></ol>
   <noscript><p>The beach list needs JavaScript. The same forecast is in <a href="data/forecast.json">forecast.json</a>.</p></noscript>
 </section>
 
@@ -76,7 +76,7 @@
   <h2>How accurate is it?</h2>
   <p>We test the forecast honestly: it forecasts every past city lab result using only what had been published before
     that day, and we count how often it was right. A missed unsafe day counts five times as much as a false alarm.</p>
-  <div id="accuracy-tables"><p>Loading the scores…</p></div>
+  <div id="swim-accuracy"><p>Loading the scores…</p></div>
   <p class="small">Small numbers mean small differences are not yet proven. The forecast is retested every time it
     changes, and only a version that scores better replaces it.</p>
 </section>

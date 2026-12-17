@@ -1,0 +1,59 @@
+/* Safe to Swim inside the WordPress theme: only the beach widgets, scoped to .swim. Fonts and colours come from the
+   theme's own variables (with fallbacks), so the page looks like the rest of behindthemission.co.za. */
+.swim { --sw-black: var(--color-black, #000); --sw-orange: var(--color-orange, #ff6914); --sw-gray: var(--color-gray, #f1f1f1);
+  --sw-green: var(--color-green, #bdff32); --sw-yellow: var(--color-yellow, #ffcd1e); --sw-red: var(--color-red, #f61919);
+  --sw-blue: var(--color-blue, #3384ff); --sw-muted: #5c5c5c;
+  --sw-poster: var(--f-trim, "Arial Narrow", Impact, sans-serif); --sw-mono: var(--f-mono, ui-monospace, monospace);
+  max-width: 1200px; margin: 0 auto; padding: 0 24px 48px; color: var(--sw-black); }
+.swim *, .swim *::before, .swim *::after { box-sizing: border-box; }
+.swim .swim-trial { background: var(--sw-orange); padding: 12px 18px; margin: 0 0 24px; font-size: 16px; }
+.swim .swim-trial a { font-weight: 700; color: inherit; }
+.swim .swim-kicker, .swim .swim-issued, .swim .swim-tools label, .swim .pill, .swim .day b, .swim .facts dt, .swim summary,
+.swim .scores caption, .swim .scores th { font-family: var(--sw-mono); text-transform: uppercase; letter-spacing: .03em; }
+.swim .swim-kicker { color: var(--sw-orange); font-size: 14px; margin: 0; }
+.swim .swim-lede { font-size: clamp(18px, 2.2vw, 22px); max-width: 760px; }
+.swim .swim-issued { font-size: 14px; }
+.swim h2, .swim h3 { font-family: var(--sw-poster); text-transform: uppercase; line-height: 1; font-weight: 700; }
+.swim h2 { font-size: clamp(36px, 6vw, 64px); margin: 56px 0 18px; }
+.swim .swim-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 14px; margin: 18px 0 24px; }
+.swim .swim-legend .item { display: inline-flex; gap: 8px; align-items: center; }
+.swim .pill { display: inline-block; font-size: 12px; padding: 4px 10px; border: 2px solid var(--sw-black); white-space: nowrap; }
+.swim .risk-lower { background: var(--sw-green); }
+.swim .risk-caution { background: var(--sw-yellow); }
+.swim .risk-high { background: var(--sw-red); color: #fff; border-color: var(--sw-red); }
+.swim .risk-unknown { background: var(--sw-gray); color: var(--sw-muted); border-color: var(--sw-muted); }
+.swim .swim-tools { display: flex; flex-direction: column; gap: 6px; max-width: 520px; }
+.swim .swim-tools label { font-size: 13px; }
+.swim .swim-tools input { font: inherit; font-size: 18px; padding: 14px 16px; border: 2px solid var(--sw-black); border-radius: 0; width: 100%; }
+.swim .swim-order { font-size: 14px; color: var(--sw-muted); }
+.swim .list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.swim .card { border: 2px solid var(--sw-black); background: #fff; display: flex; flex-direction: column; margin: 0; }
+.swim .card[hidden] { display: none; }
+.swim .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 16px 16px 8px; }
+.swim .card h3 { margin: 0; font-size: 30px; }
+.swim .chance { padding: 0 16px; font-size: 15px; margin: 0; }
+.swim .chance strong { font-size: 20px; }
+.swim .days { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--sw-black); margin-top: 14px; }
+.swim .day { padding: 8px 6px; text-align: center; border-right: 2px solid var(--sw-black); font-size: 12px; }
+.swim .day:last-child { border-right: 0; }
+.swim .day b { display: block; font-size: 11px; }
+.swim .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; padding: 12px 16px; border-top: 2px solid var(--sw-black); font-size: 14px; margin: 0; }
+.swim .facts dt { font-size: 11px; color: var(--sw-muted); }
+.swim .facts dd { margin: 0; font-weight: 700; }
+.swim details { border-top: 2px solid var(--sw-black); }
+.swim summary { cursor: pointer; padding: 10px 16px; font-size: 12px; background: var(--sw-gray); }
+.swim .tests { width: 100%; border-collapse: collapse; font-size: 14px; }
+.swim .tests th, .swim .tests td { text-align: left; padding: 6px 16px; border-bottom: 1px solid #ddd; }
+.swim .unsafe { color: var(--sw-red); font-weight: 800; }
+.swim .note, .swim .small { font-size: 14px; color: var(--sw-muted); }
+.swim .note { padding: 0 16px 12px; margin: 0; }
+.swim .swim-text { max-width: 860px; }
+.swim .swim-text p, .swim .swim-text li { font-size: 18px; }
+.swim .table-wrap { overflow-x: auto; }
+.swim .scores { width: 100%; border-collapse: collapse; margin: 12px 0 24px; font-size: 15px; }
+.swim .scores caption { text-align: left; font-size: 13px; padding-bottom: 8px; }
+.swim .scores th, .swim .scores td { border: 2px solid var(--sw-black); padding: 8px 10px; text-align: left; }
+.swim .scores th { background: var(--sw-black); color: #fff; font-size: 12px; }
+.swim .scores tr.ours td { background: #fff1e8; font-weight: 800; }
+.swim a:focus-visible, .swim input:focus-visible, .swim summary:focus-visible { outline: 3px solid var(--sw-blue); outline-offset: 2px; }
+@media (max-width: 520px) { .swim .list { grid-template-columns: 1fr; } }

@@ -1,0 +1,56 @@
+<!-- Safe to Swim (trial). Everything below loads from server 2 (swim.behindthemission.co.za), so updates need no change here. -->
+<link rel="stylesheet" href="https://swim.behindthemission.co.za/assets/embed.css">
+<div class="swim">
+<p class="swim-trial"><strong>Trial.</strong> This forecast is being tested and has not yet been reviewed by a water-quality specialist. It is not official advice. Always follow lifeguards, beach flags and <a href="https://beachwater.durban.gov.za/">the city's own results</a>.</p>
+<p class="swim-kicker">Durban &amp; eThekwini beaches</p>
+<p class="swim-lede">The chance that the sea water at each beach is unsafe to swim in, today and for the next three days. Made from every lab result eThekwini has published.</p>
+<p class="swim-issued" id="swim-issued">Loading today's forecast…</p>
+<div class="swim-legend" aria-label="What the colours mean">
+<span class="item"><span class="pill risk-lower">Lower risk</span> under 1 in 6 chance of unsafe water</span>
+<span class="item"><span class="pill risk-caution">Caution</span> 1 in 6 to 1 in 3</span>
+<span class="item"><span class="pill risk-high">High risk</span> over 1 in 3</span>
+<span class="item"><span class="pill risk-unknown">Not enough information</span> no recent test</span>
+</div>
+<div id="beaches">
+<div class="swim-tools"><label for="swim-find">Find a beach</label><input id="swim-find" type="search" placeholder="e.g. Umhlanga, North Beach, Amanzimtoti" autocomplete="off"></div>
+<p class="swim-order">Beaches are listed from north to south.</p>
+<ol id="swim-list" class="list"></ol>
+<noscript><p>The beach list needs JavaScript. The same forecast is in <a href="https://swim.behindthemission.co.za/data/forecast.json">forecast.json</a>.</p></noscript>
+</div>
+<section id="how" class="swim-text">
+  <h2>How it works</h2>
+  <p>eThekwini's laboratory tests the sea at each beach for <em>E. coli</em>, bacteria from sewage, and publishes the
+    results, usually once a week and a few days after sampling. A single result of 500 or more per 100&nbsp;mL is
+    counted as unsafe.</p>
+  <p>Between tests nobody knows what the water is like. This trial forecast fills the gap: it learns from every result
+    published since 2009 how often each beach turns unsafe, how quickly a bad result clears, how dirty the whole coast
+    has been lately and the time of year, and turns that into a chance for each day.</p>
+  <p>If a beach's latest published test was unsafe, the forecast never shows it as lower risk.</p>
+  <p>The <strong>grade</strong> is the South African coastal water-quality grade (Department of Environmental Affairs,
+    2012) worked out from the last 12 months of the city's <em>E. coli</em> results. It needs at least 10 tests. The
+    official grade also uses a second bacterium (enterococci), so ours is an estimate.</p>
+  <h3>What it cannot see yet</h3>
+  <p>Rain, river flow and sewage spills. These are being added. Until then, a spill since the last test will not show
+    here. After heavy rain, stay out of the water near river mouths and storm-water outlets for at least two days.</p>
+</section>
+<section id="accuracy" class="swim-text">
+  <h2>How accurate is it?</h2>
+  <p>We test the forecast honestly: it forecasts every past city lab result using only what had been published before
+    that day, and we count how often it was right. A missed unsafe day counts five times as much as a false alarm.</p>
+  <div id="swim-accuracy"><p>Loading the scores…</p></div>
+  <p class="small">Small numbers mean small differences are not yet proven. The forecast is retested every time it
+    changes, and only a version that scores better replaces it.</p>
+</section>
+<section id="data" class="swim-text">
+  <h2>Open data</h2>
+  <p>Today's forecast for every beach is free to download as <a href="https://swim.behindthemission.co.za/data/forecast.json">forecast.json</a>, and the
+    test scores as <a href="https://swim.behindthemission.co.za/data/accuracy.json">accuracy.json</a>. They are updated twice a day.</p>
+  <h3>Sources</h3>
+  <ul>
+    <li>Lab results: eThekwini Municipality, <a href="https://beachwater.durban.gov.za/">beachwater.durban.gov.za</a>
+      and its weekly result sheets.</li>
+    <li>2003–2013 monthly ratings: Johnson (2015), MSc thesis, University of KwaZulu-Natal.</li>
+  </ul>
+</section>
+</div>
+<script src="https://swim.behindthemission.co.za/assets/app.js" defer></script>
