@@ -1,9 +1,34 @@
-<!-- wp:mfol/page-header {"layout":"page-header-8","fields":{"title":"Safe to swim?"}} /-->
+<!-- wp:html -->
+<!-- BTM page header with breadcrumb (blue, no photo). Copy for any page: change the breadcrumb, title and side text. -->
+<style>
+.btm-topper{--topper-margin-bottom:0}
+.btm-topper .topper__bg{bottom:0}
+.btm-topper .topper__inner{position:relative;z-index:2;padding-bottom:clamp(28px,4vw,48px)}
+.btm-topper .btm-crumbs ol{display:flex;flex-wrap:wrap;gap:6px 0;list-style:none;margin:0 0 clamp(16px,2.5vw,28px);padding:0;font-family:var(--f-mono);font-weight:var(--f-mono-weight);font-size:.8rem;text-transform:uppercase;letter-spacing:.02em}
+.btm-crumbs li,.btm-crumbs a,.btm-crumbs span{margin:0;padding:0;font:inherit;line-height:1.4}
+.btm-crumbs li::before{content:none}
+.btm-crumbs li+li::before{content:"/";display:inline;margin:0 10px;opacity:.6}
+.btm-crumbs a{color:inherit;text-decoration:underline;text-underline-offset:3px;background:none}
+.btm-crumbs a:hover{color:var(--color-white)}
+.btm-crumbs [aria-current]{opacity:.75}
+.btm-topper+.btm-after-topper,.gutenberg-content>.btm-topper{margin-bottom:0!important}
+</style>
+<header class="topper alignfull topper--feature btm-topper">
+<div class="topper__inner container">
+<nav class="btm-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Safe to swim?</li></ol></nav>
+<div class="topper__top-row">
+<h1 class="topper__title text-wrap-pretty">Safe to swim?</h1>
+<div class="topper__aside"><p class="h6">The chance of dirty sea water at every Durban beach, today and for the next three days.</p></div>
+</div>
+</div>
+<div class="topper__bg"></div>
+</header>
+<!-- /wp:html -->
 
 <!-- wp:html -->
 <!-- Safe to Swim (trial). The map, data and styles load from server 2 (swim.behindthemission.co.za), so updates need no change here. -->
 <link rel="stylesheet" href="https://swim.behindthemission.co.za/assets/vendor/leaflet/leaflet.css?v=1.9.4">
-<link rel="stylesheet" href="https://swim.behindthemission.co.za/assets/embed.css?v=3">
+<link rel="stylesheet" href="https://swim.behindthemission.co.za/assets/embed.css?v=5">
 <section class="swim swim-band alignfull" aria-label="Beach water forecast map">
 <div class="swim-band__inner">
 <div class="swim-bar">
@@ -28,7 +53,7 @@
 </section>
 <div class="swim swim-tape alignfull"><p><strong>Trial forecast</strong> · not official advice · always follow lifeguards and <a href="https://beachwater.durban.gov.za/">the city's results</a> · if the water looks or smells dirty, stay out</p></div>
 <script src="https://swim.behindthemission.co.za/assets/vendor/leaflet/leaflet.js?v=1.9.4" defer></script>
-<script src="https://swim.behindthemission.co.za/assets/app.js?v=3" defer></script>
+<script src="https://swim.behindthemission.co.za/assets/app.js?v=4" defer></script>
 <!-- /wp:html -->
 
 <!-- wp:heading -->
