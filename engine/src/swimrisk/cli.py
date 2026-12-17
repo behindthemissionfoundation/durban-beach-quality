@@ -4,18 +4,21 @@ from __future__ import annotations
 
 import datetime as dt
 import re
+from pathlib import Path
 from typing import Annotated
 
 import httpx
 import structlog
 import typer
 
+from swimrisk import quality
 from swimrisk.archive import Archive
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
 from swimrisk.db import engine as db_engine
 from swimrisk.inputs import inputs
-from swimrisk.settings import CACHE_DIR, load_settings, load_sources
+from swimrisk.results import gather, merge
+from swimrisk.settings import CACHE_DIR, REPO_ROOT, load_settings, load_sources
 from swimrisk.sources import open_meteo
 
 app = typer.Typer(help="Beach water-quality engine for Durban.", no_args_is_help=True)
@@ -134,3 +137,28 @@ def db_rebuild(
     finally:
         engine.dispose()
     typer.echo("Rebuilt: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
+
+
+report_app = typer.Typer(help="Reports.", no_args_is_help=True)
+app.add_typer(report_app, name="report")
+
+
+@report_app.command("quality")
+def report_quality(
+    out: Annotated[Path, typer.Option(help="Where to write the report.")] = REPO_ROOT / "reports" / "data-quality.md",
+) -> None:
+    """Write the data-quality report (what we hold, what is missing, what was left out)."""
+    archive = Archive()
+    copies, left = gather(archive, register())
+    cache = Archive(CACHE_DIR, refetchable=True) if (CACHE_DIR / "MANIFEST.jsonl").exists() else None
+    text = quality.report(
+        merge(copies),
+        left,
+        register(),
+        cache=cache,
+        unsafe=load_settings().thresholds.unsafe_ecoli,
+        today=dt.datetime.now(load_settings().forecast.zone).date(),
+    )
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text + "\n", encoding="utf-8")
+    typer.echo(f"Wrote {out}")
