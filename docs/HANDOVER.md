@@ -51,7 +51,9 @@ Read this first in a new chat. It replaces the chat history. Then read, in order
    - Already there: `.pushdown-notification, .alert-bar { display: none !important; }` and the `--header-bg` rule.
    - The CSS end-of-page rule did not work on iPhone: Safari ignores colours set by scroll-driven animation. So
      `deploy/wordpress/btm-phone-strip.php` (a must-use plugin on server 1, `wp-content/mu-plugins/`) adds the class
-     `btm-at-end` near the end of every page and makes the background black. Andrew installs it with one command.
+     `btm-at-end` near the end of every page and makes the background black. Installed 17 December 2026 in
+     /home/behindthemission/htdocs/behindthemission.co.za/wp-content/mu-plugins/ (checked live on all 17 pages).
+     Server 1 asks for the sudo password first: have Andrew run `sudo -v` before pasting a multi-line command.
 4. When website work is finished: he revokes the WordPress Application Password "Claude swim page"
    (Users > Profile > Application Passwords). The network proxy injects it for behindthemission.co.za. Never ask for
    passwords in chat.
