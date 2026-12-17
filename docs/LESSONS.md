@@ -35,6 +35,9 @@ covered by a test that names the lesson.
 - L16. On 81 same-beach, same-day pairs (Nov 2022 to May 2024) city and Talbot agreed on safe/unsafe 76 times (median ratio
   1.0): the labs are comparable.
 
+- L33. Hand-copied rows can carry slips: 3 Talbot rows (sampled 2026-06-26) give a publication date a day before
+  sampling. The reader leaves such rows out with a reason; fix them through a corrections file, never in the raw file.
+
 ## Both
 - L17. The same result appears in many saved copies: one row per lab, beach, indicator and sampling date, earliest
   publication wins; record how many copies showed it and whether any disagreed.
