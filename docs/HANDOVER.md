@@ -38,7 +38,7 @@ Read this first in a new chat. It replaces the chat history. Then read, in order
 
 ## Waiting on Andrew right now
 1. Done 17 December 2026: server 2 pulled (assets match the code) and WordPress page 285 updated with
-   `site/wordpress-block.html` (now `app.js?v=9`, `embed.css?v=13`: the phone's top strip is blue, because the header box is painted and a theme-color tag follows the header). Checked on phone and desktop.
+   `site/wordpress-block.html` (now `app.js?v=10`, `embed.css?v=14`: the phone's top strip follows the header colour: the header box is painted, a theme-color tag for older phones, and the page background for Safari on iOS 26+, which ignores theme-color). Checked on phone and desktop.
    - **Always pull on server 2 before changing the `?v=` numbers in WordPress.** Browsers keep assets for an hour.
    - The WordPress password now lives in the personal cloud environment "durban-beach-quality" (network secret for
      behindthemission.co.za), which also allows behindthemission.co.za and swim.behindthemission.co.za.
