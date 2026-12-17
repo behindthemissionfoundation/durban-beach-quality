@@ -11,7 +11,7 @@ import httpx
 import structlog
 import typer
 
-from swimrisk import quality
+from swimrisk import collect, quality
 from swimrisk.archive import Archive
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
@@ -110,6 +110,22 @@ def inputs_fetch(
     if limited:
         typer.echo("Open-Meteo's free allowance is used up for now; run again later to carry on.", err=True)
         raise typer.Exit(code=2)
+
+
+@app.command("collect")
+def collect_cmd() -> None:
+    """Save today's city results page and any new results sheet into data/raw. Run daily on the server."""
+    archive = Archive()
+    with httpx.Client(timeout=60, headers={"User-Agent": collect.USER_AGENT}, follow_redirects=False) as client:
+        outcome = collect.run(archive, client)
+    for rel in outcome.stored:
+        typer.echo(f"Stored {rel}")
+    for rel in outcome.unchanged:
+        typer.echo(f"Unchanged since {rel}")
+    for problem in outcome.problems:
+        typer.echo(f"Problem: {problem}", err=True)
+    if outcome.problems:
+        raise typer.Exit(code=1)
 
 
 db_app = typer.Typer(help="The database (address in SWIMRISK_DATABASE_URL).", no_args_is_help=True)

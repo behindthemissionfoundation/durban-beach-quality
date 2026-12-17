@@ -1,0 +1,23 @@
+# Saves the city's beach results page and any new results sheet (swimrisk collect). Started by swimrisk-collect.timer.
+[Unit]
+Description=Safe to Swim: collect the city's published beach results
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=swimrisk
+Group=swimrisk
+WorkingDirectory=/opt/swimrisk/app/engine
+Environment=SWIMRISK_DATA_DIR=/srv/swimrisk/data
+ExecStart=/opt/swimrisk/app/engine/.venv/bin/swimrisk collect
+TimeoutStartSec=15min
+# Limits: the job can write only to the data folder.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/swimrisk/data
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

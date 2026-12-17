@@ -1,0 +1,24 @@
+# Downloads missing weather, ocean and river inputs (swimrisk inputs fetch). Exit code 2 means "free allowance used
+# up for today; will carry on tomorrow", which is normal while the history is being filled in.
+[Unit]
+Description=Safe to Swim: download weather, ocean and river inputs
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=swimrisk
+Group=swimrisk
+WorkingDirectory=/opt/swimrisk/app/engine
+Environment=SWIMRISK_DATA_DIR=/srv/swimrisk/data
+ExecStart=/opt/swimrisk/app/engine/.venv/bin/swimrisk inputs fetch --max-requests 400 --pause 3
+SuccessExitStatus=2
+TimeoutStartSec=3h
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/swimrisk/data
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes

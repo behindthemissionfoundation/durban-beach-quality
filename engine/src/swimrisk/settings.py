@@ -8,6 +8,7 @@ Both are validated when loaded, so a typo or an impossible value stops the engin
 from __future__ import annotations
 
 import datetime as dt
+import os
 import tomllib
 from functools import cache
 from pathlib import Path
@@ -18,8 +19,25 @@ from pydantic import BaseModel, ConfigDict, Field, PositiveInt, model_validator
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_DIR = REPO_ROOT / "config"
-RAW_DIR = REPO_ROOT / "data" / "raw"
-CACHE_DIR = REPO_ROOT / "data" / "cache"  # re-fetchable inputs: checked like raw files, kept out of git
+DATA_ENV_VAR = "SWIMRISK_DATA_DIR"
+
+
+def data_dir(environ: dict[str, str] | None = None) -> Path:
+    """Where raw files and the input cache live: ``data/`` in the repository, or ``$SWIMRISK_DATA_DIR`` on a server.
+
+    On a server the data sits outside the code folder, so collected files never clash with code updates
+    (docs/DEPLOYMENT.md).
+    """
+    value = (os.environ if environ is None else environ).get(DATA_ENV_VAR, "")
+    path = Path(value) if value else REPO_ROOT / "data"
+    if not path.is_absolute():
+        raise ValueError(f"{DATA_ENV_VAR} must be an absolute path, not {value!r}")
+    return path
+
+
+DATA_DIR = data_dir()
+RAW_DIR = DATA_DIR / "raw"
+CACHE_DIR = DATA_DIR / "cache"  # re-fetchable inputs: checked like raw files, kept out of git
 
 
 class _Strict(BaseModel):

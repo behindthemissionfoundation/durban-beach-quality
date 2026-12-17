@@ -1,0 +1,12 @@
+# Twice a day: 06:35 and 18:35 South African time (04:35 and 16:35 UTC). Catches up after a restart.
+[Unit]
+Description=Safe to Swim: collect beach results twice a day
+
+[Timer]
+OnCalendar=*-*-* 04:35:00 UTC
+OnCalendar=*-*-* 16:35:00 UTC
+RandomizedDelaySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

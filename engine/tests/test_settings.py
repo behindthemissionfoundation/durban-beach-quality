@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from swimrisk.settings import CONFIG_DIR, load_settings, load_sources
+from swimrisk.settings import CONFIG_DIR, DATA_ENV_VAR, REPO_ROOT, data_dir, load_settings, load_sources
 
 
 def test_project_settings_and_sources_load():
@@ -53,3 +53,10 @@ def test_locked_test_must_follow_development(tmp_path):
     path.write_text(text)
     with pytest.raises(ValidationError):
         load_settings(path)
+
+
+def test_data_folder_can_move_for_servers(tmp_path):
+    assert data_dir({}) == REPO_ROOT / "data"
+    assert data_dir({DATA_ENV_VAR: str(tmp_path)}) == tmp_path
+    with pytest.raises(ValueError, match="absolute"):
+        data_dir({DATA_ENV_VAR: "relative/path"})
