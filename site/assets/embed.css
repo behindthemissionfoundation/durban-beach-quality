@@ -203,6 +203,8 @@
 .mobile-menu-active .site-header, .mobile-menu-active .site-header.is-stuck { --header-bg: var(--color-black, #000); }
 /* iPhones read the colour from the sticky header box itself, but the theme paints only its inner layer. */
 .site-header { background-color: var(--header-bg); }
+/* Safari on iOS 26+ takes the strip colour from the page background: app.js keeps it the header colour. */
+html.swim-top-colour, html.swim-top-colour body { background-color: var(--swim-top); }
 @media (max-width: 767.98px) {
   .swim-hero .topper__inner { padding-top: 24px; padding-bottom: 24px; }
   .swim-hero .topper__top-row { gap: 12px; }

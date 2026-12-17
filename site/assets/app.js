@@ -434,7 +434,13 @@
     if (!header || !inner) return;
     let meta = document.querySelector('meta[name="theme-color"]');
     if (!meta) { meta = document.createElement("meta"); meta.name = "theme-color"; document.head.append(meta); }
-    const sync = () => { meta.content = getComputedStyle(inner).backgroundColor; };
+    // Safari on iOS 26 and later ignores theme-color and uses the page background, so paint that too.
+    const sync = () => {
+      const colour = getComputedStyle(inner).backgroundColor;
+      meta.content = colour;
+      document.documentElement.style.setProperty("--swim-top", colour);
+      document.documentElement.classList.add("swim-top-colour");
+    };
     sync();
     const watch = new MutationObserver(() => requestAnimationFrame(sync));
     watch.observe(header, { attributes: true, attributeFilter: ["class", "data-mobile-toggle-visible"] });
