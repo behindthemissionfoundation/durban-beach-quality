@@ -291,3 +291,20 @@ Collected files live in `/srv/swimrisk/data`, apart from the code, so updates ne
   of the raw files.
 - **Database:** PostgreSQL on the server, when the API needs more than the daily files.
 - **Part 4. Monitoring:** an email to you when a job fails.
+
+## Part 4: The page on behindthemission.co.za (server 1, WordPress)
+
+The public page is https://behindthemission.co.za/swim/ (WordPress page 285, published 17 December 2026). Its content is
+`site/wordpress-block.html`; it loads the map, styles and data from server 2, so most changes need only a `git pull` there.
+When `site/assets/embed.css` or `app.js` changes, raise the `?v=` number in the page so browsers fetch the new file
+(server 2 lets browsers keep assets for an hour).
+
+- Menu: "Safe to Swim" is a top-level item in "MFOL primary", after "Our Work". "Home" was removed (the logo goes home).
+- Pattern "BTM page header with breadcrumb" (blue header, no photo) is saved in WordPress for other pages;
+  source `site/wordpress-page-header-pattern.html`.
+- Site-wide banners (pop-down, alert bar) are hidden with one line in Appearance > Customise > Additional CSS.
+- Map tiles: CARTO Basemaps (Voyager), Behind the Mission's free key, in `site/assets/app.js`. Restrict it to
+  behindthemission.co.za in the CARTO dashboard. Leaflet 1.9.4 (BSD-2) is self-hosted in `site/assets/vendor/leaflet/`.
+- Theme change: `wp-content/themes/mfol-rebuild/inc/abilities.php` lets the application password "Claude swim page"
+  use the full REST API (backup `abilities.php.bak-claude`). A theme update overwrites it. Revoke the password when
+  the work is finished (Users > Profile > Application Passwords).
