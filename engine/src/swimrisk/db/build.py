@@ -19,11 +19,20 @@ from swimrisk.beaches import Register
 from swimrisk.db import models as m
 from swimrisk.inputs import Inputs
 from swimrisk.results import Copy, Result, gather, merge
-from swimrisk.sources import open_meteo, pdf_text
+from swimrisk.sources import open_meteo, pdf_text, thesis
 
 log = structlog.get_logger()
 _SERIES_PATH = re.compile(r"^open_meteo/(?P<dataset>[a-z_]+)/(?P<lat>-?\d+\.\d+)_(?P<lon>-?\d+\.\d+)/[^/]+\.json$")
-_REBUILT = ("beach", "raw_file", "result_copy", "result", "left_out", "series_point", "series_value")
+_REBUILT = (
+    "beach",
+    "raw_file",
+    "result_copy",
+    "result",
+    "monthly_rating",
+    "left_out",
+    "series_point",
+    "series_value",
+)
 _BATCH = 5000
 
 
@@ -95,13 +104,17 @@ def rebuild(
             )
     copies, left = gather(raw, register, read_pdf=read_pdf)
     results = merge(copies)
+    ratings, bad_tables = thesis.gather(raw, register, read_pdf=read_pdf)
+    left_rows: list[dict[str, object]] = [{"found_in": x.where, "what": x.what, "reason": x.reason} for x in left]
+    left_rows += [{"found_in": path, "what": s.title, "reason": s.reason} for path, s in bad_tables]
     with engine.begin() as conn:
         conn.execute(text(f"TRUNCATE {', '.join(_REBUILT)} RESTART IDENTITY CASCADE"))
         _insert(conn, m.Beach, [b.model_dump(include={"id", "name", "lat", "lon", "position"}) for b in register.beach])
         _insert(conn, m.RawFile, _raw_files(raw, "raw") + (_raw_files(cache, "cache") if cache else []))
         _insert(conn, m.ResultCopy, [_copy_row(c) for c in copies])
         _insert(conn, m.Result, [_result_row(r) for r in results])
-        _insert(conn, m.LeftOut, [{"found_in": x.where, "what": x.what, "reason": x.reason} for x in left])
+        _insert(conn, m.MonthlyRating, [_rating_row(path, r) for path, r in ratings])
+        _insert(conn, m.LeftOut, left_rows)
         n_series = _load_series(conn, cache, cfg) if cache else 0
         counts = {
             name: conn.execute(select(func.count()).select_from(m.Base.metadata.tables[name])).scalar_one()
@@ -154,4 +167,16 @@ def _result_row(r: Result) -> dict[str, object]:
         "n_copies": r.n_copies,
         "conflict": r.conflict,
         "all_printed": list(r.all_printed),
+    }
+
+
+def _rating_row(path: str, r: thesis.MonthlyRating) -> dict[str, object]:
+    return {
+        "source": thesis.SOURCE,
+        "beach_id": r.beach_id,
+        "indicator": r.indicator.value,
+        "year": r.year,
+        "month": r.month,
+        "rating": r.rating.value,
+        "found_in": path,
     }

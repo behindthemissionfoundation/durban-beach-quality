@@ -18,7 +18,7 @@ name = "Casuerina(Tongaat)"
 lat = -29.60180
 lon = 31.16556
 position = "city"
-aliases = []
+aliases = ["Casuarina"]
 cwqm = false
 
 [[beach]]
@@ -36,7 +36,7 @@ name = "Umdloti Tidal Area"
 lat = -29.66580
 lon = 31.12253
 position = "city"
-aliases = []
+aliases = ["Umdloti Tidal"]
 cwqm = false
 
 [[beach]]
@@ -63,7 +63,7 @@ name = "Umhlanga Rocks Bronze"
 lat = -29.71775
 lon = 31.09229
 position = "city"
-aliases = ["BRONZE BEACH", "Bronze Beach", "Umhlanga Bronze Beach"]
+aliases = ["BRONZE BEACH", "Bronze Beach", "Umhlanga Bronze Beach", "Bronze"]
 cwqm = false
 
 [[beach]]
@@ -81,7 +81,7 @@ name = "Umhlanga Rocks Grannys Pool"
 lat = -29.72421
 lon = 31.08960
 position = "city"
-aliases = ["Granny's Pool"]
+aliases = ["Granny's Pool", "Umhlanga Rocks Granny's Pool"]
 cwqm = false
 
 [[beach]]
@@ -126,7 +126,7 @@ name = "Blue Lagoon - Umgeni"
 lat = -29.81250
 lon = 31.04113
 position = "city"
-aliases = []
+aliases = ["Blue Lagoon"]
 cwqm = false
 
 [[beach]]
@@ -162,7 +162,7 @@ name = "Dunes - Suncoast"
 lat = -29.83672
 lon = 31.03678
 position = "city"
-aliases = ["Sun Coast"]
+aliases = ["Sun Coast", "Dunes"]
 cwqm = false
 
 [[beach]]
@@ -234,7 +234,7 @@ name = "Vetches"
 lat = -29.86741
 lon = 31.04807
 position = "city"
-aliases = []
+aliases = ["Vetch's"]
 cwqm = false
 
 [[beach]]

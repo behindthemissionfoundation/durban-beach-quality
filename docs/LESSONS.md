@@ -78,3 +78,11 @@ covered by a test that names the lesson.
 - L35. News reports of beach closures mostly follow a bad lab result: using them to predict results is circular.
 - L36. News spill reports matched by stretch of coast barely predict unsafe results (19-20% vs 17%): match by where
   the water goes, use spill dates not publication dates, and merge repeated reports of one chronic problem.
+
+## Thesis ratings, 2003-2013 (2026-12-17)
+- L39. Johnson (2015) rates each beach per month, not per sample: with about two samples a month, "Poor" means roughly
+  that at least one sample that month was high. Kept in its own table (monthly_rating), never mixed with lab results.
+  It writes "F" (fair) for the guideline's "Sufficient", repeats some chapter-3 tables in Appendix A, and spells
+  apostrophes with a reversed double quote. All 9,361 ratings agreed between two different PDF text readers.
+- L40. Warner Baggies was a separate sampling site in 2003-2013; today the city prints Warner's result under that name
+  (L3). Its thesis tables are left out rather than merged into Warner.

@@ -115,6 +115,24 @@ class Result(Base):
     )
 
 
+class MonthlyRating(Base):
+    """A beach's guideline rating for one month, from a study that rated months rather than samples (2003-2013)."""
+
+    __tablename__ = "monthly_rating"
+    source: Mapped[str] = mapped_column(String(64), primary_key=True)
+    beach_id: Mapped[str] = mapped_column(ForeignKey("beach.id"), primary_key=True)
+    indicator: Mapped[str] = mapped_column(String(16), primary_key=True)
+    year: Mapped[int] = mapped_column(Integer, primary_key=True)
+    month: Mapped[int] = mapped_column(Integer, primary_key=True)
+    rating: Mapped[str] = mapped_column(String(1))
+    found_in: Mapped[str] = mapped_column(Text)
+    __table_args__ = (
+        CheckConstraint(_INDICATOR, name="indicator"),
+        CheckConstraint("rating IN ('E', 'G', 'S', 'P')", name="rating"),
+        CheckConstraint("month BETWEEN 1 AND 12", name="month"),
+    )
+
+
 class LeftOut(Base):
     """A row a reader left out, with the reason (for the data-quality report)."""
 

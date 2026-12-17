@@ -17,6 +17,8 @@ from pydantic import BaseModel, ConfigDict, Field, PrivateAttr, model_validator
 from swimrisk.settings import CONFIG_DIR
 
 _ID = r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
+# Curly and mis-encoded apostrophes (some PDFs print a double low quote where an apostrophe was meant).
+_APOSTROPHES = re.compile("[\u2018\u2019\u201b\u201f]")
 
 
 class Beach(BaseModel):
@@ -39,7 +41,7 @@ class UnknownBeachError(KeyError):
 
 def normalise(name: str) -> str:
     """Lower case, straight apostrophes, single spaces."""
-    return re.sub(r"\s+", " ", name.replace("\u2019", "'").replace("\u2018", "'")).strip().casefold()
+    return re.sub(r"\s+", " ", _APOSTROPHES.sub("'", name)).strip().casefold()
 
 
 class Register(BaseModel):
