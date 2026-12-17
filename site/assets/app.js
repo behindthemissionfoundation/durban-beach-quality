@@ -297,7 +297,7 @@
     }, (err) => {
       btn.disabled = false;
       say(err.code === 1
-        ? "Location is switched off for this site. Allow it in your browser, or search for a beach."
+        ? "Location not shared. Tap a pin or search for a beach instead."
         : "We could not find you. Try again, or search for a beach.");
     }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
   }
@@ -400,6 +400,7 @@
       el("p", { class: "swim-ask__text" },
         "Share your location and we'll show the beaches nearest to you and how clean their water is likely to be. ",
         "It stays on your device: we never see it or store it."),
+      el("p", { class: "swim-ask__note" }, "After you tap the button, your browser will ask you to allow it."),
       el("div", { class: "swim-ask__buttons" }, yes,
         el("button", { type: "button", class: "swim-link", onclick: close }, "Not now")));
     document.body.append(banner);
