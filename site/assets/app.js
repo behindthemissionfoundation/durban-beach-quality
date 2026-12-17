@@ -265,7 +265,7 @@
   }
 
   // ---------- location ----------
-  function nearMe() {
+  function nearMe(fromBanner) {
     const btn = $("swim-near");
     const say = (text) => { $("swim-locmsg").textContent = text; };
     if (!("geolocation" in navigator)) { say("Your browser cannot share your location. Search for a beach instead."); return; }
@@ -290,6 +290,10 @@
       state.map.fitBounds([[me.lat, me.lon], ...nearest.slice(0, 3).map(([b]) => [b.lat, b.lon])], { padding: [40, 40], maxZoom: 14 });
       drawPins();
       drawPanel();
+      // From the banner on a phone, show the map and the closest beaches straight away.
+      if (fromBanner === true && window.matchMedia("(max-width: 899px)").matches) {
+        $("swim-days").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     }, (err) => {
       btn.disabled = false;
       say(err.code === 1
@@ -362,11 +366,44 @@
     makeMap();
     drawDays();
     drawPanel();
-    $("swim-near").addEventListener("click", nearMe);
+    $("swim-near").addEventListener("click", () => nearMe(false));
     if (state.selected) {
       const b = beachById(state.selected);
       state.map.setView([b.lat, b.lon], 14);
+    } else {
+      askForLocation();
     }
+  }
+
+  // ---------- the "find the closest beach" banner, shown as soon as the page opens ----------
+  // The browser's own permission prompt only appears after the visitor taps "Use my location".
+  // "Not now" is remembered for this browser tab only (sessionStorage, never sent anywhere).
+  const ASKED = "swim-location-asked";
+  async function askForLocation() {
+    if (!("geolocation" in navigator)) return;
+    try { if (sessionStorage.getItem(ASKED)) return; } catch (err) { /* storage blocked: ask anyway */ }
+    let permission = "prompt";
+    try {
+      permission = (await navigator.permissions.query({ name: "geolocation" })).state;
+    } catch (err) { /* older browsers: show the banner */ }
+    if (permission === "denied") return;
+    if (permission === "granted") { nearMe(true); return; } // already allowed before: no need to ask again
+    const close = () => {
+      banner.remove();
+      document.removeEventListener("keydown", onKey);
+      try { sessionStorage.setItem(ASKED, "1"); } catch (err) { /* ignore */ }
+    };
+    const onKey = (e) => { if (e.key === "Escape") close(); };
+    const yes = el("button", { type: "button", class: "swim-btn swim-btn--orange", onclick: () => { close(); nearMe(true); } }, "📍 Use my location");
+    const banner = el("section", { class: "swim swim-ask", role: "region", "aria-label": "Find the closest beach" },
+      el("p", { class: "swim-ask__title" }, "Find your closest beach"),
+      el("p", { class: "swim-ask__text" },
+        "Share your location and we'll show the beaches nearest to you and how clean their water is likely to be. ",
+        "It stays on your device: we never see it or store it."),
+      el("div", { class: "swim-ask__buttons" }, yes,
+        el("button", { type: "button", class: "swim-link", onclick: close }, "Not now")));
+    document.body.append(banner);
+    document.addEventListener("keydown", onKey);
   }
 
   main();
