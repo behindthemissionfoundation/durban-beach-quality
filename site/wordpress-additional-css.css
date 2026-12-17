@@ -1,0 +1,5 @@
+/* Phone top strip: Safari on iOS 26+ colours it from the page background, so match the top of each page. */
+html:has(.topper--feature, .topper--action-index, .mfol-hero),
+html:has(.topper--feature, .topper--action-index, .mfol-hero) body { background-color: var(--color-blue, #3384ff); }
+html:has(.topper--feature, .topper--action-index):has(.site-header.is-stuck),
+html:has(.topper--feature, .topper--action-index):has(.site-header.is-stuck) body { background-color: var(--color-white, #fff); }
