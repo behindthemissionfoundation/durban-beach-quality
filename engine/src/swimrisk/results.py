@@ -18,6 +18,7 @@ from pydantic import BaseModel, ConfigDict
 
 from swimrisk.archive import Archive, Entry
 from swimrisk.beaches import Register
+from swimrisk.corrections import Corrections, corrections
 from swimrisk.domain import Indicator, Measurement
 from swimrisk.sources import city_pdf, city_site, pdf_text, secondary
 
@@ -91,8 +92,10 @@ def gather(
     *,
     read_pdf: Callable[[Path], str] = pdf_text.extract_text,
     only: Callable[[Entry], bool] = lambda _: True,
+    fixes: Corrections | None = None,
 ) -> tuple[list[Copy], list[Left]]:
     """Every copy of every result in the archive's city pages, city sheets and other-lab readings."""
+    fixes = corrections() if fixes is None else fixes
     copies: list[Copy] = []
     left: list[Left] = []
     for entry in archive.entries:
@@ -108,7 +111,7 @@ def gather(
             left += [Left(where=entry.path, what=s.beach_name, reason=s.reason) for s in skipped]
         elif entry.source == "city_pdf" and entry.path.startswith("pdf/"):
             day = city_pdf.published_on(entry.path)
-            rows, bad = city_pdf.parse_text(read_pdf(path), day, register)
+            rows, bad = city_pdf.parse_text(read_pdf(path), day, register, fixes.for_sheet(entry.path))
             copies += [
                 Copy(
                     lab="city",

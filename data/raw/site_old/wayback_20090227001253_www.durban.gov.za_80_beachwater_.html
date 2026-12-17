@@ -1,0 +1,2419 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="" >
+<head>
+
+
+
+<meta name="robots" content="NONE,NOARCHIVE" />
+
+
+    <title>ethekwini - Beach Water Quality</title>
+	<script type="text/javascript" src="/beachwater/assets/js/prototype.js"></script>
+	<script type="text/javascript" src="/beachwater/assets/js/jquery.js"></script>
+	<script type="text/javascript" src="/beachwater/assets/js/jquery.dimensions.pack.js"></script>
+	<script type="text/javascript" src="/beachwater/assets/js/jquery.tablesorter.js"></script>
+	<script type="text/javascript" src="/beachwater/assets/js/javascript.js"></script>
+	<link rel="stylesheet" href="/beachwater/assets/css/dashboard.css" type="text/css">
+</head>
+<body onload="image_size();">
+
+<table width="98%" border="0"><tr><td width="5%"></td><td>
+<div id="content_main">
+<a href='/'><img src="/beachwater/assets/ethekwini.jpg" width="730" id="image2" /></a><br />
+<h4 id="site-name"><a href="/beachwater/">Beach Water Quality</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="-2"><a href="/beachwater/admin/"> Log in </a></font></h4>
+
+<div class="search">
+<form action="/beachwater/" name="quick_search" id="quick_search" method="GET">
+
+Choose a general area-->
+	<select name="beach_select" id="beach_select" onchange="show_beach(this.value);">
+		<option value="">Please Choose a Area</option>
+		
+			
+			<option value="Bluff">Bluff</option>
+			
+			<option value="City">City</option>
+			
+			<option value="Northern">Northern</option>
+			
+			<option value="Southern">Southern</option>
+			
+		<option value="">Information</option>
+		
+	</select>
+
+-or search-->
+<input type="text" name="keyword" id="keyword" value="Type your search here" onfocus="if(this.value=='Type your search here'){this.value='';}" onblur="if(this.value==''){this.value='Type your search here';}">
+<input type="submit" onclick="if(document.quick_search.keyword.value=='Type your search here'){document.quick_search.keyword.value='';}" value="Quick Search"></form>
+</div>
+<br /><br /><br />
+<div class="menu">
+ You are vistor number <b>1124</b>.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	
+</div>
+
+
+<br />
+
+<script type="text/javascript">
+	$(function() {
+		$("table")
+			.tablesorter()
+	});
+	
+	
+	function submit_order(){
+	$(function() {
+		$("table")
+			.tablesorter({ sortList: [[6,0 ]]})
+	});
+	}
+</script>
+<br />
+<div class="module">
+
+<div class="Home" style="">
+<br />
+<h1><span class="highlightedSearchTerm">Beaches</span> - Water Quality and Facilities Home Page</h1>
+<br />
+<div class="text">
+
+With more than 100 kilometers of coastline, the eThekwini (Durban)
+region offers beaches for everybody's taste, whether your ideal beach
+is bustling with activities or quiet and secluded we have the beach to
+suit your needs!<br /><br />
+
+The following tables provide you with information that is updated on a
+weekly basis.  It is intended to enable you to make choices and gives
+details of the facilities at each beach along our part of the coastline,
+as well as indicators of beach cleanliness and water quality.  Samples
+are taken on a weekly basis. Target values and status assessments are in
+line with international beach quality standards.  Escherichia coli (E.
+coli) and Enterococcus are indicators of faecal contamination from
+humans and other warm blooded animals.<br />
+</div>
+<table style="" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr style="font-weight: bold; background-color: rgb(204, 255, 255);">
+            <td style="background-color: rgb(204, 255, 204);" colspan="4" bgcolor="#99ffff">
+            Water Quality Results Legend
+            </td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; text-align: center;">Excellent = &lt;100</td>
+            <td style="font-weight: bold; text-align: center;">Good = 101 - 300</td>
+            <td style="font-weight: bold; text-align: center;">Moderate = 301 - 2000</td>
+            <td style="font-weight: bold; text-align: center;">Poor &gt;2001</td>
+        </tr>
+        <tr>
+            <td style="text-align: center;"><a href="http://www.durban.gov.za/durban/services/services/water_and_sanitation/water-quality/beaches/resolveUid/459c7ce3b54c2af6b1bcf4c5fc4449f6"><img alt="Excellent Results Fish" src="/beachwater/assets/img/image_icon_003.jpeg" width="32" height="25"></a><br>
+            </td>
+            <td style="text-align: center;"><a href="http://www.durban.gov.za/durban/services/services/water_and_sanitation/water-quality/beaches/resolveUid/5da0ce97d761b86ed3d5613ce621cb02"><img alt="Good Results Fish" src="/beachwater/assets/img/image_icon_002.jpeg" width="32" height="25"></a></td>
+            <td style="text-align: center;"><a href="http://www.durban.gov.za/durban/services/services/water_and_sanitation/water-quality/beaches/resolveUid/d084933920a274104442ce3acbaefe7a"><img alt="Moderate Results Fish" src="/beachwater/assets/img/image_icon_004.jpeg" width="32" height="24"></a></td>
+            <td style="text-align: center;"><a href="http://www.durban.gov.za/durban/services/services/water_and_sanitation/water-quality/beaches/resolveUid/76861a7486ce42614e67d55ea3662952"><img alt="Poor Results Fish" src="/beachwater/assets/img/image_icon.jpeg" width="32" height="24"></a></td>
+        </tr>
+    </tbody>
+</table>
+<table style="" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="background-color: rgb(204, 255, 204);" colspan="4" bgcolor="#99ffff"><span style="font-weight: bold;">Litter Index Legend</span><br>
+            </td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold;">0</td>
+            <td>A+</td>
+            <td>Very Clean</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold;">1 - 3</td>
+            <td>A</td>
+            <td>Clean</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold;">4 - 10</td>
+            <td>B</td>
+            <td>Moderately Clean</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold;">11 - 25</td>
+            <td>C</td>
+            <td>Dirty</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold;">&gt;25</td>
+            <td>D</td>
+            <td>Very Dirty</td>
+        </tr>
+        <tr>
+            <td colspan="3">The area is 10m x 10m</td>
+        </tr>
+    </tbody>
+</table>
+<p><br>
+Please click on a photograph thumbnail to open enlarged image in new window.</p>
+</p>
+</div>
+
+<div class="City">
+	
+
+
+
+
+
+
+<br />
+<h1><a name="City Beaches"></a>City<span class="highlightedSearchTerm">Beaches</span><br>
+</h1>
+<div class="text">
+These <span class="highlightedSearchTerm">beaches</span> form part of the main beachfront area.&nbsp; They stretch from Blue Lagoon in the north all the way to Addington in the south.<br>
+</div>
+<table style="width:100%; height: 60px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="background-color: rgb(204, 255, 204);" colspan="4" bgcolor="#99ffff"><span style="font-weight: bold;">Lifeguard times:</span></td>
+        </tr>
+        <tr>
+            <td colspan="2">Sun Coast to Addington <span class="highlightedSearchTerm">beaches</span></td>
+            <td>November - April</td>
+            <td>06.00 - 18.30</td>
+        </tr>
+        <tr>
+            <td colspan="2">&nbsp;</td>
+            <td>May - October</td>
+            <td>08.00 - 17.00</td>
+        </tr>
+        <tr>
+            <td colspan="2">Other <span class="highlightedSearchTerm">beaches</span></td>
+            <td colspan="2">Individual times listed per beach</td>
+        </tr>
+    </tbody>
+</table>
+&nbsp;<br>
+<table style="width: 100%; height: 136px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="80px;">Beach</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="200px;">Facilities</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Water Quality</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Litter Index</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="background-color: rgb(204, 255, 204);" width="120px;">Count cfu / 100ml</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+            <td style="background-color: rgb(204, 255, 204);">Test Value</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+        </tr>
+	
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Battery Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Battery-Beach/image_thumb_007.jpeg' alt='Battery Beach'  title='Battery Beach'/><br />
+			
+            <td>
+		<div id="new_data_3">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards-Sundays & Public Holidays<br />Parking<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Volley ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Bay of Plenty Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Bay-of-Plenty-Beach/image_thumb_026.jpeg' alt='Bay of Plenty'  title='Bay of Plenty'/><br /><img width='150px;' src='/beachwater/assets/uploads/Bay-of-Plenty-Beach/image_thumb_029.jpeg' alt='Bay of Plenty'  title='Bay of Plenty'/><br />
+			
+            <td>
+		<div id="new_data_4">
+		Change rooms<br />Disabled access<br />Fishing -Pier<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Volley Ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Beach at Beachwood Mangrove<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Beach-at-Beachwood-Mangrove/image_thumb_042.jpeg' alt='Beach at Beachwood Mangrove'  title='Beach at Beachwood Mangrove'/><br />
+			
+            <td>
+		<div id="new_data_5">
+		Dogs allowed<br />Fishing<br />Parking<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      260<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Country Club Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Country-Club-Beach/image_thumb_014.jpeg' alt='Country Club Beach'  title='Country Club Beach'/><br />
+			
+            <td>
+		<div id="new_data_8">
+		Change rooms<br />Disabled access<br />Fishing<br />Lifeguards-Holidays & Sundays Only <br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Kite Surfing <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Volley Ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-06<br>
+            </div>
+            <br>
+            Enterococcus =      40<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Beach at Central WWTW<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_9">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">None<br>
+            </p>
+            </td>
+            <td>
+            <p align="center"></p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Dunes Suncoast Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Dunes-Suncoast-Beach/image_thumb_048.jpeg' alt='Dunes Suncoast'  title='Dunes Suncoast'/><br />
+			
+            <td>
+		<div id="new_data_10">
+		Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      80<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      600<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Beach south of Mgeni River mouth<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Beach-south-of-Mgeni-River-mouth/image_thumb_020.jpeg' alt='Beach south of Mgeni River mouth'  title='Beach south of Mgeni River mouth'/><br />
+			
+            <td>
+		<div id="new_data_20">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-06<br>
+            </div>
+
+		<br>
+            E. coli =      460<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-06<br>
+            </div>
+            <br>
+            Enterococcus =      460<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">North Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/North-Beach/image_thumb_043.jpeg' alt='North Beach'  title='North Beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/North-Beach/image_thumb_024.jpeg' alt='North Beach'  title='North Beach'/><br />
+			
+            <td>
+		<div id="new_data_21">
+		Change rooms<br />Disabled access<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark Nets<br />Surfing - restricted<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Filtered salt water pool<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Volley Ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      60<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">South Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/South-Beach/image_thumb_003.jpeg' alt='South Beach'  title='South Beach'/><br />
+			
+            <td>
+		<div id="new_data_27">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Thekwini Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Thekwini-Beach/image_thumb_008.jpeg' alt='Thekwini Beach'  title='Thekwini Beach'/><br />
+			
+            <td>
+		<div id="new_data_28">
+		Change rooms<br />Disabled access<br />Fishing<br />Lifeguards <br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;  Volley ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Ushaka Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Ushaka-Beach/image_thumb_047.jpeg' alt='Ushaka Beach'  title='Ushaka Beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Ushaka-Beach/image_thumb_037.jpeg' alt='Ushaka Beach'  title='Ushaka Beach'/><br />
+			
+            <td>
+		<div id="new_data_36">
+		Disabled access<br />Dogs allowed<br />Fishing<br />Food outlets<br />Lifeguards-Holidays & Weekends <br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Waterpark<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Diving<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Canoe & surf board hire<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Gondolas<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      40<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Beach at Vetchs Pier<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Beach-at-Vetchs-Pier/image_thumb_039.jpeg' alt='Beach at Vetchs Pier'  title='Beach at Vetchs Pier'/><br />
+			
+            <td>
+		<div id="new_data_37">
+		Dogs allowed<br />Fishing<br />Ski boat launch<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Sailing<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Ski boat & diving clubs<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Diving on reef<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Wedge Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Wedge-Beach/image_thumb_028.jpeg' alt='Wedge Beach'  title='Wedge Beach'/><br />
+			
+            <td>
+		<div id="new_data_41">
+		Disabled access<br />Fishing - pier<br />Food outlets<br />Lifeguards-November to April<br />Parking<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+    </tbody>
+</table>
+
+</div>
+
+
+<div class="Bluff">
+	
+
+
+
+
+
+
+<br>
+<h1><a name="Bluff Beaches"></a>Bluff <span class="highlightedSearchTerm">Beaches</span></h1>
+<div class="text">These <span class="highlightedSearchTerm">beaches</span> stretch from Garvies to the Umlaas canal.<br></div>
+<table style="width: 100%; height: 136px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="80px;">Beach</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="200px;">Facilities</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Water Quality</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Litter Index</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="background-color: rgb(204, 255, 204);" width="120px;">Count cfu / 100ml</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+            <td style="background-color: rgb(204, 255, 204);">Test Value</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+        </tr>
+	
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Addington Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Addington-Beach/image_thumb_040.jpeg' alt='Addington Beach'  title='Addington Beach'/><br />
+			
+            <td>
+		<div id="new_data_1">
+		Change rooms<br />Disabled access<br />Fishing<br />Lifeguards<br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-06<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-06<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Ansteys Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Ansteys-Beach/image_thumb_036.jpeg' alt='Ansteys Beach'  title='Ansteys Beach'/><br />
+			
+            <td>
+		<div id="new_data_2">
+		Change Rooms<br />Disabled Access<br />Fishing<br />Food Outlets<br />Lifeguards<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;08.00-17.00<br />Parking<br />Picnic area<br />Shark Nets <br />Surfing <br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear Fishing <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Kite Surfing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      100<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Brighton Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Brighton-Beach/image_thumb_027.jpeg' alt='Brighton Beach'  title='Brighton Beach'/><br />
+			
+            <td>
+		<div id="new_data_6">
+		Beach closed until further notice<br />Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards (paddling pools)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;08.00-17.00<br />Parking<br />Picnic area<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh Water<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      80<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      100<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Garvies Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Garvies-Beach/image_thumb_032.jpeg' alt='Garvies Beach'  title='Garvies Beach'/><br />
+			
+            <td>
+		<div id="new_data_11">
+		Dogs allowed<br />Fishing<br />Parking<br />Surfing<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Diving<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Kite Surfing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      60<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      120<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Ansteys Beach (Right side of Pools)<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_45">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      160<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+    </tbody>
+</table>
+
+</div>
+
+
+<div class="Northern">
+	
+
+
+
+
+
+
+<br />
+<h1><a name="Northern Beaches"></a>Northern <span class="highlightedSearchTerm">Beaches</span></h1>
+<br>
+<div class="text">These <span class="highlightedSearchTerm">beaches</span> stretch from Westbrook beach in the north all the way to Beachwood beach.<br></div>
+<table style="width: 100%; height: 136px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="80px;">Beach</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="200px;">Facilities</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Water Quality</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Litter Index</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="background-color: rgb(204, 255, 204);" width="120px;">Count cfu / 100ml</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+            <td style="background-color: rgb(204, 255, 204);">Test Value</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+        </tr>
+	
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Casuerina Beach Tongaat<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Casuerina-Beach-Tongaat/image_thumb_016.jpeg' alt='Casuerina Beach Tongaat'  title='Casuerina Beach Tongaat'/><br />
+			
+            <td>
+		<div id="new_data_7">
+		Fishing<br />Parking<br />Picnic area<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      240<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      520<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Glenashley Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Glenashley-Beach/image_thumb_006.jpeg' alt='Glenashley Beach'  title='Glenashley Beach'/><br />
+			
+            <td>
+		<div id="new_data_12">
+		Dogs allowed<br />Fishing<br />Parking<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      120<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      260<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Karridene Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Karridene-Beach/image_thumb_022.jpeg' alt='Karridene Beach'  title='Karridene Beach'/><br />
+			
+            <td>
+		<div id="new_data_14">
+		Fishing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">La Mercy Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/La-Mercy-Beach/image_thumb_004.jpeg' alt='La Mercy Beach'  title='La Mercy Beach'/><br />
+			
+            <td>
+		<div id="new_data_15">
+		Disabled access - limited<br />Dogs allowed<br />Fishing<br />Food outlets<br />Lifeguards-Patrol 08.00-16.00 December Holidays<br />Parking<br />Picnic area<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Lagoon<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Kite surfing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Laguna Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Laguna-Beach/image_thumb_030.jpeg' alt='Laguna Beach'  title='Laguna Beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Laguna-Beach/image_thumb_034.jpeg' alt='Laguna Beach'  title='Laguna Beach'/><br />
+			
+            <td>
+		<div id="new_data_16">
+		Change rooms<br />Disabled access<br />Fishing<br />LifeGuards-December Holidays Only<br />Parking<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh Water<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Volley Ball<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+
+		<br>
+            E. coli =      120<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-02<br>
+            </div>
+            <br>
+            Enterococcus =      680<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umdloti Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umdloti-Beach/image_thumb_002.jpeg' alt='Umdloti Beach'  title='Umdloti Beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Umdloti-Beach/image_thumb_045.jpeg' alt='Umdloti Beach'  title='Umdloti Beach'/><br />
+			
+            <td>
+		<div id="new_data_17">
+		Change rooms<br />Fishing<br />Food outlets<br />Lifeguards<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;November-April Midweek 08.00-16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends-Publich Holidays-06.00-18.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;May-October Midweek 08.00 -16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends & public holidays -07.00 -17.00<br />Parking<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Tidal Pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      40<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      120<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Umdloti South Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umdloti-South-Beach/image_thumb_021.jpeg' alt='Umdloti South Beach'  title='Umdloti South Beach'/><br />
+			
+            <td>
+		<div id="new_data_18">
+		Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear Fishing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      40<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      40<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umdloti Beach tidal area<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_19">
+		Disabled access<br />Dogs allowed<br />Fishing<br />Lifeguards-Patrol 08.00 - 16.00 December holidays<br />Parking <br />Shark Nets<br />Ski boat launch<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear fishing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      40<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Reunion Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Reunion-Beach/image_thumb_035.jpeg' alt='Reunion Beach'  title='Reunion Beach'/><br />
+			
+            <td>
+		<div id="new_data_22">
+		Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark nets<br />Ski boat launch<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      40<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      60<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umhlanga Rocks Bronze beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umhlanga-Rocks-Bronze-beach/image_thumb_010.jpeg' alt='Umhlanga Rocks Bronze beach'  title='Umhlanga Rocks Bronze beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Umhlanga-Rocks-Bronze-beach/image_thumb_015.jpeg' alt='Umhlanga Rocks Bronze beach'  title='Umhlanga Rocks Bronze beach'/><br />
+			
+            <td>
+		<div id="new_data_23">
+		Change rooms<br />Disabled access<br />Lifeguards<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;November - April Midweek 08.00-16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends-Public holidays 06.00-18.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;May - October Midweek 08.00-16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends-Public holidays 07.00 - 17.00<br />Parking<br />Picnic area<br />Shark Nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear fishing<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Kite surfing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      140<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      220<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Umhlanga Rocks Granny&#39;s Pool beach<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_24">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      1700<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      820<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umhlanga Rocks Lighthouse beach<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_25">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      1800<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      820<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Umhlanga Rocks Main beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umhlanga-Rocks-Main-beach/image_thumb_012.jpeg' alt='Umhlanga Rocks Main beach'  title='Umhlanga Rocks Main beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Umhlanga-Rocks-Main-beach/image_thumb_044.jpeg' alt='Umhlanga Rocks Main beach'  title='Umhlanga Rocks Main beach'/><br />
+			
+            <td>
+		<div id="new_data_26">
+		Change rooms<br />Disabled access<br />Food outlets<br />Lifeguards<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;November - April 06.00 -18.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;May - October 07.00-17.00<br />Parking<br />Picnic area<br />Shark Nets<br />Ski boat launch<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Tidal pool-Grannies pool<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear Fishing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      100<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      40<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Beach at Virginia Airport<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Beach-at-Virginia-Airport/image_thumb_018.jpeg' alt='Beach at Virginia Airport'  title='Beach at Virginia Airport'/><br />
+			
+            <td>
+		<div id="new_data_38">
+		Dogs allowed<br />Fishing<br />Parking<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      240<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+    </tbody>
+</table>
+
+</div>
+
+<div class="Southern">
+	
+
+
+
+
+
+
+<br />
+<h1><a name="Southern Beaches"></a>Southern <span class="highlightedSearchTerm">Beaches</span></h1>
+<div class="text">These <span class="highlightedSearchTerm">beaches</span> stretch from Reunion beach in Isipingo all the way to Umkomaas in the south.<br></div>
+<table style="width: 100%; height: 60px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr style="font-weight: bold;">
+            <td style="background-color: rgb(204, 255, 204);" colspan="4" bgcolor="#99ffff">Lifeguard times</td>
+        </tr>
+        <tr>
+            <td colspan="2">November - April</td>
+            <td colspan="2">06.00 - 18.00</td>
+        </tr>
+        <tr>
+            <td colspan="2">May - October</td>
+            <td colspan="2">08.00 - 16.00</td>
+        </tr>
+    </tbody>
+</table>
+<br>
+<table style="width: 100%; height: 136px;" summary="" border="1" cellpadding="1" cellspacing="1">
+    <tbody>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="80px;">Beach</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" width="200px;">Facilities</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Water Quality</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);" colspan="2">Litter Index</td>
+        </tr>
+        <tr>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="font-weight: bold; background-color: rgb(204, 255, 204);">&nbsp;</td>
+            <td style="background-color: rgb(204, 255, 204);" width="120px;">Count cfu / 100ml</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+            <td style="background-color: rgb(204, 255, 204);">Test Value</td>
+            <td style="background-color: rgb(204, 255, 204);">Report Card</td>
+        </tr>
+	
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Isipingo Beach<br>
+			No Images Available
+			
+            <td>
+		<div id="new_data_13">
+		
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Amanzimtoti Beach Main<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Amanzimtoti-Beach-Main/image_thumb_013.jpeg' alt='Amanzimtoti Beach Main'  title='Amanzimtoti Beach Main'/><br />
+			
+            <td>
+		<div id="new_data_29">
+		Change rooms<br />Disabled access - limited<br />Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Filtered salt water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Amanzimtoti Beach Pipeline<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Amanzimtoti-Beach-Pipeline/image_thumb_019.jpeg' alt='Amanzimtoti Beach Pipeline'  title='Amanzimtoti Beach Pipeline'/><br />
+			
+            <td>
+		<div id="new_data_30">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      0<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      60<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Treasure Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Treasure-Beach/image_thumb_017.jpeg' alt='Treasure Beach'  title='Treasure Beach'/><br />
+			
+            <td>
+		<div id="new_data_31">
+		Access via stair walkway<br />Dogs allowed<br />Fishing<br />Parking<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Education Centre<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      3000<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      820<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon.jpeg' alt='Poor Results Fish'  title='Poor Results Fish'/><br /><center>Poor</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Umbogintwini Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umbogintwini-Beach/image_thumb_038.jpeg' alt='Umbogintwini Beach'  title='Umbogintwini Beach'/><br />
+			
+            <td>
+		<div id="new_data_32">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards (pool only)<br />Parking<br />Picnic area<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Boat rides on river<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      40<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      140<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umgababa Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umgababa-Beach/image_thumb_033.jpeg' alt='Umgababa Beach'  title='Umgababa Beach'/><br />
+			
+            <td>
+		<div id="new_data_33">
+		Change rooms<br />Disabled access<br />Fishing<br />Lifeguards<br />Parking<br />Picnic area<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Fresh water pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Umkomaas Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umkomaas-Beach/image_thumb_041.jpeg' alt='Umkomaas Beach'  title='Umkomaas Beach'/><br />
+			
+            <td>
+		<div id="new_data_34">
+		Dogs allowed<br />Fishing<br />Food outlets<br />Parking<br />Ski boat launch<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Tidal pool (closed)<br />Toilets<br />Activities<br /> Diving<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      220<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      480<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Umlaas Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Umlaas-Beach/image_thumb_031.jpeg' alt='Umlaas Beach'  title='Umlaas Beach'/><br />
+			
+            <td>
+		<div id="new_data_35">
+		Fishing<br />Parking<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      3300<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      820<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon.jpeg' alt='Poor Results Fish'  title='Poor Results Fish'/><br /><center>Poor</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Warner Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Warner-Beach/image_thumb.jpeg' alt='Warner Beach'  title='Warner Beach'/><br />
+			
+            <td>
+		<div id="new_data_39">
+		Fishing<br />Lifeguards<br />Parking<br />Shark nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      60<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      0<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Warner baggies Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Warner-baggies-Beach/image_thumb_025.jpeg' alt='Warner baggies Beach'  title='Warner baggies Beach'/><br />
+			
+            <td>
+		<div id="new_data_40">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Parking<br />Shark nets<br />Ski boat launch<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Tidal pool<br />Toilets<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      20<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row2'>
+            <td><span style="font-weight: bold;">Westbrook Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Westbrook-Beach/image_thumb_011.jpeg' alt='Westbrook Beach'  title='Westbrook Beach'/><br /><img width='150px;' src='/beachwater/assets/uploads/Westbrook-Beach/image_thumb_005.jpeg' alt='Westbrook Beach'  title='Westbrook Beach'/><br />
+			
+            <td>
+		<div id="new_data_42">
+		Change rooms<br />Disabled access<br />Fishing<br />Food outlets<br />Lifeguards<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;   November - April Midweek 08.00-16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends-Public holidays 06.00-18.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;May - October Midweek 08.00-16.00<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Weekends-Public holidays 07.00 - 17.00<br />Parking<br />Picnic area<br />Shark Nets<br />Ski boat launch<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />Toilets<br />Activities<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Spear fishing<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+
+		<br>
+            E. coli =      2800<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-05<br>
+            </div>
+            <br>
+            Enterococcus =      820<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon.jpeg' alt='Poor Results Fish'  title='Poor Results Fish'/><br /><center>Poor</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_004.jpeg' alt='Moderate Results Fish'  title='Moderate Results Fish'/><br /><center>Moderate</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+        <tr class='row1'>
+            <td><span style="font-weight: bold;">Winkelspruit Beach<br>
+			<img width='150px;' src='/beachwater/assets/uploads/Winkelspruit-Beach/image_thumb_009.jpeg' alt='Winkelspruit Beach'  title='Winkelspruit Beach'/><br />
+			
+            <td>
+		<div id="new_data_43">
+		Change rooms<br />Fishing<br />Food outlets<br />Lifeguards<br />Parking<br />Picnic area<br />Shark nets<br />Surfing<br />Swimming<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Filtered salt water pool<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;Surf<br />
+		</div>
+		
+
+            </td>
+            <td>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+
+		<br>
+            E. coli =      20<br>
+            <br>
+            <br>
+            <div style="text-align: left;"><b>Test Date:</b>     2009-02-04<br>
+            </div>
+            <br>
+            Enterococcus =      160<br>
+
+            </td>
+            <td>
+            <div style="text-align: center;" align="center"><br>
+
+           <img src='/beachwater/assets/img/image_icon_003.jpeg' alt='Excellent Results Fish'  title='Excellent Results Fish'/><br /><center>Excellent</center>
+
+	    <br>
+            </div>
+            <br>
+            </p>
+            <div style="text-align: center;" align="center">           
+	<img src='/beachwater/assets/img/image_icon_002.jpeg' alt='Good Results Fish'  title='Good Results Fish'/><br /><center>Good</center><br>
+            </div>
+            </td>
+            <td>
+            <p align="center">A+<br>
+            </p>
+            </td>
+            <td>
+            <p align="center">Very Clean</p>
+            </td>
+        </tr>
+      
+    </tbody>
+</table>
+
+</div>
+
+</div>
+<div class="text">
+<span style="font-weight: bold;">Use of Photographs</span><br>
+<br>
+All photographs from this page may be used without charge for
+non-profit, non-commercial educational use, provided the following
+conditions are met:<br>
+<br>
+Copyright credit or a link is given to the eThekwini Municipality (http://www.durban.gov.za) as the source of the photographs.
+</div>
+
+
+
+
+
+
+</td><td width="5%"></td></tr></table>
+</body>
+</html>

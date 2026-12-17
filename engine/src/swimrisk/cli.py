@@ -153,6 +153,7 @@ def report_quality(
     cache = Archive(CACHE_DIR, refetchable=True) if (CACHE_DIR / "MANIFEST.jsonl").exists() else None
     text = quality.report(
         merge(copies),
+        copies,
         left,
         register(),
         cache=cache,

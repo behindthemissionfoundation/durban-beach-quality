@@ -1,0 +1,62 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="" >
+<head>
+
+
+
+<meta name="robots" content="NONE,NOARCHIVE" />
+
+
+    <title>eThekwini - Beach Water Quality</title>
+	<!--<script type="text/javascript" src="/jsi18n/"></script>
+	<script type="text/javascript" src="../media/js/core.js"></script>
+
+	<script type="text/javascript" src="../media/js/admin/RelatedObjectLookups.js"></script>
+	<script type="text/javascript" src="../media/js/calendar.js"></script>
+	<script type="text/javascript" src="../media/js/admin/DateTimeShortcuts.js"></script>
+	<script type="text/javascript" src="../media/js/prototype.js"></script>
+	<script type="text/javascript" src="../media/js/jquery.js"></script>
+	<script type="text/javascript" src="../media/js/jquery.dimensions.pack.js"></script>
+
+	<script type="text/javascript" src="../media/js/jquery.tablesorter.js"></script>-->
+	<!--<script type="text/javascript" src="../media/js/javascript.js"></script>-->
+	<!--<link rel="stylesheet" href="../media/css/dashboard.css" type="text/css">-->
+
+	<script type="text/javascript" src="js/javascript.js"></script>
+	<link rel="stylesheet" href="css/dashboard.css" type="text/css">
+	<script language="javascript">
+		function show(beach){
+			alert ("Picking new js --");
+			var bArea="";
+			if (beach == "City"){alert(beach);
+				bArea ="CITY"
+			} else if (beach == "Bluff"){ alert(beach);
+				bArea ="BLUFF";
+			} else if (beach == "Northern"){alert(beach)
+				bArea ="NORTH";
+			} else if (beach == "Southern"){alert(beach);
+				bArea="SOUTH";
+			} else {alert(beach);
+				methodName ="SOUTH";
+			}
+		var url="testAction.do?actionMethod=getBeachInfo&beachArea="+bArea;
+		document.quick_search.action=url;
+		alert("URL" +document.quick_search.action);
+		document.quick_search.submit();
+		}
+		
+		function goHome(){
+		// alert ("Onload New" );
+		 document.quick_search.action="main.do";
+		 document.quick_search.submit();
+		}
+	</script>
+</head>
+<body onload="goHome()">
+
+  <form action="/main.do" name="quick_search" id="quick_search" method="POST">
+      <input type="hidden" name="actionMethod" value="bwMain"/>
+  </form>
+</body>
+
+</html>

@@ -26,6 +26,11 @@ covered by a test that names the lesson.
   visitdurban.travel): identical results, count once.
 - L13. File names on the city site are not reliable dates; the upload folder date (`/uploads/0000/<n>/YYYY/MM/DD/`) is the
   best publication date available.
+- L37. Sheets before mid-2024 print names and status in mixed case ("Bronze Beach 97 Open"), and every sheet prints
+  its own publication date ("06 FEBRUARY 2025"): use that date, not the capture date, when importing archive copies.
+- L38. A date that is old either way it is read follows the order the rest of its sheet uses (these sheets write
+  day-first), not "nearest to publication". Year typos ("03/02/2024" on a 2025 sheet) are fixed only in
+  config/corrections.toml, with evidence; every old or corrected date is listed in the data-quality report.
 
 ## Other labs and secondary readings
 - L14. Talbot (independent lab) results were read by hand from images and articles; all 820 were checked against the

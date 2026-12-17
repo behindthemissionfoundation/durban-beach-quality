@@ -7,8 +7,11 @@ are settled with the publication date (L8); sheets give E. coli only.
 
 from __future__ import annotations
 
+import contextlib
 import datetime as dt
 import re
+from collections import Counter
+from collections.abc import Mapping
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict
@@ -16,8 +19,13 @@ from pydantic import BaseModel, ConfigDict
 from swimrisk.beaches import Register, UnknownBeachError, normalise
 from swimrisk.domain import Indicator, Measurement
 
-ROW = re.compile(r"(\d{1,2}/\d{1,2}/\d{4})\s+(?:([A-Z][A-Z\u2019' ]*?)\s+)?([<>]?\s?\d[\d ]*)\s+(OPEN|CLOSED)")
-_BARE_ROW = re.compile(r"(\d{1,2}/\d{1,2}/\d{4}) ([<>]?\s?\d[\d ]* (?:OPEN|CLOSED).*)")
+# Sheets before mid-2024 print names and status in mixed case ("Bronze Beach 97 Open"; lesson L37).
+ROW = re.compile(
+    r"(\d{1,2}/\d{1,2}/\d{4})\s+(?:([A-Za-z][A-Za-z\u2019' ]*?)\s+)?([<>]?\s?\d[\d ]*)\s+(OPEN|CLOSED|Open|Closed)\b"
+)
+_BARE_ROW = re.compile(r"(\d{1,2}/\d{1,2}/\d{4}) ([<>]?\s?\d[\d ]* (?:OPEN|CLOSED|Open|Closed)\b.*)")
+_MONTHS = "JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER"
+_SHEET_DATE = re.compile(rf"^\s*(\d{{1,2}}) ({_MONTHS}) (\d{{4}})\s*$", re.MULTILINE)
 _PUBLISHED = re.compile(r"(?<!\d)(\d{4}-\d{2}-\d{2})-")
 MAX_AGE_DAYS = 45  # lesson L8: a reading this long before publication is suspect
 
@@ -74,6 +82,15 @@ def resolve_date(printed: str, published: dt.date) -> tuple[dt.date | None, str]
     return best, (f"old: {note}" if (published - best).days > MAX_AGE_DAYS else note)
 
 
+def printed_date(text: str) -> dt.date | None:
+    """The date a sheet prints for itself ("06 FEBRUARY 2025"), if exactly one is given (lesson L37)."""
+    found = {
+        dt.datetime.strptime(f"{d} {m} {y}", "%d %B %Y").date()  # noqa: DTZ007 - a date, no time
+        for d, m, y in _SHEET_DATE.findall(text)
+    }
+    return found.pop() if len(found) == 1 else None
+
+
 def join_wrapped_names(text: str, register: Register) -> str:
     """Rejoin names printed above and below their row: 'UMHLANGA' / '26/11/2025 209 OPEN' / 'MAIN' (lesson L10)."""
     lines = text.splitlines()
@@ -93,9 +110,32 @@ def _known(name: str, register: Register) -> bool:
     return True
 
 
-def parse_text(text: str, published: dt.date, register: Register) -> tuple[list[SheetResult], list[Skipped]]:
-    """Every result row in a sheet's text."""
-    results: list[SheetResult] = []
+def _options(printed: str, published: dt.date) -> dict[str, dt.date]:
+    """Every valid reading of a printed date that is not after publication: {"day-first": date, ...}."""
+    a, b, year = (int(x) for x in printed.split("/"))
+    found: dict[str, dt.date] = {}
+    for day, month, how in ((a, b, "day-first"), (b, a, "month-first")):
+        with contextlib.suppress(ValueError):
+            d = dt.date(year, month, day)
+            if d <= published:
+                found[how] = d
+    return found
+
+
+def parse_text(
+    text: str,
+    published: dt.date,
+    register: Register,
+    corrections: Mapping[str, dt.date] | None = None,
+) -> tuple[list[SheetResult], list[Skipped]]:
+    """Every result row in a sheet's text.
+
+    ``corrections`` maps a row, exactly as printed (``"03/02/2024 POINT 393 OPEN"``), to its corrected sampling date;
+    each comes from config/corrections.toml with a written reason (docs/STANDARDS.md 2.5).
+    A date that is old whichever way it is read follows the order the rest of the sheet uses (lesson L38).
+    """
+    fixes = corrections or {}
+    rows = []
     skipped: list[Skipped] = []
     for raw_date, name, printed, status in ROW.findall(join_wrapped_names(text, register)):
         row = f"{raw_date} {name} {printed} {status}"
@@ -104,7 +144,18 @@ def parse_text(text: str, published: dt.date, register: Register) -> tuple[list[
         except UnknownBeachError:
             skipped.append(Skipped(row=row, reason="beach not in register"))
             continue
-        day, how = resolve_date(raw_date, published)
+        rows.append((row, raw_date, beach_id, printed, status, *resolve_date(raw_date, published)))
+    usual = Counter(how for *_, day, how in rows if day is not None and not how.startswith("old"))
+    order = usual.most_common(1)[0][0] if usual else None
+    results: list[SheetResult] = []
+    for row, raw_date, beach_id, printed, status, first_day, first_how in rows:
+        day, how = first_day, first_how
+        if row in fixes:
+            day, how = fixes[row], "corrected (config/corrections.toml)"
+        elif how.startswith("old") and order is not None:
+            alternative = _options(raw_date, published).get(order)
+            if alternative is not None and alternative != day:
+                day, how = alternative, f"old: {order}, as the rest of the sheet"
         if day is None:
             skipped.append(Skipped(row=row, reason=how))
             continue
@@ -115,7 +166,7 @@ def parse_text(text: str, published: dt.date, register: Register) -> tuple[list[
                 sample_date=day,
                 measurement=Measurement.parse(value),
                 printed=value,
-                status="OPEN" if status == "OPEN" else "CLOSED",
+                status="OPEN" if status.upper() == "OPEN" else "CLOSED",
                 date_note=f"{raw_date} read {how}",
             )
         )

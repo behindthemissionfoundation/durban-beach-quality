@@ -6,7 +6,7 @@ from swimrisk import cli, quality
 from swimrisk.archive import Archive
 from swimrisk.beaches import register
 from swimrisk.domain import Indicator, Measurement
-from swimrisk.results import Left, Result
+from swimrisk.results import Copy, Left, Result
 
 TODAY = dt.date(2026, 12, 17)
 
@@ -44,7 +44,7 @@ def test_report_sections(tmp_path):
     cache.store(
         b"{}", "open_meteo/river/-29.825_30.975/2026-to-2026-12-16.json", "open_meteo", url="u", retrieved_at=now
     )
-    md = quality.report(results, left, register(), cache=cache, unsafe=500, today=TODAY)
+    md = quality.report(results, [], left, register(), cache=cache, unsafe=500, today=TODAY)
     assert "| city | ecoli | 2 | 2025-01-01 | 2026-12-10 | 1 (50%) |" in md
     assert "| city | enterococci | 1 | 2026-12-10 | 2026-12-10 | - |" in md
     assert "| North | 1 | 1 | 2026-12-10 |" in md
@@ -52,9 +52,10 @@ def test_report_sections(tmp_path):
     assert "10 / <10" in md
     assert "| lab not checked | 1 |" in md
     assert "| river | 2 | 2008 to 2026 | 2026-12-16 |" in md
-    assert "Not included" in quality.report(results, left, register(), cache=None, unsafe=500, today=TODAY)
+    assert "None." in md
+    assert "Not included" in quality.report(results, [], left, register(), cache=None, unsafe=500, today=TODAY)
     assert "None downloaded" in quality.report(
-        [], [], register(), cache=Archive(tmp_path / "e"), unsafe=500, today=TODAY
+        [], [], [], register(), cache=Archive(tmp_path / "e"), unsafe=500, today=TODAY
     )
 
 
@@ -63,3 +64,30 @@ def test_cli_writes_the_report(tmp_path):
     r = CliRunner().invoke(cli.app, ["report", "quality", "--out", str(out)])
     assert r.exit_code == 0, r.output
     assert out.read_text().startswith("# Data-quality report")
+
+
+def test_dates_to_review_lists_old_and_corrected_rows():
+    def copy(note):
+        return Copy(
+            lab="city",
+            beach_id="point",
+            indicator=Indicator.ECOLI,
+            sample_date=dt.date(2025, 2, 3),
+            measurement=Measurement.parse("393"),
+            printed="393",
+            public_by=dt.date(2025, 2, 6),
+            where="pdf/x.pdf",
+            date_note=note,
+        )
+
+    md = quality.report(
+        [],
+        [copy("03/02/2024 read corrected (config/corrections.toml)"), copy("x read day-first")],
+        [],
+        register(),
+        cache=None,
+        unsafe=500,
+        today=TODAY,
+    )
+    assert "corrected (config/corrections.toml) | pdf/x.pdf |" in md
+    assert "x read day-first" not in md

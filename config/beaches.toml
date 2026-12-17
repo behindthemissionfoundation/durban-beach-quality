@@ -144,7 +144,7 @@ name = "Thekwini"
 lat = -29.82175
 lon = 31.03827
 position = "city"
-aliases = ["THEKWINI BEACH", "Thekwini Beach"]
+aliases = ["THEKWINI BEACH", "Thekwini Beach", "eThekwini Beach"]
 cwqm = false
 
 [[beach]]
@@ -261,7 +261,7 @@ name = "Ansteys"
 lat = -29.92935
 lon = 31.01479
 position = "city"
-aliases = ["ANSTEY'S BEACH", "ANSTEYS", "ANSTEYS BEACH"]
+aliases = ["ANSTEY'S BEACH", "ANSTEYS", "ANSTEYS BEACH", "Anstey's"]
 cwqm = false
 
 [[beach]]
@@ -333,7 +333,7 @@ name = "Amanzimtoti Pipeline"
 lat = -30.04102
 lon = 30.89810
 position = "city"
-aliases = ["PIPELINE", "PIPELINE BEACH", "Pipeline"]
+aliases = ["PIPELINE", "PIPELINE BEACH", "Pipeline", "Toti Pipeline"]
 cwqm = false
 
 [[beach]]

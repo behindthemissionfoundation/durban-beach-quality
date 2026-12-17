@@ -1,0 +1,22 @@
+# Corrections to what a source printed (docs/STANDARDS.md 2.5). Raw files are never changed: a correction is applied
+# when the file is read, and the reading keeps a note saying it was corrected.
+# Every entry needs the exact row as printed, the corrected value, and the evidence. Add one only when the evidence
+# leaves no reasonable doubt; otherwise leave the row as it is (it is flagged "old" in the data-quality report).
+
+[[sheet_date]]
+sheet = "pdf/www.durban.gov.za_2025-02-06-Beaches_Pools_wayback20250212102908.pdf"
+row = "03/02/2024 POINT 393 OPEN"
+sample_date = 2025-02-03
+reason = "Year typo. Later sheets (22 May, 23 and 31 July 2025) print the same Point result, 393, as 03/02/2025; the other rows on this sheet are dated 3-5 February 2025."
+
+[[sheet_date]]
+sheet = "pdf/www.durban.gov.za_2025-03-13-Beaches_Pools_wayback20250317142826.pdf"
+row = "03/02/2024 POINT 393 OPEN"
+sample_date = 2025-02-03
+reason = "Same Point result as on the 6 February 2025 sheet (393), with the same year typo."
+
+[[sheet_date]]
+sheet = "pdf/www.durban.gov.za_2025-01-13-Beaches_Pools_wayback20250115195924.pdf"
+row = "09/01/2024 REUNION 24196 CLOSED"
+sample_date = 2025-01-09
+reason = "Year typo. Sheet published 13 January 2025; its other rows are dated 7-9 January 2025 (one older Point row of 22 December 2024); Reunion is shown CLOSED, consistent with a fresh very high result."

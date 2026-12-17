@@ -13,7 +13,7 @@ from collections.abc import Iterable, Sequence
 from swimrisk.archive import Archive
 from swimrisk.beaches import Register
 from swimrisk.domain import Indicator
-from swimrisk.results import Left, Result
+from swimrisk.results import Copy, Left, Result
 
 _YEAR_FILE = re.compile(r"^open_meteo/(?P<dataset>[a-z_]+)/[^/]+/(?P<year>\d{4})(?:-to-(?P<end>[\d-]+))?\.json$")
 GAP_DAYS = 21
@@ -90,6 +90,26 @@ def _conflicts(results: Iterable[Result]) -> list[str]:
     return lines
 
 
+def _dates_to_review(copies: Iterable[Copy]) -> list[str]:
+    odd = sorted(
+        (c for c in copies if c.date_note and ("old" in c.date_note or "corrected" in c.date_note)),
+        key=lambda c: (c.sample_date, c.where),
+    )
+    lines = [
+        "## Dates to review",
+        "",
+        "Sheet rows whose date was more than 45 days before the sheet was published (often a beach re-listed with its "
+        "last result, sometimes a typo), and rows corrected in config/corrections.toml.",
+        "",
+    ]
+    if not odd:
+        return [*lines, "None.", ""]
+    lines += ["| Beach | Sampled | Result | How the date was read | Sheet |", "|---|---|---|---|---|"]
+    lines += [f"| {c.beach_id} | {c.sample_date} | {c.printed} | {c.date_note} | {c.where} |" for c in odd]
+    lines.append("")
+    return lines
+
+
 def _left_out(left: Sequence[Left]) -> list[str]:
     reasons = Counter(x.reason.split(":")[0] for x in left)
     lines = [
@@ -127,6 +147,7 @@ def _inputs(cache: Archive | None) -> list[str]:
 
 def report(
     results: Sequence[Result],
+    copies: Sequence[Copy],
     left: Sequence[Left],
     register: Register,
     *,
@@ -143,6 +164,7 @@ def report(
         *_summary(results, unsafe),
         *_per_beach(results, register, today),
         *_conflicts(results),
+        *_dates_to_review(copies),
         *_left_out(left),
         *_inputs(cache),
     ]
