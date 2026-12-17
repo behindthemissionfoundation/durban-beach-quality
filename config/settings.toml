@@ -1,0 +1,30 @@
+# Every choice a person may want to change lives here. The engine checks this file when it loads and refuses bad values.
+# See docs/DECISIONS.md for who decided what, and why.
+
+[thresholds]
+# E. coli, CFU per 100 mL. A single sample is "unsafe" at or above this value (CWQM and the city sheet both use 500).
+unsafe_ecoli = 500
+
+[grade]
+# SA coastal guideline (DEA 2012) grades a beach on many samples. E. coli limits per percentile, per 100 mL.
+window_days = 365
+min_samples = 10
+excellent_p95 = 250
+good_p95 = 500
+sufficient_p90 = 500
+
+[forecast]
+horizon_days = 3            # today plus this many days ahead (Andrew, 17 Dec 2026)
+sample_hour_local = 9       # sampling times are not published; 09:00 is assumed
+timezone = "Africa/Johannesburg"
+stale_after_days = 21       # with no lab result for this long, show "not enough information"
+
+[decision]
+# How many false alarms are as bad as one missed unsafe day. 5 = warn at about a 1 in 6 chance. Decided 17 Dec 2026.
+miss_cost = 5
+
+[evaluation]
+seed = 20261217
+bootstrap_rounds = 2000
+development_start = "2024-01-01"
+locked_test_start = "2027-01-01"   # never tuned on; see docs/STANDARDS.md 1.3

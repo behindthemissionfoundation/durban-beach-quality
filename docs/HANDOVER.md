@@ -2,6 +2,11 @@
 
 Read this first. It replaces the chat history.
 
+> **Update, 17 December 2026 (later):** Andrew decided to rebuild the engine from scratch. Read, in order:
+> `docs/DECISIONS.md` (what Andrew decided), `docs/STANDARDS.md` (rules every change must follow), `docs/ARCHITECTURE.md`
+> (the new design and milestones) and `docs/research/`. The prototype described below now lives in `legacy/` (run it from
+> that folder); its scores are the benchmark the new engine must beat. The new engine is in `engine/` (`uv run swimrisk`).
+
 ## The task
 Build Behind the Mission Foundation's own beach water-quality prediction engine for Durban: predict E. coli and a swim rating
 per beach, and be measurably more accurate than the existing model, CWQM (`../cwqm`, by Justin Pringle, feeds wozolwandle.com).

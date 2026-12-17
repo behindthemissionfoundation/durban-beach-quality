@@ -1,0 +1,58 @@
+# Automatic checks for every change (docs/STANDARDS.md, section 3.5). A change that fails is not merged.
+name: checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - name: Install exactly the locked versions
+        run: uv sync --locked
+      - name: Formatting
+        run: uv run ruff format --check src tests
+      - name: Lint and security rules
+        run: uv run ruff check src tests
+      - name: Types (strict)
+        run: uv run mypy src
+      - name: Tests and coverage
+        run: uv run pytest
+      - name: Settings are valid
+        run: uv run swimrisk check-config
+      - name: Raw archive is complete and unchanged
+        run: uv run swimrisk archive verify
+      - name: Known vulnerabilities in dependencies
+        run: uv export --locked --no-dev --no-emit-project --format requirements-txt > /tmp/req.txt && uv run pip-audit --strict -r /tmp/req.txt
+
+  secrets:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan the whole history for passwords and keys
+        run: docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.21.2 git /repo --redact --verbose
+
+  legacy:
+    # The prototype stays runnable: its results are the benchmark the new engine must beat.
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: legacy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install scikit-learn pandas numpy pytest pdfplumber requests
+      - run: python -m pytest -q tests

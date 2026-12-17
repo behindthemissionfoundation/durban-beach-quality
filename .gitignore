@@ -1,5 +1,22 @@
+# Python
 .venv/
-.pytest_cache/
 __pycache__/
 *.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Node
+node_modules/
+.next/
+# Secrets: never commit (docs/STANDARDS.md, section 4.1)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# OS
 .DS_Store
+# Archive temp files
+data/raw/*.tmp

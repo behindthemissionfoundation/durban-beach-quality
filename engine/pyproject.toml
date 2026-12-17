@@ -1,0 +1,68 @@
+[project]
+name = "swimrisk"
+version = "0.1.0"
+description = "Beach water-quality forecasts for Durban (eThekwini): lab results, inputs, models and honest evaluation."
+authors = [{ name = "Behind the Mission Foundation" }]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.9",
+    "structlog>=24.4",
+    "typer>=0.12",
+]
+
+[project.scripts]
+swimrisk = "swimrisk.cli:app"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.112",
+    "mypy>=1.13",
+    "pip-audit>=2.7",
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+# --- Automatic checks (see docs/STANDARDS.md, section 3) ---
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F",      # pycodestyle and pyflakes: basic errors
+    "I",                # import order
+    "B",                # common bugs
+    "UP",               # modern Python
+    "S",                # security (bandit)
+    "BLE",              # no blind `except Exception`
+    "DTZ",              # no time-zone-naive datetimes
+    "PTH",              # pathlib, not os.path
+    "RET", "SIM",       # simpler code
+    "N",                # naming
+    "D",                # docstrings
+    "PL",               # pylint checks
+    "RUF",
+]
+ignore = ["D203", "D213", "D401", "PLR2004"]  # D401: plain descriptive docstrings are allowed
+
+[tool.ruff.lint.pylint]
+max-args = 8   # keyword-only options are clearer than option objects for small functions
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "D", "PLR2004"]
+
+[tool.mypy]
+strict = true
+python_version = "3.13"
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --cov=swimrisk --cov-report=term-missing --cov-fail-under=90"
+testpaths = ["tests"]
+markers = ["db: needs a PostgreSQL server"]
