@@ -68,3 +68,8 @@ covered by a test that names the lesson.
 - L32. Off Durban, Open-Meteo's marine sea temperature and sea level are empty; waves and currents have values.
 - L34. Open-Meteo's default ocean models start in October 2021 (earlier years come back empty). Wave history before
   that comes from ERA5 ocean (`models=era5_ocean`, about 50 km grid, waves only, no currents).
+
+## Spill reports (2026-12-17)
+- L35. News reports of beach closures mostly follow a bad lab result: using them to predict results is circular.
+- L36. News spill reports matched by stretch of coast barely predict unsafe results (19-20% vs 17%): match by where
+  the water goes, use spill dates not publication dates, and merge repeated reports of one chronic problem.
