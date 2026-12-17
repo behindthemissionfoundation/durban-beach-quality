@@ -11,14 +11,18 @@
   --swim-h: clamp(440px, 72vh, 700px);
 }
 
-/* ---------- the blue band with the map ---------- */
-.gutenberg-content > .swim-band { margin-top: 0 !important; margin-bottom: 0 !important; }
-.swim-band {
-  background: var(--color-blue, #3384ff) url(https://behindthemission.co.za/wp-content/themes/mfol-rebuild/assets/images/blue-texture.jpg) center / cover;
-  padding: 0 0 clamp(28px, 4vw, 56px);
+/* ---------- the blue top: title and map share one background, so there is no seam ---------- */
+.gutenberg-content > .swim-hero { margin-bottom: 0 !important; }
+.swim-hero {
+  position: relative; margin-top: -74px; padding-top: 74px;
+  background: var(--color-blue, #3384ff) url(https://behindthemission.co.za/wp-content/themes/mfol-rebuild/assets/images/blue-texture-mobile.jpg) 0 0 / cover;
 }
-/* Same texture, fixed like the theme's header, so the blue runs on without a seam. */
-@media (min-width: 992px) { .swim-band { background-attachment: fixed; background-position: 0 0; } }
+@media (min-width: 992px) {
+  .swim-hero { background-image: url(https://behindthemission.co.za/wp-content/themes/mfol-rebuild/assets/images/blue-texture.jpg); background-attachment: fixed; }
+}
+@media (min-width: 1024px) { .swim-hero { margin-top: -158px; padding-top: 158px; } }
+.swim-hero .topper { margin-top: 0; padding-top: 0; margin-bottom: 0; background: none; }
+.swim-band { padding: 0 0 clamp(28px, 4vw, 56px); }
 .swim-band__inner { max-width: 1400px; margin: 0 auto; padding: 0 14px; }
 @media (min-width: 768px) { .swim-band__inner { padding: 0 24px; } }
 @media (min-width: 1024px) { .swim-band__inner { padding: 0 36px; } }
