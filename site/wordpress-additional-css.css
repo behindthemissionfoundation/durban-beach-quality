@@ -3,3 +3,7 @@ html:has(.topper--feature, .topper--action-index, .mfol-hero),
 html:has(.topper--feature, .topper--action-index, .mfol-hero) body { background-color: var(--color-blue, #3384ff); }
 html:has(.topper--feature, .topper--action-index):has(.site-header.is-stuck),
 html:has(.topper--feature, .topper--action-index):has(.site-header.is-stuck) body { background-color: var(--color-white, #fff); }
+
+/* Phone bottom: when the page is scrolled to the end, match the black footer so no white shows below it. */
+@keyframes btm-page-end { from, to { background-color: var(--color-black, #000); } }
+html { animation: btm-page-end linear forwards; animation-timeline: scroll(root); animation-range: calc(100% - 200px) 100%; }

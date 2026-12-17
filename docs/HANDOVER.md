@@ -45,7 +45,8 @@ Read this first in a new chat. It replaces the chat history. Then read, in order
 2. His Mac didn't return a location in Chrome (stuck on "Finding you…"). Most likely cause: macOS Location Services is
    off for Chrome. Told him how to fix it. It works on his iPhone.
 3. Site-wide (he pastes in Appearance > Customise > Additional CSS; the REST API cannot change it):
-   `site/wordpress-additional-css.css` colours the phone's top strip on every page (Safari on iOS 26+ takes it from
+   `site/wordpress-additional-css.css` colours the phone's top strip on every page and keeps the area below the black footer black at the end of a
+   page (Safari on iOS 26+ takes both from
    the page background). Tested on home, about, donate, take action, contact and swim: no visible change otherwise.
    - Already there: `.pushdown-notification, .alert-bar { display: none !important; }` and the `--header-bg` rule.
 4. When website work is finished: he revokes the WordPress Application Password "Claude swim page"
