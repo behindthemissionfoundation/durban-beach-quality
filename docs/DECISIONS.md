@@ -66,3 +66,11 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Its address is only ever read from the environment variable SWIMRISK_DATABASE_URL, never written in a file in git.
 - Table changes go through migrations (Alembic); a test fails if the code and the migrations ever disagree.
 - The database also enforces the key rules itself (for example, a result cannot be public before it was sampled).
+
+## Servers (Andrew, 17 December 2026)
+- The engine runs on **server 2 only** (a sponsored VPS: Ubuntu 26.04, 4 cores, 3.3 GB memory, 28 GB disk seen so far;
+  login with sudo, no provider control panel or console). Server 1 runs CloudPanel and Andrew's websites and is not
+  touched. Email is on Google Workspace, not on either server.
+- HestiaCP, which came installed on server 2 and was never used, is removed by hand (no reinstall is possible). Nothing
+  on server 2 needs keeping. Because there is no console, every step must keep SSH reachable.
+- Backups go to the foundation's Google Drive (with rclone), not to a second server.
