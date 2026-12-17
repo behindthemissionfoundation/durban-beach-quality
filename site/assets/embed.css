@@ -43,7 +43,7 @@
 .swim-btn--small { padding: 8px 12px; font-size: .8rem; }
 .swim-btn:disabled { opacity: .6; cursor: progress; }
 .swim-near-wrap { margin-left: auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.swim-locmsg { font-family: var(--f-body); font-size: .9rem; color: #fff; margin: 0; max-width: 34ch; }
+.swim-locmsg { font-family: var(--f-body); font-size: .9rem; line-height: 1.35; color: #fff; margin: 0; max-width: 46ch; }
 .swim-locmsg:empty { display: none; }
 .swim-day:focus-visible, .swim-btn:focus-visible, .swim-row:focus-visible, .swim-link:focus-visible,
 .swim-strip__day:focus-visible, .swim-search input:focus-visible { outline: 3px solid var(--color-orange, #ff6914); outline-offset: 2px; }

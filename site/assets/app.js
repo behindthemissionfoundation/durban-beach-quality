@@ -271,7 +271,15 @@
     if (!("geolocation" in navigator)) { say("Your browser cannot share your location. Search for a beach instead."); return; }
     btn.disabled = true;
     say("Finding you…");
+    // Some computers never answer (for example a Mac with Location Services off for the browser): stop waiting.
+    let answered = false;
+    const STUCK = "Your device has not shared a location. On a computer, check that Location Services is on "
+      + "for your browser (Mac: System Settings › Privacy & Security; Windows: Settings › Privacy › Location). "
+      + "Or tap a pin or search for a beach.";
+    const watchdog = setTimeout(() => { if (!answered) { btn.disabled = false; say(STUCK); } }, 12000);
     navigator.geolocation.getCurrentPosition((pos) => {
+      answered = true;
+      clearTimeout(watchdog);
       btn.disabled = false;
       const me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
       const nearest = state.forecast.beaches.map((b) => [b, km(me, b)]).sort((a, b) => a[1] - b[1]);
@@ -295,11 +303,11 @@
         $("swim-days").scrollIntoView({ behavior: "smooth", block: "start" });
       }
     }, (err) => {
+      answered = true;
+      clearTimeout(watchdog);
       btn.disabled = false;
-      say(err.code === 1
-        ? "Location not shared. Tap a pin or search for a beach instead."
-        : "We could not find you. Try again, or search for a beach.");
-    }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
+      say(err.code === 1 ? "Location not shared. Tap a pin or search for a beach instead." : STUCK);
+    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
   }
 
   // ---------- accuracy ----------
