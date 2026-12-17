@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from swimrisk.archive import Archive
 from swimrisk.beaches import register
 from swimrisk.settings import RAW_DIR
 from swimrisk.sources import city_pdf, pdf_text
@@ -20,7 +21,7 @@ def test_matches_the_prototype_on_every_saved_sheet():
         for r in csv.DictReader(f):
             row = (register().resolve(r["beach_name"]), r["sample_date"], r["printed"], r["status"], r["date_note"])
             expected.setdefault(r["file"], set()).add(row)
-    sheets = sorted((RAW_DIR / "pdf").glob("*.pdf"))
+    sheets = _files("pdf", prototype=True)
     assert len(sheets) == 22
     for sheet in sheets:
         results, skipped = city_pdf.parse_text(
@@ -28,6 +29,23 @@ def test_matches_the_prototype_on_every_saved_sheet():
         )
         got = {(x.beach_id, x.sample_date.isoformat(), x.printed, x.status, x.date_note) for x in results}
         assert got == expected.get(sheet.name, set()), sheet.name
+        assert skipped == [], sheet.name
+
+
+def _files(folder, *, prototype):
+    """Raw files in a folder, split by whether the prototype collected them (the golden file covers only those)."""
+    listed = [e for e in Archive().entries if e.path.startswith(f"{folder}/")]
+    return sorted(RAW_DIR / e.path for e in listed if (e.note == "collected by the prototype") == prototype)
+
+
+def test_reads_every_sheet_found_later():
+    later = _files("pdf", prototype=False)
+    assert later
+    for sheet in later:
+        results, skipped = city_pdf.parse_text(
+            pdf_text.extract_text(sheet), city_pdf.published_on(sheet.name), register()
+        )
+        assert results, sheet.name
         assert skipped == [], sheet.name
 
 

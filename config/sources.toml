@@ -30,3 +30,15 @@ name = "CWQM / Woz'olwandle replay outputs"
 homepage = "https://wozolwandle.com/"
 licence = "None: comparison only, no reuse without written permission from Justin Pringle"
 attribution = "Woz'olwandle (Dr Justin Pringle, UKZN)"
+
+[city_site_old]
+name = "Old eThekwini beach water pages, 2008-2016 (weekly tables and the ratings map)"
+homepage = "http://www.durban.gov.za/beachwater/"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"
+
+[city_docs]
+name = "eThekwini documents about the beach programme (context, not results)"
+homepage = "https://www.durban.gov.za/"
+licence = "Public information published by eThekwini Municipality; no explicit licence"
+attribution = "eThekwini Municipality"

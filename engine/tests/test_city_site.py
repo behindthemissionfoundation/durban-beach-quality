@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from swimrisk.archive import Archive
 from swimrisk.beaches import register
 from swimrisk.settings import RAW_DIR
 from swimrisk.sources import city_site
@@ -20,12 +21,27 @@ def test_matches_the_prototype_on_every_saved_page():
             beach = register().resolve(r["beach_name"])
             ind = {"ecoli": "ecoli", "enterococcus": "enterococci"}[r["indicator"]]
             expected.setdefault(r["file"], set()).add((beach, ind, r["sample_date"], r["printed"]))
-    pages = sorted((RAW_DIR / "site").glob("*.html"))
+    pages = _files("site", prototype=True)
     assert len(pages) == len(expected) == 27
     for page in pages:
         results, skipped = city_site.parse(page.read_bytes(), register())
         got = {(x.beach_id, x.indicator.value, x.sample_date.isoformat(), x.printed) for x in results}
         assert got == expected[page.name], page.name
+        assert skipped == [], page.name
+
+
+def _files(folder, *, prototype):
+    """Raw files in a folder, split by whether the prototype collected them (the golden file covers only those)."""
+    listed = [e for e in Archive().entries if e.path.startswith(f"{folder}/")]
+    return sorted(RAW_DIR / e.path for e in listed if (e.note == "collected by the prototype") == prototype)
+
+
+def test_reads_every_page_found_later():
+    later = _files("site", prototype=False)
+    assert later  # the 2019-2020 pages from the archive search
+    for page in later:
+        results, skipped = city_site.parse(page.read_bytes(), register())
+        assert results, page.name
         assert skipped == [], page.name
 
 

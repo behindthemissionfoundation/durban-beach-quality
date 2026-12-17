@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- <meta http-equiv="X-UA-Compatible" content="IE=edge" /> -->
+    <meta name="viewport" content="width=device-width" />
+    <title>Ethekwini Beach Water Quality</title>      
+    <link href="/Content/css?v=abP2IRczdyDpoFsHJWhVLdmf0_VXQqKQGoAUGtDgwlE1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=wBEWDufH_8Md-Pbioxomt90vm6tJN2Pyy9u9zHtWsPo1"></script>
+
+</head>
+<body>
+<!--     <div class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="/">Beach Water Quality</a>
+            </div>
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav"></ul>
+            </div>
+        </div>
+    </div> -->
+    <div class="container body-content">
+        
+        <section class="content-wrapper main-content clear-fix">
+            
+
+
+<script src="http://maps.google.com/maps/api/js" type="text/javascript"></script>
+
+<!-- This css is to ensure that the google map contols (zoom bar etc) show and size correctly. -->
+<style>
+    body {
+        font-size: 12px;
+    }
+
+    #map_canvas img {
+        max-width: none;
+    }
+
+    .infoDiv {
+        text-align: center;
+    }
+
+    h4 {
+        font-weight: bold;
+    }
+
+    .modal .modal-dialog {
+        width: 1200px;
+    }
+
+    .form-control {
+        font-size: 12px;
+    }
+
+    .btn {
+        font-size: 12px;
+    }
+
+    .modal-dialog {
+        overflow-y: initial !important;
+    }
+
+    .modal-body {
+        height: 350px;
+        overflow-y: auto;
+    }
+
+    .panelHeader {
+        color: #428BCA;
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-5">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                   <span class="panelHeader">Beaches - Water Quality and Facilities</span> 
+                </div>
+            </div>
+            <p>
+                With more than 100 kilometers of coastline, the eThekwini (Durban) region offers beaches for everybody's taste. Whether your ideal beach is bustling with activities or quiet and secluded, we have the beach to suit your needs!
+                <br /><br />
+                This website is intended to enable you to make choices and gives details of the facilities at each beach along our part of the coastline, as well as indicators of beach cleanliness and water quality. Every fortnight, samples are taken and water quality and litter information is updated. Target values and status assessments are in line with international beach quality standards. Escherichia coli (E. coli) and Enterococcus are indicators of faecal contamination from humans and other warm blooded animals.
+            </p>
+
+            <hr>
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <span class="panelHeader">How to use this website</span> 
+                </div>
+            </div>
+            <p>
+                <strong>The Filter Lists</strong><br />
+                Use the 'Area' and 'With Facility' lists to restrict the map to beaches in a certain area and/or with a particular facility. Select one of these beaches from the dropdown list to see detailed information for that beach.
+
+                <br /><br />
+                <strong>The Map</strong><br />
+                Beach water quality is indicated by different colour markers on the map, as follows:
+                <br /><br />
+                <img src="http://maps.google.com/mapfiles/ms/icons/blue-dot.png" />&nbsp;Excellent
+                <img src="http://maps.google.com/mapfiles/ms/icons/green-dot.png" />&nbsp;Good
+                <img src="http://maps.google.com/mapfiles/ms/icons/orange-dot.png" />&nbsp;Moderate
+                <img src="http://maps.google.com/mapfiles/ms/icons/red-dot.png" />&nbsp;Poor
+                <img src="http://maps.google.com/mapfiles/ms/icons/yellow-dot.png" />&nbsp;Unavailable
+
+                <br /><br />
+                Hover over a marker to see a beach's name.
+                Click on a marker to see detailed information for a beach.
+                Use the control on the map to drag or zoom the map.
+            </p>
+
+            <hr>
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <span class="panelHeader">Tide Information</span> 
+                </div>
+            </div>
+            <p>
+                <a href="http://www.sanho.co.za/tides/tide_index.htm">Click here</a> for tide information. Please note that the website of the South African Navy Hydrographic Office is external to this website and will open in a new window.
+            </p>
+
+            <hr>
+        </div>
+        <div class="col-md-7">
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <span class="panelHeader">Beach Filters</span> 
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-5">
+                    <label for="By_Region:">By Region:</label>
+                    <select class="form-control" id="Regions" name="Regions"><option value="0">All</option>
+<option value="1">North</option>
+<option value="2">South </option>
+<option value="3">Central</option>
+</select>
+
+                    <label for="Facility_Type:">Facility Type:</label>
+                    <select class="form-control" id="FacilityTypes" name="FacilityTypes"><option value="0">All</option>
+<option value="1">General </option>
+<option value="2">Activity</option>
+<option value="3">Swimming</option>
+<option value="4">Service</option>
+</select>
+
+                    <label for="Facility:">Facility:</label>
+                    <select class="form-control" id="Facilities" name="Facilities"><option value="0">All</option>
+<option value="1">Access Via A Stair Walkaway</option>
+<option value="2">Change Rooms</option>
+<option value="3">Disabled Access</option>
+<option value="4">Dogs Allowed</option>
+<option value="5">Lifeguards</option>
+<option value="6">Parking </option>
+<option value="7">Picnic Area</option>
+<option value="9">Pier</option>
+<option value="10">Shark Nets</option>
+<option value="11">Boat Rides</option>
+<option value="12">Canoe And Surfboard Hire</option>
+<option value="13">Diving</option>
+<option value="14">Diving Club</option>
+<option value="15">Diving On Reef</option>
+<option value="16">Education Centre</option>
+<option value="17">Gondolas</option>
+<option value="18">Jet Skiing</option>
+<option value="19">Sailing</option>
+<option value="20">Kite Sufing </option>
+<option value="21">Ski Boat Club</option>
+<option value="22">Snorkeling</option>
+<option value="23">Spear Fishing</option>
+<option value="24">Volleyball</option>
+<option value="25">Water Park</option>
+<option value="26">Camping</option>
+<option value="27">Fishing</option>
+<option value="28">Ski Boat Launch</option>
+<option value="29">Surfing</option>
+<option value="30">Filtered Salt Water Pool</option>
+<option value="31">Fresh Water Pool</option>
+<option value="32">Lagoon</option>
+<option value="33">Surf</option>
+<option value="34">Tidal Pools</option>
+<option value="35">Toilets</option>
+<option value="36">Food Outlets</option>
+<option value="37">Hotel</option>
+<option value="38">Restaurant</option>
+</select>
+                    <br />
+                    <input id="mapFilterBtn" type="submit" value="Submit" class="btn btn-default" />
+                </div>
+
+                <div class="col-md-5">
+                    <label for="By_Beach:">By Beach:</label>
+                    <select class="form-control" id="Beaches" name="Beaches"><option value="31">Addington</option>
+<option value="14">Amanzimtoti Main</option>
+<option value="15">Amanzimtoti Pipeline</option>
+<option value="25">Ansteys</option>
+<option value="26">Ansteys (Right side of pools)</option>
+<option value="32">Battery</option>
+<option value="33">Bay Of Plenty</option>
+<option value="1">Beachwood</option>
+<option value="34">Blue Lagoon - Umgeni</option>
+<option value="27">Brighton </option>
+<option value="44">Casuerina(Tongaat)</option>
+<option value="35">Country Club</option>
+<option value="16">Dakota (Umbogintwini)</option>
+<option value="36">Dunes - Suncoast</option>
+<option value="28">Garvies</option>
+<option value="4">Glenashley</option>
+<option value="17">Isipingo</option>
+<option value="18">Karridene</option>
+<option value="5">La Mercy</option>
+<option value="37">Laguna</option>
+<option value="38">North</option>
+<option value="19">Reunion</option>
+<option value="39">South</option>
+<option value="40">Thekwini</option>
+<option value="29">Treasure</option>
+<option value="6">Umdloti Main</option>
+<option value="7">Umdloti South</option>
+<option value="8">Umdloti Tidal Area</option>
+<option value="20">Umgababa</option>
+<option value="2">Umhlanga Rocks Bronze</option>
+<option value="9">Umhlanga Rocks Grannys Pool</option>
+<option value="10">Umhlanga Rocks Lighthouse </option>
+<option value="11">Umhlanga Rocks Main</option>
+<option value="21">Umkomaas</option>
+<option value="30">Umlaas</option>
+<option value="43">UShaka</option>
+<option value="41">Vetches</option>
+<option value="12">Virginia</option>
+<option value="23">Warner</option>
+<option value="22">Warner-Baggies</option>
+<option value="42">Wedge </option>
+<option value="13">Westbrook</option>
+<option value="24">Winkelspruit</option>
+</select>
+                    <br />
+                    <input id="beachInfoBtn" type="submit" value="Submit" class="btn btn-default" />
+                </div>
+            </div>
+            <div class="row" style="margin-top:15px;">
+                <div class="col-md-12">
+                    <div id="map_canvas" style="height:600px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="beachInfoModal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 id="beachModalTitle" class="modal-title"></h4>
+            </div>
+            <div class="modal-body">
+                <div class="container">
+                    <div class="col-md-4">
+                        <div class="row">
+                            <div id="modalMap" style="height:250px;"></div>
+                            <!-- The Bootstrap Image Gallery lightbox, should be a child element of the document body -->
+                            <div id="blueimp-gallery" class="blueimp-gallery blueimp-gallery-controls"
+                                 data-use-bootstrap-modal="false">
+                                <!-- The container for the modal slides -->
+                                <div class="slides"></div>
+                                <!-- Controls for the borderless lightbox -->
+                                <h3 class="title"></h3>
+                                <a class="prev">‹</a>
+                                <a class="next">›</a>
+                                <a class="close">×</a>
+                                <a class="play-pause"></a>
+                                <ol class="indicator"></ol>
+                                <!-- The modal dialog, which will be used to wrap the lightbox content -->
+                                <div class="modal fade">
+                                    <div class="modal-dialog">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <button type="button" class="close" aria-hidden="true">&times;</button>
+                                                <h4 class="modal-title"></h4>
+                                            </div>
+                                            <div class="modal-body next"></div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-default pull-left prev">
+                                                    <i class="glyphicon glyphicon-chevron-left"></i>
+                                                    Previous
+                                                </button>
+                                                <button type="button" class="btn btn-primary next">
+                                                    Next
+                                                    <i class="glyphicon glyphicon-chevron-right"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row" style="margin-top:10px;">
+                            <strong>Gallery</strong>
+                            <div id="imageLinks">
+                            </div>
+                        </div>                     
+                    </div>
+                    <div class="col-md-8">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <table id="facilityTable" class="table table-bordered">
+                                    <caption style="font-weight:bold;">Facilities</caption>
+                                    <thead>
+                                        <tr>
+                                            <th data-field="Facility">Facility Name</th>
+                                            <th data-field="FacilityType">Facility Type</th>
+                                        </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                            <div class="col-md-7">
+                                <table id="lifeguardTable" class="table table-bordered">
+                                    <caption style="font-weight:bold;">Lifeguard Schedule</caption>
+                                    <thead>
+                                        <tr>
+                                            <th data-field="Day">Day Period</th>
+                                            <th data-field="Month">Month Period</th>
+                                            <th data-field="Time">Time Period</th>
+                                        </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-5" style="margin-top:15px;">
+                                <table id="litterQualityTable" class="table table-bordered">
+                                    <caption style="font-weight:bold;">Litter Index</caption>
+                                    <thead>
+                                        <tr>
+                                            <th data-field="BeachLitterCount">Litter Items</th>
+                                            <th data-field="BeachLitterGrade">Report Card</th>
+                                        </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                            <div class="col-md-7" style="margin-top:15px;">
+                                <table id="waterQualityTable" class="table table-bordered">
+                                    <caption style="font-weight:bold;">Water Quality</caption>
+                                    <thead>
+                                        <tr>
+                                            <th data-field="TestType">Test Type</th>
+                                            <th data-field="TestQuantity">Count(cfu/100ml)</th>
+                                            <th data-field="TestDate">Test Date</th>
+                                            <th data-field="Image">Report Card</th>
+                                        </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                        </div>
+                        <hr />
+                        <div class="row">
+                            <div class="col-md-5">
+                                <table class="table table-bordered">
+                                    <caption style="font-weight:bold;">Litter Index Legend</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>Litter Items</th>
+                                            <th>Test Value</th>
+                                            <th>Report Card</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>0</td>
+                                            <td>A+</td>
+                                            <td>Very Clean</td>
+                                        </tr>
+                                        <tr>
+                                            <td>1-3</td>
+                                            <td>A</td>
+                                            <td>Clean</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4-10</td>
+                                            <td>B</td>
+                                            <td>Moderately Clean</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11-25</td>
+                                            <td>C</td>
+                                            <td>Dirty</td>
+                                        </tr>
+                                        <tr>
+                                            <td>>25</td>
+                                            <td>D</td>
+                                            <td>Very Dirty</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3"
+                                                style="text-align:center;
+                                        font-weight:bold;">
+                                                The area is 10m x 10m
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="col-md-7">
+                                <table class="table table-bordered">
+                                    <caption style="font-weight:bold;">Water Quality Legend</caption>
+                                    <thead>
+                                        <tr>
+                                            <th>Excellent</th>
+                                            <th>Good</th>
+                                            <th>Moderate</th>
+                                            <th>Poor</th>
+                                            <th>Unavailable</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><= 100</td>
+                                            <td>101 - 300</td>
+                                            <td>301 - 2000</td>
+                                            <td>>= 2001</td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/Content/Images/excellent_water_quality.jpeg" /></td>
+                                            <td><img src="/Content/Images/good_water_quality.jpeg" /></td>
+                                            <td><img src="/Content/Images/moderate_water_quality.jpeg" /></td>
+                                            <td><img src="/Content/Images/poor_water_quality.jpeg" /></td>
+                                            <td><img src="/Content/Images/unavailable_water_quality.jpeg" /></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        </section>
+    </div>
+    <div class="row">
+        <div class="col-sm-12" align="center">
+            <footer>
+                <p>&copy; 2019 - Ethekwini Beach Water Quality</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/bundles/jquery?v=fUfJiGfgkCplaOchzw8di99x2_n7Fc9SP4r6DJS7RDY1"></script>
+
+    <script src="/bundles/bootstrap?v=2Fz3B0iizV2NnnamQFrx-NbYJNTFeBJ2GM05SilbtQU1"></script>
+
+    
+    <section class="script">
+        <script type="text/javascript">
+            //This code tells the browser to execute the "Initialize" method only when the complete document model has been loaded.
+            $(document).ready(function () {
+                initialize();
+
+                $('#beachInfoModal').on('show.bs.modal', function() {
+                    //Must wait until the render of the modal appear, thats why we use the resizeMap and NOT resizingMap!! ;-)
+                    resizeMap();
+                });
+
+                $('#beachInfoModal').on('hidden.bs.modal', function() {
+                    var streetViewVisibility;
+
+                    $("#imageLinks").empty();                
+                    streetViewVisibility = modalMap.getStreetView().getVisible();
+
+                    if(streetViewVisibility){
+                        modalMap.getStreetView().setVisible(false);
+                    }
+                });
+
+                $("#Regions").change(function () {
+                    var region = $("#Regions option:selected").text();
+                    var uniqueFacilityTypes = [{Text:"All"}], uniqueFacilities = [{Text:"All"}];
+                    var dupes = {};
+                    var comboFacilityTypeItems = "", comboFacilityItems = "";
+
+                    if(region !== "All") {
+                        var filterItems = $.grep(beachFacilities,function(e){
+                            return e.Region == region
+                        });
+
+                        $.each(filterItems,function(index,item){
+                            if(!dupes[item.FacilityType]){
+                                dupes[item.FacilityType] = true;
+                                uniqueFacilityTypes.push({Text: item.FacilityType});
+                            }
+
+                            if(!dupes[item.Facility]){
+                                dupes[item.Facility] = true;
+                                uniqueFacilities.push({Text: item.Facility});
+                            }
+                        });
+                    }
+                    else{
+                        uniqueFacilityTypes = allFacilityTypes;
+                        uniqueFacilities = allFacilities;
+                    }
+
+                    $.each(uniqueFacilityTypes,function(index,item){
+                        comboFacilityTypeItems += "<option value='" + item.Text + "'>" + item.Text + "</option>";
+                    });
+
+                    $.each(uniqueFacilities,function(index,item){
+                        comboFacilityItems += "<option value='" + item.Text + "'>" + item.Text + "</option>";
+                    });
+
+                    $("#FacilityTypes").html(comboFacilityTypeItems);
+                    $("#Facilities").html(comboFacilityItems);
+                });
+
+                $("#FacilityTypes").change(function () {
+                    var region = $("#Regions option:selected").text();
+                    var facilityType = $("#FacilityTypes option:selected").text();
+                    var uniqueFacilities = [{Text:"All"}];
+                    var dupes = {};
+                    var comboFacilityItems = "";
+
+                    if(facilityType !== "All"){
+                        var filterItems;
+
+                        if(region !== "All") {
+                            filterItems = $.grep(beachFacilities,function(e){
+                                return e.Region == region && e.FacilityType == facilityType
+                            });
+                        }
+                        else{
+                            filterItems = $.grep(beachFacilities,function(e){
+                                return e.FacilityType == facilityType
+                            });
+                        }
+
+                        $.each(filterItems,function(index,item){
+                            if(!dupes[item.Facility]){
+                                dupes[item.Facility] = true;
+                                uniqueFacilities.push({Text: item.Facility});
+                            }
+                        });
+                    }
+                    else{
+                        uniqueFacilities = allFacilities;
+                    }
+
+                    $.each(uniqueFacilities,function(index,item){
+                        comboFacilityItems += "<option value='" + item.Text + "'>" + item.Text + "</option>";
+                    });
+
+                    $("#Facilities").html(comboFacilityItems);
+                });
+
+                $("#mapFilterBtn").on("click",function(ev) {
+                    var region = $("#Regions option:selected").text();
+                    var facility = $("#Facilities option:selected").text();
+                    var filterItems;
+
+                    closeMapInfoWindows();
+
+                    if(region == "All" && facility == "All") {
+                        filterItems = beachFacilities;
+                    }
+                    else if (region == "All" && facility !== "All"){
+                        filterItems = $.grep(beachFacilities,function(e){
+                            return e.Facility == facility
+                        });
+                    }
+                    else if (region !== "All" && facility == "All"){
+                        filterItems = $.grep(beachFacilities,function(e){
+                            return e.Region == region
+                        });
+                    }
+                    else{
+                        filterItems = $.grep(beachFacilities,function(e){
+                            return e.Region == region && e.Facility == facility
+                        });
+                    }
+
+                    resetMainMapMarkers();
+
+                    var visibleMarkers = [];
+
+                    $.each(mainMapMarkers,function(index,item){
+                        var marker = $.grep(filterItems,function(e){
+                            return e.BeachName === item.BeachName
+                        });
+
+                        if(marker.length == 0){
+                            item.BeachMarker.setVisible(false);
+                        }
+                        else{
+                            visibleMarkers.push(item.BeachMarker);
+                        }
+                    });
+
+                    var bounds = new google.maps.LatLngBounds();
+
+                    for(var i = 0, il = visibleMarkers.length; i<il; i++){
+                        bounds.extend(visibleMarkers[i].getPosition());
+                    }
+
+                    mainMap.fitBounds(bounds);
+                });
+
+                $("#beachInfoBtn").on("click",function(ev) {
+                    var beachId = $("#Beaches option:selected").val();
+                    loadInfoWindowContent(beachId);
+                });
+            });
+
+            var modalMap;
+            var mainMapMarkers = [], modalMapMarkers = [], mapInfoWindows = [];
+            var currentBeaches = [{"BeachId":1,"BeachName":"Beachwood","Latitude":"-29.782574","Longitude":"31.052454","BeachQuality":[{"TestType":"E.coli","TestQuantity":"41","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"281","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":8,"BeachName":"Beachwood"}]},{"BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Latitude":"-29.717748","Longitude":"31.092293","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"308","TestDate":"2019/07/11","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Kite Sufing ","FacilityType":"Activity"},{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Weekends","Month":"May-October","Time":"07:00-17:00"},{"Day":"Midweek","Month":"May-October","Time":"08:00-16:00"},{"Day":"Holidays \u0026 Weekends","Month":"November-April","Time":"06:00-18:00"},{"Day":"Midweek","Month":"November-April","Time":"08:00-16:00"}],"BeachImages":[{"BeachImageId":12,"BeachName":"Umhlanga Rocks Bronze"},{"BeachImageId":13,"BeachName":"Umhlanga Rocks Bronze"}]},{"BeachId":4,"BeachName":"Glenashley","Latitude":"-29.764417","Longitude":"31.064111","BeachQuality":[{"TestType":"E.coli","TestQuantity":"20","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"416","TestDate":"2019/07/11","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":20,"BeachName":"Glenashley"}]},{"BeachId":5,"BeachName":"La Mercy","Latitude":"-29.647782","Longitude":"31.130990","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"107","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Kite Sufing ","FacilityType":"Activity"},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Lagoon","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"December","Time":"08:00-16:00"}],"BeachImages":[{"BeachImageId":23,"BeachName":"La Mercy"},{"BeachImageId":24,"BeachName":"La Mercy"},{"BeachImageId":25,"BeachName":"La Mercy"}]},{"BeachId":6,"BeachName":"Umdloti Main","Latitude":"-29.671366","Longitude":"31.117868","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"84","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Tidal Pools","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Weekends","Month":"May-October","Time":"07:00-17:00"},{"Day":"Midweek","Month":"May-October","Time":"08:00-16:00"},{"Day":"Holidays \u0026 Weekends","Month":"November-April","Time":"06:00-18:00"},{"Day":"Midweek","Month":"November-April","Time":"08:00-16:00"}],"BeachImages":[{"BeachImageId":32,"BeachName":"Umdloti Main"},{"BeachImageId":33,"BeachName":"Umdloti Main"}]},{"BeachId":7,"BeachName":"Umdloti South","Latitude":"-29.679898","Longitude":"31.113901","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"80","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Surfing","FacilityType":"Activity"}],"LifeguardSchedules":[{"Day":"N/A","Month":"December","Time":"08:00-16:00"}],"BeachImages":[{"BeachImageId":34,"BeachName":"Umdloti South"}]},{"BeachId":8,"BeachName":"Umdloti Tidal Area","Latitude":"-29.665803","Longitude":"31.122527","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"281","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":35,"BeachName":"Umdloti Tidal Area"},{"BeachImageId":36,"BeachName":"Umdloti Tidal Area"}]},{"BeachId":9,"BeachName":"Umhlanga Rocks Grannys Pool","Latitude":"-29.724214","Longitude":"31.089598","BeachQuality":[{"TestType":"E.coli","TestQuantity":"20","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"167","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":38,"BeachName":"Umhlanga Rocks Grannys Pool"},{"BeachImageId":39,"BeachName":"Umhlanga Rocks Grannys Pool"}]},{"BeachId":10,"BeachName":"Umhlanga Rocks Lighthouse ","Latitude":"-29.728798","Longitude":"31.088117","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"233","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[],"LifeguardSchedules":[],"BeachImages":[]},{"BeachId":11,"BeachName":"Umhlanga Rocks Main","Latitude":"-29.723537","Longitude":"31.089530","BeachQuality":[{"TestType":"E.coli","TestQuantity":"30","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"129","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Tidal Pools","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"07:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":40,"BeachName":"Umhlanga Rocks Main"},{"BeachImageId":41,"BeachName":"Umhlanga Rocks Main"}]},{"BeachId":12,"BeachName":"Virginia","Latitude":"-29.775720","Longitude":"31.056536","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"190","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":49,"BeachName":"Virginia"}]},{"BeachId":13,"BeachName":"Westbrook","Latitude":"-29.592863","Longitude":"31.170736","BeachQuality":[{"TestType":"E.coli","TestQuantity":"30","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"166","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Weekends","Month":"May-October","Time":"07:00-17:00"},{"Day":"Midweek","Month":"May-October","Time":"08:00-16:00"},{"Day":"Holidays \u0026 Weekends","Month":"November-April","Time":"06:00-18:00"},{"Day":"Midweek","Month":"November-April","Time":"08:00-16:00"}],"BeachImages":[{"BeachImageId":53,"BeachName":"Westbrook"},{"BeachImageId":54,"BeachName":"Westbrook"}]},{"BeachId":14,"BeachName":"Amanzimtoti Main","Latitude":"-30.049712","Longitude":"30.890901","BeachQuality":[{"TestType":"E.coli","TestQuantity":"41","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"122","TestDate":"2019/07/12","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Filtered Salt Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":1,"BeachName":"Amanzimtoti Main"},{"BeachImageId":2,"BeachName":"Amanzimtoti Main"}]},{"BeachId":15,"BeachName":"Amanzimtoti Pipeline","Latitude":"-30.041016","Longitude":"30.898102","BeachQuality":[{"TestType":"E.coli","TestQuantity":"20","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"173","TestDate":"2019/07/12","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":3,"BeachName":"Amanzimtoti Pipeline"}]},{"BeachId":16,"BeachName":"Dakota (Umbogintwini)","Latitude":"-30.011414","Longitude":"30.933416","BeachQuality":[{"TestType":"E.coli","TestQuantity":"504","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"548","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Boat Rides","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Tidal Pools","FacilityType":"Swimming"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":17,"BeachName":"Dakota (Umbogintwini)"}]},{"BeachId":17,"BeachName":"Isipingo","Latitude":"-29.995071","Longitude":"30.951662","BeachQuality":[{"TestType":"E.coli","TestQuantity":"581","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"317","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[],"LifeguardSchedules":[],"BeachImages":[]},{"BeachId":18,"BeachName":"Karridene","Latitude":"-30.125314","Longitude":"30.847808","BeachQuality":[{"TestType":"E.coli","TestQuantity":"52","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"73","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Camping","FacilityType":"Activity"},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Hotel","FacilityType":"Service"},{"Facility":"Restaurant","FacilityType":"Service"}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":21,"BeachName":"Karridene"}]},{"BeachId":19,"BeachName":"Reunion","Latitude":"-29.994652","Longitude":"30.952287","BeachQuality":[{"TestType":"E.coli","TestQuantity":"437","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"437","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":28,"BeachName":"Reunion"}]},{"BeachId":20,"BeachName":"Umgababa","Latitude":"-30.145811","Longitude":"30.834913","BeachQuality":[{"TestType":"E.coli","TestQuantity":"20","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"54","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":37,"BeachName":"Umgababa"}]},{"BeachId":21,"BeachName":"Umkomaas","Latitude":"-30.199582","Longitude":"30.803170","BeachQuality":[{"TestType":"E.coli","TestQuantity":"10","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"58","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Diving","FacilityType":"Activity"},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Tidal Pools","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":42,"BeachName":"Umkomaas"},{"BeachImageId":43,"BeachName":"Umkomaas"}]},{"BeachId":22,"BeachName":"Warner-Baggies","Latitude":"-30.078798","Longitude":"30.871674","BeachQuality":[{"TestType":"E.coli","TestQuantity":"98","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"218","TestDate":"2019/07/12","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Ski Boat Launch","FacilityType":"Activity"},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":50,"BeachName":"Warner-Baggies"}]},{"BeachId":23,"BeachName":"Warner","Latitude":"-30.074490","Longitude":"30.873476","BeachQuality":[{"TestType":"E.coli","TestQuantity":"98","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"218","TestDate":"2019/07/12","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":51,"BeachName":"Warner"}]},{"BeachId":24,"BeachName":"Winkelspruit","Latitude":"-30.096304","Longitude":"30.861588","BeachQuality":[{"TestType":"E.coli","TestQuantity":"63","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"91","TestDate":"2019/07/12","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Filtered Salt Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-16:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":55,"BeachName":"Winkelspruit"}]},{"BeachId":25,"BeachName":"Ansteys","Latitude":"-29.929349","Longitude":"31.014792","BeachQuality":[{"TestType":"E.coli","TestQuantity":"209","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"268","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Kite Sufing ","FacilityType":"Activity"},{"Facility":"Spear Fishing","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"N/A","Time":"08:00-17:00"}],"BeachImages":[]},{"BeachId":26,"BeachName":"Ansteys (Right side of pools)","Latitude":"-29.930240","Longitude":"31.014369","BeachQuality":[{"TestType":"E.coli","TestQuantity":"173","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"157","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":4,"BeachName":"Ansteys (Right side of pools)"}]},{"BeachId":27,"BeachName":"Brighton ","Latitude":"-29.932881","Longitude":"31.012636","BeachQuality":[{"TestType":"E.coli","TestQuantity":"327","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"461","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Snorkeling","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Tidal Pools","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"N/A","Time":"08:00-17:00"}],"BeachImages":[{"BeachImageId":10,"BeachName":"Brighton "},{"BeachImageId":11,"BeachName":"Brighton "}]},{"BeachId":28,"BeachName":"Garvies","Latitude":"-29.912787","Longitude":"31.031533","BeachQuality":[{"TestType":"E.coli","TestQuantity":"63","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"117","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Kite Sufing ","FacilityType":"Activity"},{"Facility":"Diving","FacilityType":"Activity"},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":19,"BeachName":"Garvies"}]},{"BeachId":29,"BeachName":"Treasure","Latitude":"-29.953642","Longitude":"30.992820","BeachQuality":[{"TestType":"E.coli","TestQuantity":"20","TestDate":"2019/07/03","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"225","TestDate":"2019/07/03","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Access Via A Stair Walkaway","FacilityType":"General "},{"Facility":"Education Centre","FacilityType":"Activity"},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":31,"BeachName":"Treasure"}]},{"BeachId":30,"BeachName":"Umlaas","Latitude":"-29.968199","Longitude":"30.979531","BeachQuality":[{"TestType":"E.coli","TestQuantity":"1658","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"1414","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":44,"BeachName":"Umlaas"}]},{"BeachId":31,"BeachName":"Addington","Latitude":"-29.863387","Longitude":"31.044341","BeachQuality":[{"TestType":"E.coli","TestQuantity":"63","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"33","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[]},{"BeachId":32,"BeachName":"Battery","Latitude":"-29.838101","Longitude":"31.036919","BeachQuality":[{"TestType":"E.coli","TestQuantity":"98","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"46","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Sundays","Month":"May-October","Time":"08:00-17:00"},{"Day":"Holidays \u0026 Sundays","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":5,"BeachName":"Battery"}]},{"BeachId":33,"BeachName":"Bay Of Plenty","Latitude":"-29.840189","Longitude":"31.037065","BeachQuality":[{"TestType":"E.coli","TestQuantity":"187","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"82","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":6,"BeachName":"Bay Of Plenty"},{"BeachImageId":7,"BeachName":"Bay Of Plenty"}]},{"BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Latitude":"-29.812504","Longitude":"31.041134","BeachQuality":[{"TestType":"E.coli","TestQuantity":"259","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"629","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Jet Skiing","FacilityType":"Activity"},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Pier","FacilityType":"General "},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":9,"BeachName":"Blue Lagoon - Umgeni"}]},{"BeachId":35,"BeachName":"Country Club","Latitude":"-29.826834","Longitude":"31.037728","BeachQuality":[{"TestType":"E.coli","TestQuantity":"144","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"330","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Kite Sufing ","FacilityType":"Activity"},{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Sundays","Month":"May-October","Time":"08:00-17:00"},{"Day":"Holidays \u0026 Sundays","Month":"November-April","Time":"06:00-18:00"}],"BeachImages":[{"BeachImageId":16,"BeachName":"Country Club"}]},{"BeachId":36,"BeachName":"Dunes - Suncoast","Latitude":"-29.836715","Longitude":"31.036782","BeachQuality":[{"TestType":"E.coli","TestQuantity":"31","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"4","TestDate":"2019/07/16","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":18,"BeachName":"Dunes - Suncoast"}]},{"BeachId":37,"BeachName":"Laguna","Latitude":"-29.820466","Longitude":"31.038532","BeachQuality":[{"TestType":"E.coli","TestQuantity":"216","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"525","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"December","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":22,"BeachName":"Laguna"}]},{"BeachId":38,"BeachName":"North","Latitude":"-29.849094","Longitude":"31.038731","BeachQuality":[{"TestType":"E.coli","TestQuantity":"272","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"980","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Filtered Salt Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":26,"BeachName":"North"},{"BeachImageId":27,"BeachName":"North"}]},{"BeachId":39,"BeachName":"South","Latitude":"-29.855127","Longitude":"31.040406","BeachQuality":[{"TestType":"E.coli","TestQuantity":"417","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"381","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":29,"BeachName":"South"}]},{"BeachId":40,"BeachName":"Thekwini","Latitude":"-29.821753","Longitude":"31.038269","BeachQuality":[{"TestType":"E.coli","TestQuantity":"156","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"378","TestDate":"2019/07/16","TestGrade":"Moderate","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/orange-dot.png","GradeIcon":"/Content/Images/moderate_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Volleyball","FacilityType":"Activity"},{"Facility":"Change Rooms","FacilityType":"General "},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"May-October","Time":"08:00-17:00"},{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":30,"BeachName":"Thekwini"}]},{"BeachId":41,"BeachName":"Vetches","Latitude":"-29.867408","Longitude":"31.048074","BeachQuality":[{"TestType":"E.coli","TestQuantity":"214","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"124","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Sailing","FacilityType":"Activity"},{"Facility":"Diving Club","FacilityType":"Activity"},{"Facility":"Diving On Reef","FacilityType":"Activity"},{"Facility":"Ski Boat Club","FacilityType":"Activity"},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Ski Boat Launch","FacilityType":"Activity"}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":47,"BeachName":"Vetches"},{"BeachImageId":48,"BeachName":"Vetches"}]},{"BeachId":42,"BeachName":"Wedge ","Latitude":"-29.854061","Longitude":"31.040606","BeachQuality":[{"TestType":"E.coli","TestQuantity":"187","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"230","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Pier","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Fresh Water Pool","FacilityType":"Swimming"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"N/A","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":52,"BeachName":"Wedge "}]},{"BeachId":43,"BeachName":"UShaka","Latitude":"-29.866586","Longitude":"31.047068","BeachQuality":[{"TestType":"E.coli","TestQuantity":"294","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"211","TestDate":"2019/07/16","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Canoe And Surfboard Hire","FacilityType":"Activity"},{"Facility":"Diving","FacilityType":"Activity"},{"Facility":"Water Park","FacilityType":"Activity"},{"Facility":"Gondolas","FacilityType":"Activity"},{"Facility":"Disabled Access","FacilityType":"General "},{"Facility":"Dogs Allowed","FacilityType":"General "},{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Food Outlets","FacilityType":"Service"},{"Facility":"Lifeguards","FacilityType":"General "},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "},{"Facility":"Shark Nets","FacilityType":"General "},{"Facility":"Surfing","FacilityType":"Activity"},{"Facility":"Surf","FacilityType":"Swimming"},{"Facility":"Toilets","FacilityType":"General "}],"LifeguardSchedules":[{"Day":"Holidays \u0026 Weekends","Month":"May-October","Time":"08:00-17:00"},{"Day":"Holidays \u0026 Weekends","Month":"November-April","Time":"06:00-18:30"}],"BeachImages":[{"BeachImageId":45,"BeachName":"UShaka"},{"BeachImageId":46,"BeachName":"UShaka"}]},{"BeachId":44,"BeachName":"Casuerina(Tongaat)","Latitude":"-29.601800","Longitude":"31.165555","BeachQuality":[{"TestType":"E.coli","TestQuantity":"31","TestDate":"2019/07/11","TestGrade":"Excellent","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/blue-dot.png","GradeIcon":"/Content/Images/excellent_water_quality.jpeg"},{"TestType":"Enterococcus","TestQuantity":"240","TestDate":"2019/07/11","TestGrade":"Good","MarkerIcon":"http://maps.google.com/mapfiles/ms/icons/green-dot.png","GradeIcon":"/Content/Images/good_water_quality.jpeg"}],"BeachLitterQuality":[{"BeachLitterCount":"0","BeachLitterGrade":"Very Clean"}],"Facilities":[{"Facility":"Fishing","FacilityType":"Activity"},{"Facility":"Parking ","FacilityType":"General "},{"Facility":"Picnic Area","FacilityType":"General "}],"LifeguardSchedules":[],"BeachImages":[{"BeachImageId":14,"BeachName":"Casuerina(Tongaat)"},{"BeachImageId":15,"BeachName":"Casuerina(Tongaat)"}]}];
+            var allFacilities = [{"Selected":false,"Text":"All","Value":"0"},{"Selected":false,"Text":"Access Via A Stair Walkaway","Value":"1"},{"Selected":false,"Text":"Change Rooms","Value":"2"},{"Selected":false,"Text":"Disabled Access","Value":"3"},{"Selected":false,"Text":"Dogs Allowed","Value":"4"},{"Selected":false,"Text":"Lifeguards","Value":"5"},{"Selected":false,"Text":"Parking ","Value":"6"},{"Selected":false,"Text":"Picnic Area","Value":"7"},{"Selected":false,"Text":"Pier","Value":"9"},{"Selected":false,"Text":"Shark Nets","Value":"10"},{"Selected":false,"Text":"Boat Rides","Value":"11"},{"Selected":false,"Text":"Canoe And Surfboard Hire","Value":"12"},{"Selected":false,"Text":"Diving","Value":"13"},{"Selected":false,"Text":"Diving Club","Value":"14"},{"Selected":false,"Text":"Diving On Reef","Value":"15"},{"Selected":false,"Text":"Education Centre","Value":"16"},{"Selected":false,"Text":"Gondolas","Value":"17"},{"Selected":false,"Text":"Jet Skiing","Value":"18"},{"Selected":false,"Text":"Sailing","Value":"19"},{"Selected":false,"Text":"Kite Sufing ","Value":"20"},{"Selected":false,"Text":"Ski Boat Club","Value":"21"},{"Selected":false,"Text":"Snorkeling","Value":"22"},{"Selected":false,"Text":"Spear Fishing","Value":"23"},{"Selected":false,"Text":"Volleyball","Value":"24"},{"Selected":false,"Text":"Water Park","Value":"25"},{"Selected":false,"Text":"Camping","Value":"26"},{"Selected":false,"Text":"Fishing","Value":"27"},{"Selected":false,"Text":"Ski Boat Launch","Value":"28"},{"Selected":false,"Text":"Surfing","Value":"29"},{"Selected":false,"Text":"Filtered Salt Water Pool","Value":"30"},{"Selected":false,"Text":"Fresh Water Pool","Value":"31"},{"Selected":false,"Text":"Lagoon","Value":"32"},{"Selected":false,"Text":"Surf","Value":"33"},{"Selected":false,"Text":"Tidal Pools","Value":"34"},{"Selected":false,"Text":"Toilets","Value":"35"},{"Selected":false,"Text":"Food Outlets","Value":"36"},{"Selected":false,"Text":"Hotel","Value":"37"},{"Selected":false,"Text":"Restaurant","Value":"38"}];
+            var allFacilityTypes = [{"Selected":false,"Text":"All","Value":"0"},{"Selected":false,"Text":"General ","Value":"1"},{"Selected":false,"Text":"Activity","Value":"2"},{"Selected":false,"Text":"Swimming","Value":"3"},{"Selected":false,"Text":"Service","Value":"4"}];
+            var beachFacilities = [{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":31,"BeachName":"Addington","Longitude":"31.044341","Latitude":"-29.863387","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"Swimming","Facility":"Filtered Salt Water Pool"},{"Region":"South ","BeachId":14,"BeachName":"Amanzimtoti Main","Longitude":"30.890901","Latitude":"-30.049712","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":15,"BeachName":"Amanzimtoti Pipeline","Longitude":"30.898102","Latitude":"-30.041016","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Activity","Facility":"Kite Sufing "},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":25,"BeachName":"Ansteys","Longitude":"31.014792","Latitude":"-29.929349","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":32,"BeachName":"Battery","Longitude":"31.036919","Latitude":"-29.838101","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":33,"BeachName":"Bay Of Plenty","Longitude":"31.037065","Latitude":"-29.840189","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":1,"BeachName":"Beachwood","Longitude":"31.052454","Latitude":"-29.782574","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"North","BeachId":1,"BeachName":"Beachwood","Longitude":"31.052454","Latitude":"-29.782574","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":1,"BeachName":"Beachwood","Longitude":"31.052454","Latitude":"-29.782574","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"Activity","Facility":"Jet Skiing"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"General ","Facility":"Pier"},{"Region":"Central","BeachId":34,"BeachName":"Blue Lagoon - Umgeni","Longitude":"31.041134","Latitude":"-29.812504","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Activity","Facility":"Snorkeling"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Swimming","Facility":"Tidal Pools"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":27,"BeachName":"Brighton ","Longitude":"31.012636","Latitude":"-29.932881","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"Activity","Facility":"Kite Sufing "},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"Activity","Facility":"Surfing"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"Swimming","Facility":"Surf"},{"Region":"North","BeachId":2,"BeachName":"Umhlanga Rocks Bronze","Longitude":"31.092293","Latitude":"-29.717748","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":44,"BeachName":"Casuerina(Tongaat)","Longitude":"31.165555","Latitude":"-29.601800","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":44,"BeachName":"Casuerina(Tongaat)","Longitude":"31.165555","Latitude":"-29.601800","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":44,"BeachName":"Casuerina(Tongaat)","Longitude":"31.165555","Latitude":"-29.601800","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"Activity","Facility":"Kite Sufing "},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":35,"BeachName":"Country Club","Longitude":"31.037728","Latitude":"-29.826834","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"Activity","Facility":"Boat Rides"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"Swimming","Facility":"Tidal Pools"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":16,"BeachName":"Dakota (Umbogintwini)","Longitude":"30.933416","Latitude":"-30.011414","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":36,"BeachName":"Dunes - Suncoast","Longitude":"31.036782","Latitude":"-29.836715","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"Activity","Facility":"Kite Sufing "},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"Activity","Facility":"Diving"},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":28,"BeachName":"Garvies","Longitude":"31.031533","Latitude":"-29.912787","FacilityType":"Activity","Facility":"Surfing"},{"Region":"North","BeachId":4,"BeachName":"Glenashley","Longitude":"31.064111","Latitude":"-29.764417","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"North","BeachId":4,"BeachName":"Glenashley","Longitude":"31.064111","Latitude":"-29.764417","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":4,"BeachName":"Glenashley","Longitude":"31.064111","Latitude":"-29.764417","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":18,"BeachName":"Karridene","Longitude":"30.847808","Latitude":"-30.125314","FacilityType":"Activity","Facility":"Camping"},{"Region":"South ","BeachId":18,"BeachName":"Karridene","Longitude":"30.847808","Latitude":"-30.125314","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":18,"BeachName":"Karridene","Longitude":"30.847808","Latitude":"-30.125314","FacilityType":"Service","Facility":"Hotel"},{"Region":"South ","BeachId":18,"BeachName":"Karridene","Longitude":"30.847808","Latitude":"-30.125314","FacilityType":"Service","Facility":"Restaurant"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"Activity","Facility":"Kite Sufing "},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"Swimming","Facility":"Lagoon"},{"Region":"North","BeachId":5,"BeachName":"La Mercy","Longitude":"31.130990","Latitude":"-29.647782","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":37,"BeachName":"Laguna","Longitude":"31.038532","Latitude":"-29.820466","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"Swimming","Facility":"Filtered Salt Water Pool"},{"Region":"Central","BeachId":38,"BeachName":"North","Longitude":"31.038731","Latitude":"-29.849094","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":19,"BeachName":"Reunion","Longitude":"30.952287","Latitude":"-29.994652","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"Central","BeachId":39,"BeachName":"South","Longitude":"31.040406","Latitude":"-29.855127","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"Activity","Facility":"Volleyball"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":40,"BeachName":"Thekwini","Longitude":"31.038269","Latitude":"-29.821753","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":29,"BeachName":"Treasure","Longitude":"30.992820","Latitude":"-29.953642","FacilityType":"General ","Facility":"Access Via A Stair Walkaway"},{"Region":"South ","BeachId":29,"BeachName":"Treasure","Longitude":"30.992820","Latitude":"-29.953642","FacilityType":"Activity","Facility":"Education Centre"},{"Region":"South ","BeachId":29,"BeachName":"Treasure","Longitude":"30.992820","Latitude":"-29.953642","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"South ","BeachId":29,"BeachName":"Treasure","Longitude":"30.992820","Latitude":"-29.953642","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":29,"BeachName":"Treasure","Longitude":"30.992820","Latitude":"-29.953642","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"Activity","Facility":"Surfing"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"Swimming","Facility":"Tidal Pools"},{"Region":"North","BeachId":6,"BeachName":"Umdloti Main","Longitude":"31.117868","Latitude":"-29.671366","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"North","BeachId":7,"BeachName":"Umdloti South","Longitude":"31.113901","Latitude":"-29.679898","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":20,"BeachName":"Umgababa","Longitude":"30.834913","Latitude":"-30.145811","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Activity","Facility":"Surfing"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Swimming","Facility":"Tidal Pools"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"Swimming","Facility":"Surf"},{"Region":"North","BeachId":11,"BeachName":"Umhlanga Rocks Main","Longitude":"31.089530","Latitude":"-29.723537","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"Activity","Facility":"Diving"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"Swimming","Facility":"Tidal Pools"},{"Region":"South ","BeachId":21,"BeachName":"Umkomaas","Longitude":"30.803170","Latitude":"-30.199582","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":30,"BeachName":"Umlaas","Longitude":"30.979531","Latitude":"-29.968199","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":30,"BeachName":"Umlaas","Longitude":"30.979531","Latitude":"-29.968199","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Sailing"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Diving Club"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Diving On Reef"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Ski Boat Club"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":41,"BeachName":"Vetches","Longitude":"31.048074","Latitude":"-29.867408","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"North","BeachId":12,"BeachName":"Virginia","Longitude":"31.056536","Latitude":"-29.775720","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"North","BeachId":12,"BeachName":"Virginia","Longitude":"31.056536","Latitude":"-29.775720","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":12,"BeachName":"Virginia","Longitude":"31.056536","Latitude":"-29.775720","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"South ","BeachId":22,"BeachName":"Warner-Baggies","Longitude":"30.871674","Latitude":"-30.078798","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":23,"BeachName":"Warner","Longitude":"30.873476","Latitude":"-30.074490","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Pier"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"Swimming","Facility":"Fresh Water Pool"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":42,"BeachName":"Wedge ","Longitude":"31.040606","Latitude":"-29.854061","FacilityType":"General ","Facility":"Toilets"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Activity","Facility":"Spear Fishing"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Activity","Facility":"Fishing"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Parking "},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Activity","Facility":"Ski Boat Launch"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Activity","Facility":"Surfing"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"Swimming","Facility":"Surf"},{"Region":"North","BeachId":13,"BeachName":"Westbrook","Longitude":"31.170736","Latitude":"-29.592863","FacilityType":"General ","Facility":"Toilets"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Change Rooms"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"Activity","Facility":"Fishing"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Parking "},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"Activity","Facility":"Surfing"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"Swimming","Facility":"Filtered Salt Water Pool"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"Swimming","Facility":"Surf"},{"Region":"South ","BeachId":24,"BeachName":"Winkelspruit","Longitude":"30.861588","Latitude":"-30.096304","FacilityType":"General ","Facility":"Toilets"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Canoe And Surfboard Hire"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Diving"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Water Park"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Gondolas"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Disabled Access"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Dogs Allowed"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Fishing"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Service","Facility":"Food Outlets"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Lifeguards"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Parking "},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Picnic Area"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Shark Nets"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Activity","Facility":"Surfing"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"Swimming","Facility":"Surf"},{"Region":"Central","BeachId":43,"BeachName":"UShaka","Longitude":"31.047068","Latitude":"-29.866586","FacilityType":"General ","Facility":"Toilets"}];
+
+            function initialize() {
+                try{
+                    // Google has tweaked their interface somewhat - this tells the api to use that new UI
+                    google.maps.visualRefresh = true;
+                    var durban = new google.maps.LatLng(-29.859828, 31.087831);
+
+                    // These are options that set initial zoom level, where the map is centered globally to start, and the type of map to show
+                    var mapOptions = {
+                        zoom: 10,
+                        center: durban,
+                        mapTypeId: google.maps.MapTypeId.G_NORMAL_MAP
+                    };
+
+                    // This makes the div with id "map_canvas" a google map
+                    mainMap = new google.maps.Map(document.getElementById("map_canvas"), mapOptions);
+                    modalMap = new google.maps.Map(document.getElementById("modalMap"), mapOptions);
+
+                    $.each(currentBeaches, function(i,item){
+                        var beachLongitude = item.Longitude;
+                        var beachLatitude = item.Latitude;
+
+                        if(beachLongitude && beachLatitude !== null){
+                            var beachCoordinates = new google.maps.LatLng(beachLatitude, beachLongitude);
+
+                            var beachMarker = new google.maps.Marker({
+                                position: beachCoordinates,
+                                map: mainMap,
+                                title: item.BeachName
+                            });
+
+                            beachMarker.setIcon(item.BeachQuality[0].MarkerIcon);
+                            mainMapMarkers.push({BeachName: item.BeachName, BeachMarker: beachMarker});
+
+                            var beachInfowindow = new google.maps.InfoWindow({
+                                content: "<div class='infoDiv'><h4>" + item.BeachName + "</h4>" +
+                                    "<br/><div><h5>Click <a href='#' onclick='loadInfoWindowContent("+item.BeachId+");'>here</a>" +
+                                " for detailed beach information</h5></div></div>"
+                            });
+
+                            mapInfoWindows.push(beachInfowindow);
+
+                            google.maps.event.addListener(beachMarker, 'click', function () {
+                                closeMapInfoWindows();
+                                beachInfowindow.open(mainMap, beachMarker);
+                            });
+                        }
+                    });
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function loadBeachImages(beachImages){
+                try{
+                    for(var i = 0, il = beachImages.length; i<il;i++){
+                        var beachName = beachImages[i].BeachName.toString().replace(/ /g,'');
+                        var beachId = beachImages[i].BeachImageId;
+                        var imageLocation = ("/Home/ViewBeachImage/"+beachId).trim();
+
+                        $("#imageLinks").append("<a id='link' href="+imageLocation+" title="+beachName+" data-gallery>"+
+                        "<img src="+imageLocation+" width='50' height='50'></a>");
+                    }
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function closeMapInfoWindows(){
+                try{
+                    for(var i = 0, il = mapInfoWindows.length; i<il; i++){
+                        mapInfoWindows[i].close();
+                    }
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function resetMainMapMarkers(){
+                try{
+                    for(var i = 0, il = mainMapMarkers.length; i<il; i++){
+                        mainMapMarkers[i].BeachMarker.setVisible(true);
+                    }
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function clearModalMapMarkers(){
+                try{
+                    for(var i = 0, il = modalMapMarkers.length; i<il; i++){
+                        modalMapMarkers[i].setMap(null);
+                    }
+                    modalMapMarkers.length = 0;
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function loadInfoWindowContent(beachId){
+                try{
+                    var beachContent = $.grep(currentBeaches,function(e){
+                        return e.BeachId == beachId
+                    });
+
+                    $('#facilityTable').bootstrapTable('destroy');
+                    $('#lifeguardTable').bootstrapTable('destroy');
+                    $('#waterQualityTable').bootstrapTable('destroy');
+                    $('#litterQualityTable').bootstrapTable('destroy');
+
+                    if(beachContent.length > 0){
+                        loadBeachImages(beachContent[0].BeachImages);
+                        $('#beachModalTitle').html(beachContent[0].BeachName);
+                        $('#beachInfoModal').modal('show');
+                        clearModalMapMarkers();
+
+                        var beachCoordinates = new google.maps.LatLng(beachContent[0].Latitude,
+                            beachContent[0].Longitude);
+
+                        var beachMarker = new google.maps.Marker({
+                            position: beachCoordinates,
+                        });
+
+                        beachMarker.setMap(modalMap);
+                        beachMarker.setIcon(beachContent[0].BeachQuality[0].MarkerIcon);
+
+                        modalMapMarkers.push(beachMarker);
+                        modalMap.setCenter(beachMarker.getPosition());
+
+                        $('#facilityTable').bootstrapTable({
+                            data: beachContent[0].Facilities
+                        });
+
+                        $('#lifeguardTable').bootstrapTable({
+                            data: beachContent[0].LifeguardSchedules
+                        });
+
+                        $('#waterQualityTable').bootstrapTable({
+                            data: beachContent[0].BeachQuality
+                        });
+
+                        for(var i = 0, il = beachContent[0].BeachQuality.length; i<il;i++){
+                            var gradeIcon = beachContent[0].BeachQuality[i].GradeIcon;
+                            gradeIcon = gradeIcon.toString().trim();
+
+                            $('#waterQualityTable').bootstrapTable('updateRow', {
+                                index: i,
+                                row: {
+                                    Image: "<img src='"+gradeIcon+"' />"
+                                }
+                            });
+                        }
+
+                        $('#litterQualityTable').bootstrapTable({
+                            data: beachContent[0].BeachLitterQuality
+                        });
+                    }
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function resizeMap() {
+                try{
+                    if(typeof modalMap =="undefined") return;
+                    setTimeout( function(){resizingMap();} , 400);
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+
+            function resizingMap() {
+                try{
+                    if(typeof modalMap =="undefined") return;
+                    var center = modalMap.getCenter();
+                    google.maps.event.trigger(modalMap, "resize");
+                    modalMap.setCenter(center);
+                }
+                catch(e){
+                    alert(e);
+                }
+            }
+        </script>
+    </section>
+
+
+</body>
+</html>
+
+
+
+
+
+
+

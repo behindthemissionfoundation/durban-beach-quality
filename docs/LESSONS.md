@@ -49,3 +49,9 @@ covered by a test that names the lesson.
 - L23. CWQM's `model.py` needs NumPy < 2.3.
 - L24. Lab results barely move CWQM (its filter trusts high readings least). Not a replay bug.
 - L25. CWQM has no licence: run it only on a copy, never its `main.py` without `WOZA_DRY_RUN=1`, never copy its code or values.
+
+## Archive search (2026-12-17)
+- L26. Before 2021 the same results app ran at `http://www.durban.gov.za:153/` with the same `currentBeaches` data, so the page reader reads 2019–2020 copies unchanged.
+- L27. 2008–2010 city pages hold weekly E. coli and Enterococcus counts in a different table layout; 2010–2016 pages hold only a colour rating per beach (no counts, no dates). Both need their own reader (source `city_site_old`).
+- L28. Common Crawl cuts files off at 1 MiB, so large PDFs from it are unreadable. Get full copies from web.archive.org, which refuses the cloud machine but not a home computer (`tools/wayback`).
+- L29. The city's old results sheet lived at one address (`storage/PDF Documents/Beaches_Pools.pdf`) and was overwritten each week; every archived copy may be a different week.
