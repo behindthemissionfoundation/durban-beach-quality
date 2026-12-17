@@ -1,9 +1,11 @@
+import httpx
 from typer.testing import CliRunner
 
 from swimrisk import cli
 from swimrisk.archive import Archive
 
 runner = CliRunner()
+_REAL_CLIENT = httpx.Client
 
 
 def test_check_config():
@@ -30,3 +32,37 @@ def test_import_then_verify(tmp_path, monkeypatch):
     r = runner.invoke(cli.app, ["archive", "verify"])
     assert r.exit_code == 1
     assert "changed: pdf/a.pdf" in r.output
+
+
+def _fake_client(handler):
+    def make(**kwargs):
+        kwargs.pop("follow_redirects", None)
+        return _REAL_CLIENT(transport=httpx.MockTransport(handler), **kwargs)
+
+    return make
+
+
+def test_inputs_fetch(tmp_path, monkeypatch):
+    def handler(request):
+        start = request.url.params["start_date"]
+        return httpx.Response(200, json={"daily": {"time": [start], "river_discharge": [1.5]}})
+
+    monkeypatch.setattr(cli, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(cli.httpx, "Client", _fake_client(handler))
+    r = runner.invoke(
+        cli.app,
+        ["inputs", "fetch", "--dataset", "river", "--until", "2008-01-01", "--max-requests", "3", "--pause", "0"],
+    )
+    assert r.exit_code == 0, r.output
+    assert "Stored 3 files; 5 still to fetch." in r.output
+
+    limited = _fake_client(lambda request: httpx.Response(429))
+    monkeypatch.setattr(cli.httpx, "Client", limited)
+    r = runner.invoke(cli.app, ["inputs", "fetch", "--dataset", "river", "--until", "2008-01-01"])
+    assert r.exit_code == 2
+    assert "allowance" in r.output
+
+
+def test_inputs_fetch_rejects_unknown_dataset():
+    r = runner.invoke(cli.app, ["inputs", "fetch", "--dataset", "nope"])
+    assert r.exit_code != 0

@@ -19,6 +19,7 @@ from pydantic import BaseModel, ConfigDict, Field, PositiveInt, model_validator
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_DIR = REPO_ROOT / "config"
 RAW_DIR = REPO_ROOT / "data" / "raw"
+CACHE_DIR = REPO_ROOT / "data" / "cache"  # re-fetchable inputs: checked like raw files, kept out of git
 
 
 class _Strict(BaseModel):

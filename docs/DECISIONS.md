@@ -48,3 +48,13 @@ rebuild and restructure is allowed. No deadline: get it right.
 - Still ask before anything public, anything sent to other people or organisations, or anything that costs money.
 - Ask as many questions as needed; make no assumptions.
 - Explain to Andrew in plain, non-technical language: the problem, the cause, how to tackle it, the solution.
+
+## Weather, ocean and river data (decided by Claude, 2026-12-17)
+- Source: Open-Meteo (CC BY 4.0; free for non-commercial use, which covers the foundation). Datasets and river cells
+  are in config/inputs.toml.
+- Storage: replies are kept unchanged and fingerprinted like the city files, but in `data/cache/`, on the servers and
+  not in git. Why: they are large (tens of MB a year, growing) and Open-Meteo can supply them again at any time,
+  whereas the city's pages disappear. Only here may an incomplete download (the current year) be replaced by a fuller one.
+- Two kinds of weather: "forecast" (what was predicted at the time; used for testing and live use) and "reanalysis"
+  (corrected afterwards; used only to train on years before 2022, never as if known on the day).
+- If the free allowance proves too small on the servers, a paid Open-Meteo plan is an option: Claude will ask first.

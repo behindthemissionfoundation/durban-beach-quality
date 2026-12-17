@@ -78,9 +78,14 @@ def fingerprint(path: Path) -> str:
 class Archive:
     """The archive folder and its manifest."""
 
-    def __init__(self, root: Path = RAW_DIR) -> None:
-        """Open the archive at ``root`` (default: data/raw)."""
+    def __init__(self, root: Path = RAW_DIR, *, refetchable: bool = False) -> None:
+        """Open the archive at ``root`` (default: data/raw).
+
+        ``refetchable`` marks a cache of files that can be downloaded again at any time (data/cache): only there may a
+        file be discarded, and only to replace an incomplete download with a fuller one.
+        """
         self.root = root
+        self.refetchable = refetchable
         self.manifest_path = root / MANIFEST_NAME
         self._entries: dict[str, Entry] = {}
         if self.manifest_path.exists():
@@ -165,6 +170,14 @@ class Archive:
         with path.open("xb") as f:  # "x": fail rather than overwrite if the file appears meanwhile
             f.write(content)
         return self.register(rel, source, url=url, retrieved_at=retrieved_at, note=note)
+
+    def discard(self, rel: str) -> None:
+        """Remove a file and its entry. Allowed only in a refetchable cache; raw files are never deleted."""
+        if not self.refetchable:
+            raise ArchiveError("raw files are never deleted")
+        if self._entries.pop(rel, None) is None:
+            raise ArchiveError(f"not listed: {rel}")
+        self._abs(rel).unlink(missing_ok=True)
 
     def files_on_disk(self) -> Iterable[str]:
         """Every regular file under the archive folder except the manifest, as relative paths."""

@@ -20,3 +20,5 @@ node_modules/
 .DS_Store
 # Archive temp files
 data/raw/*.tmp
+# Re-fetchable inputs (weather, ocean, rivers): kept on the servers, not in git (docs/DECISIONS.md)
+data/cache/

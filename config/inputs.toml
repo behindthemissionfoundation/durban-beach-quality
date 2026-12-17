@@ -1,0 +1,105 @@
+# Weather, ocean and river inputs fetched from Open-Meteo (source "open_meteo" in sources.toml).
+# Raw replies are archived unchanged under data/raw/open_meteo/<dataset>/.
+# A full past year is fetched once and never again; the current year is refetched with the fetch date in its name.
+
+[datasets.weather_forecast]
+# Joined first hours of past forecasts: close to what a live system knew at the time (STANDARDS 1.3).
+url = "https://historical-forecast-api.open-meteo.com/v1/forecast"
+step = "hourly"
+variables = ["precipitation", "wind_speed_10m", "wind_direction_10m", "surface_pressure", "cloud_cover"]
+first_date = 2022-01-01
+hindsight = false
+
+[datasets.weather_reanalysis]
+# ERA5 reanalysis: corrected after the fact. Longer history (before 2022), but it uses hindsight:
+# allowed for training on old years, never as if it had been known on the day.
+url = "https://archive-api.open-meteo.com/v1/archive"
+step = "hourly"
+variables = ["precipitation", "wind_speed_10m", "wind_direction_10m", "surface_pressure", "cloud_cover"]
+first_date = 2008-01-01
+hindsight = true
+
+[datasets.marine]
+# Waves and surface currents. Sea temperature and sea level are empty off Durban, so they are not asked for.
+url = "https://marine-api.open-meteo.com/v1/marine"
+step = "hourly"
+variables = ["wave_height", "wave_direction", "wave_period", "ocean_current_velocity", "ocean_current_direction"]
+first_date = 2008-01-01
+hindsight = true
+
+[datasets.river]
+# GloFAS modelled daily river flow (m3/s) on a 0.05 degree grid; modelled, not gauged.
+url = "https://flood-api.open-meteo.com/v1/flood"
+step = "daily"
+variables = ["river_discharge"]
+first_date = 2008-01-01
+hindsight = true
+
+# River cells. GloFAS works on a 0.05 degree grid (about 5 km), so the cell at a river's mouth is often empty and
+# neighbouring small rivers can share a cell. Each cell below was chosen on 2026-12-17 by probing cells near the mouth
+# and taking the one with the river's main flow (2022 mean given). "probed" = matches the expected river;
+# "unclear" = check on a map before relying on it (lesson L30).
+
+[[rivers]]
+id = "mgeni"
+name = "uMngeni (Umgeni)"
+lat = -29.825
+lon = 30.975
+cell = "probed"
+note = "Main channel (mean 59 m3/s in 2022). The cell at -29.775 carries only a side stream."
+
+[[rivers]]
+id = "mlazi"
+name = "uMlazi"
+lat = -29.975
+lon = 30.925
+cell = "probed"
+note = "Largest flow near the mouth (mean 12 m3/s)."
+
+[[rivers]]
+id = "mbokodweni"
+name = "Mbokodweni"
+lat = -30.025
+lon = 30.825
+cell = "unclear"
+note = "The model joins it with uMlazi near the coast; this cell is upstream (mean 6 m3/s)."
+
+[[rivers]]
+id = "mhlanga"
+name = "uMhlanga"
+lat = -29.725
+lon = 31.025
+cell = "unclear"
+note = "Small river; the model may not represent it (mean 2 m3/s)."
+
+[[rivers]]
+id = "mdloti"
+name = "Mdloti"
+lat = -29.675
+lon = 31.075
+cell = "probed"
+note = "Mean 8 m3/s."
+
+[[rivers]]
+id = "tongati"
+name = "Tongati"
+lat = -29.575
+lon = 31.125
+cell = "probed"
+note = "Mean 8 m3/s."
+
+[[rivers]]
+id = "lovu"
+name = "Lovu"
+lat = -30.125
+lon = 30.825
+cell = "probed"
+note = "Mean 11 m3/s; the larger cell nearby is the Mkomazi."
+
+[[rivers]]
+id = "mkomazi"
+name = "Mkomazi"
+lat = -30.175
+lon = 30.675
+cell = "probed"
+note = "Mean 82 m3/s."

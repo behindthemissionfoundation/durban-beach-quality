@@ -4,12 +4,17 @@ from __future__ import annotations
 
 import datetime as dt
 import re
+from typing import Annotated
 
+import httpx
 import structlog
 import typer
 
 from swimrisk.archive import Archive
-from swimrisk.settings import load_settings, load_sources
+from swimrisk.beaches import register
+from swimrisk.inputs import inputs
+from swimrisk.settings import CACHE_DIR, load_settings, load_sources
+from swimrisk.sources import open_meteo
 
 app = typer.Typer(help="Beach water-quality engine for Durban.", no_args_is_help=True)
 archive_app = typer.Typer(help="The raw-file archive.", no_args_is_help=True)
@@ -66,3 +71,37 @@ def archive_import_legacy() -> None:
     archive.save()
     log.info("archive.import_legacy", added=added, total=len(archive.entries))
     typer.echo(f"Listed {added} files; the archive now lists {len(archive.entries)}.")
+
+
+inputs_app = typer.Typer(help="Weather, ocean and river inputs.", no_args_is_help=True)
+app.add_typer(inputs_app, name="inputs")
+
+
+@inputs_app.command("fetch")
+def inputs_fetch(
+    dataset: Annotated[list[str] | None, typer.Option(help="Dataset id(s); default all.")] = None,
+    until: Annotated[str | None, typer.Option(help="Last day (YYYY-MM-DD); default yesterday (UTC).")] = None,
+    max_requests: Annotated[int, typer.Option(min=1, help="Stop after this many downloads.")] = 200,
+    pause: Annotated[float, typer.Option(min=0, help="Seconds between downloads.")] = 2.0,
+) -> None:
+    """Download missing Open-Meteo inputs into data/cache. Safe to stop and run again."""
+    cfg = inputs()
+    chosen = dataset or sorted(cfg.datasets)
+    unknown = sorted(set(chosen) - set(cfg.datasets))
+    if unknown:
+        raise typer.BadParameter(f"unknown dataset(s): {', '.join(unknown)}")
+    now = dt.datetime.now(dt.UTC)
+    last = dt.date.fromisoformat(until) if until else now.date() - dt.timedelta(days=1)
+    chunks = [
+        c for d in chosen for c in open_meteo.plan(d, cfg.datasets[d], open_meteo.points_for(d, cfg, register()), last)
+    ]
+    archive = Archive(CACHE_DIR, refetchable=True)
+    with httpx.Client(timeout=120, headers={"User-Agent": open_meteo.USER_AGENT}, follow_redirects=False) as client:
+        stored, limited = open_meteo.run(
+            archive, client, cfg.datasets, chunks, now=now, max_requests=max_requests, pause=pause
+        )
+    left = sum(1 for _ in open_meteo.needed(archive, chunks))
+    typer.echo(f"Stored {stored} files; {left} still to fetch.")
+    if limited:
+        typer.echo("Open-Meteo's free allowance is used up for now; run again later to carry on.", err=True)
+        raise typer.Exit(code=2)

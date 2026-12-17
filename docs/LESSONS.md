@@ -55,3 +55,11 @@ covered by a test that names the lesson.
 - L27. 2008–2010 city pages hold weekly E. coli and Enterococcus counts in a different table layout; 2010–2016 pages hold only a colour rating per beach (no counts, no dates). Both need their own reader (source `city_site_old`).
 - L28. Common Crawl cuts files off at 1 MiB, so large PDFs from it are unreadable. Get full copies from web.archive.org, which refuses the cloud machine but not a home computer (`tools/wayback`).
 - L29. The city's old results sheet lived at one address (`storage/PDF Documents/Beaches_Pools.pdf`) and was overwritten each week; every archived copy may be a different week.
+
+## Weather, ocean and rivers (2026-12-17)
+- L30. River flow (GloFAS via Open-Meteo) is on a ~5 km grid: the cell at a mouth is often empty, and neighbouring
+  small rivers can share one cell. The uMngeni cell first noted (-29.775, 30.975) is a side stream (~2 m3/s); the main
+  channel is at -29.825, 30.975 (~59 m3/s). Every river cell is chosen by probing and recorded in config/inputs.toml.
+- L31. Open-Meteo's free daily limit is shared by everyone behind the cloud machine's address and can run out early in
+  the day. The fetcher stops cleanly and resumes; the servers will have their own address.
+- L32. Off Durban, Open-Meteo's marine sea temperature and sea level are empty; waves and currents have values.
