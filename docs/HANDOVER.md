@@ -101,8 +101,10 @@ or spills. Unsafe results fell to 2–4% a month from December 2025 to August 20
    v1 stays live. To rerun: `git -C ../durban-beach-quality-data pull`, then in `engine/`
    `uv run swimrisk archive merge --cache ../../durban-beach-quality-data/cache` and
    `uv run swimrisk evaluate run --trial-v2` (writes `reports/evaluation-v2-trial-<date>.md`; the site is unchanged).
-2. **Next: spill data** (Andrew's top data priority, and L46 says it is where the next gain must come from): public
-   sources first, PAIA last.
+2. **Spill data, 18 December 2026: public reports tried as a forecast input, not adopted (L47,
+   docs/research/spill-signal-2026-12-18.md).** Waiting on Andrew to choose the next step: (a) a public spill notice
+   on the Swim page from the daily news feeds, or (b) a PAIA request draft for the city's overflow and pump-station
+   logs (draft only; Andrew decides when, by DECISIONS).
 3. Later:
    - isiZulu and Afrikaans;
    - monitoring and alerts if the forecast service fails;

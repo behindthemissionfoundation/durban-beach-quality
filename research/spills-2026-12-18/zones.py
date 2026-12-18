@@ -1,0 +1,21 @@
+# Where the water goes: place names (rivers, suburbs upstream, works, beaches) -> the beaches they reach.
+ZONES = {
+ "tongati": (["westbrook","casuerina-tongaat","la-mercy"],
+   ["Tongati","Tongaat","Westbrook","Casuerina","Casuarina","Hazelmere","Zwelisha","Tongaat Central","Tongaat Wastewater","La Mercy","Desainager","Genazzano"]),
+ "mdloti": (["la-mercy","umdloti-tidal-area","umdloti-main","umdloti-south"],
+   ["Umdloti","uMdloti","Mdloti","Verulam","Umdloti Wastewater","Verulam Wastewater","Waterloo","Ottawa","La Mercy"]),
+ "ohlanga": (["umdloti-south","umhlanga-rocks-bronze","umhlanga-rocks-main","umhlanga-rocks-grannys-pool","umhlanga-rocks-lighthouse","glenashley"],
+   ["uMhlanga","Umhlanga","Ohlanga","Ohlange","Blackburn","Cornubia","Phoenix","Mount Edgecombe","Mt Edgecombe","Bronze Beach","Bronze Bay","Lighthouse Beach","Granny's Pool","Grannys Pool","Umhlanga Wastewater","Phoenix Wastewater","Sibaya","Hawaan","Prestondale","Herrwood","Somerset Park","Sunningdale","Umhlanga Ridge","Umhlanga Rocks","Mhlanga","La Lucia","Glenashley"]),
+ "mgeni": (["glenashley","virginia","beachwood","blue-lagoon-umgeni","laguna","thekwini","country-club"],
+   ["Umgeni","uMngeni","Mngeni","Palmiet","Sea Cow Lake","Blue Lagoon","Beachwood","Durban North","La Lucia","Virginia","Glenashley","Northern Wastewater","Northern WWTW","Northern Works","KwaMashu","Newlands","Westville","Pinetown","New Germany","Clare Estate","Reservoir Hills","Springfield","Briardene","Effingham","Avoca","Riverside","Kenville","Umgeni Park","Ntuzuma","Inanda","Redhill","Red Hill","Greenwood Park","Duffs Road","Glen Anil","Glenhills","KwaDabeka","Clermont","Hillcrest","Kloof","Gillitts","Waterfall","Mariannhill","Marianhill","Msunduzi","Umsunduzi","Laguna","Country Club","Kranskloof","Asherville","Sydenham","Overport","Puntans Hill","Parlock","Westville stream"]),
+ "central": (["laguna","thekwini","country-club","dunes-suncoast","battery","bay-of-plenty","north","wedge","south","addington","ushaka","vetches","point"],
+   ["Golden Mile","beachfront","North Beach","South Beach","Addington","uShaka","Ushaka","Point","Battery Beach","Bay of Plenty","Snake Park","Dairy Beach","Wedge Beach","Vetch","Vetchies","Central Works","Central Wastewater","Central Sea Outfall","Durban harbour","Durban Harbour","Durban port","Durban Bay","Bayhead","Congella","Maydon Wharf","Wilsons Wharf","Wilson's Wharf","Umbilo","Umhlatuzana","Mhlatuzana","Umkhumbane","Mkhumbane","Cato Manor","Berea","Glenwood","Durban CBD","Greyville","Mahatma Gandhi","Suncoast","Esplanade","Margaret Mncadi","Victoria Embankment","Rossburgh","Sea View","Seaview","Bellair","Sherwood","Mayville","Chesterville","Umbilo Wastewater","Umhlatuzana Wastewater","Glenmore","Musgrave","Morningside","Windermere","Stamford Hill","Essenwood","Bulwer","Queensburgh","Malvern","Escombe","Northdene","Moseley","Cowies Hill","Cowie's Hill","Hatton Estate","Kenneth Gardens","Quarry Road","Warwick","Umgeni Road"]),
+ "bluff": (["garvies","ansteys","ansteys-right-side-of-pools","brighton","treasure"],
+   ["Bluff","Garvies","Ansteys","Anstey's","Brighton","Treasure Beach","Wentworth","Fynnland","Southern Works","Southern Wastewater","Southern Sea Outfall","Merebank","Jacobs","Clairwood","Mobeni","Silverglen","Grosvenor"]),
+ "mlazi": (["treasure","umlaas","reunion","isipingo","dakota-umbogintwini"],
+   ["Umlaas","Umlazi","Mlazi","Isipingo","Reunion","Prospecton","Lamontville","Chatsworth","Mbokodweni","Umbokodweni","Umbogintwini","Dakota","Lotus Park","Montclair","Woodlands","Yellowwood Park","Shallcross","Isipingo Wastewater","Umbumbulu","Klaarwater","KwaNdengezi","Dassenhoek","Hammarsdale","Mpumalanga","Shallcross","Merewent"]),
+ "toti": (["dakota-umbogintwini","amanzimtoti-pipeline","amanzimtoti-main","doonside","warner","winklespruit-beach","karridene"],
+   ["Amanzimtoti","Toti","Manzimtoti","Pipeline Beach","Inyoni","Warner Beach","Warner","Doonside","Kingsburgh","Athlone Park","Winklespruit","St Winifred","Amanzimtoti Wastewater","Kingsburgh Wastewater","Illovo","Karridene","Nkomba","Ezimbokodweni","Arbouretum"]),
+ "south": (["karridene","umgababa","umkomaas"],
+   ["Lovu","Msimbazi","Umgababa","Folweni","Magabeni","Umkomaas","Mkomazi","Umkomazi","Clansthal","Craigieburn","Illovo","Widenham","Ilfracombe","Karridene"]),
+}

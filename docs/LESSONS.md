@@ -114,3 +114,8 @@ covered by a test that names the lesson.
   day before) scored 0.548-0.567. So better rain forecasts or river flow will not help on their own: the next gain
   must come from spill and sewer information. v1 stays live; v2's code (`weather.py`, `model_v2.py`) is kept for
   later models (`swimrisk evaluate run --trial-v2`).
+- L47. Public spill reports, linked to beaches by river area, carry a signal alone (21% unsafe after a report in the
+  area's last 7 days, against 15%, from April 2023) but do not improve Engine v1 on the bench (nine variants, lead 0
+  penalty 0.521-0.570 against 0.528, Brier always worse). v1's beach record already holds most of it. See
+  docs/research/spill-signal-2026-12-18.md. Use reports as a public spill notice, not as a forecast input; the model
+  needs the city's own overflow and pump-station logs.
