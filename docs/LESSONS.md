@@ -105,3 +105,12 @@ covered by a test that names the lesson.
 - L45. Engine v1 alone could call a beach "lower risk" just after an unsafe test (Garvies, 520, on 10 December 2026).
   A safety rule, never below the warning line while the last published result is unsafe, also scores better on the
   bench (penalty 0.528 against 0.539; central beaches 0.597 against 0.652, at lead 0). It is part of Engine v1.
+- L46. Rain did not improve the forecast (18 December 2026, `reports/evaluation-v2-trial-2026-12-18.md`). Engine v2
+  (v1 plus rain in the 24 hours, 1-3 days and 3-7 days before 06:00 on the issue day, from the forecast-time weather
+  record) scored worse than v1 at every lead (lead 0 penalty 0.536 against 0.528; leads 1-3 worse by 0.016-0.027).
+  Unsafe results are more common after 5-15 mm of rain (28% against 16% after a dry night), but v1's inputs already
+  carry most of it. Four other variants (rain weights fitted on 2022+ only, one or two rain windows, a heavy-rain flag)
+  scored 0.535-0.566. Even a hindsight upper bound (the real rain up to 10:00 on the sampling day, GloFAS river flow the
+  day before) scored 0.548-0.567. So better rain forecasts or river flow will not help on their own: the next gain
+  must come from spill and sewer information. v1 stays live; v2's code (`weather.py`, `model_v2.py`) is kept for
+  later models (`swimrisk evaluate run --trial-v2`).

@@ -96,15 +96,13 @@ The bootstrap ranges overlap: **nothing is proven yet**. Engine v1 uses only pas
 or spills. Unsafe results fell to 2–4% a month from December 2025 to August 2026 (cause unknown, L42).
 
 ## Next work (in order)
-1. **Weather into the engine (task #5).**
-   - Server 2 downloads marine, forecast and reanalysis weather. `deploy/publish-data.sh` pushes the cache to the data
-     repo. Open-Meteo is rate-limited from this container, so get weather via the data repo.
-   - Commands:
-     - `git -C ../durban-beach-quality-data pull`
-     - `uv run swimrisk archive merge --cache ../durban-beach-quality-data/cache`
-     - `archive merge` for raw
-   - Then build **Engine v2** (rain, river flow, swell). It must beat v1 on the bench before it replaces v1.
-2. Spill data (Andrew's top data priority): public sources first, PAIA last.
+1. **Done 18 December 2026: weather tried, not adopted (L46).** Engine v2 (v1 plus rain before 06:00) scored worse
+   than v1 at every lead, and even a hindsight upper bound (real rain on the sampling day, river flow) did not help.
+   v1 stays live. To rerun: `git -C ../durban-beach-quality-data pull`, then in `engine/`
+   `uv run swimrisk archive merge --cache ../../durban-beach-quality-data/cache` and
+   `uv run swimrisk evaluate run --trial-v2` (writes `reports/evaluation-v2-trial-<date>.md`; the site is unchanged).
+2. **Next: spill data** (Andrew's top data priority, and L46 says it is where the next gain must come from): public
+   sources first, PAIA last.
 3. Later:
    - isiZulu and Afrikaans;
    - monitoring and alerts if the forecast service fails;

@@ -15,7 +15,8 @@ from __future__ import annotations
 
 import datetime as dt
 import math
-from collections.abc import Iterable, Sequence
+from collections.abc import Callable, Iterable, Sequence
+from dataclasses import dataclass
 
 from pydantic import BaseModel, ConfigDict
 
@@ -43,6 +44,9 @@ FEATURES = (
 
 
 _LAST_UNSAFE = FEATURES.index("last result unsafe")
+
+Featurize = Callable[[str, dt.date, dt.date, Knowledge], list[float]]
+"""(beach, issue day, target day, knowledge) -> inputs. Later versions keep version 1's inputs first."""
 
 
 def _logit(p: float) -> float:
@@ -167,17 +171,25 @@ def fit_logistic(xs: Sequence[Sequence[float]], ys: Sequence[bool], ridge: float
     return w
 
 
-def train(days: Iterable[BeachDay], k: Knowledge, before: dt.date, lead: int) -> Model:
+def train(
+    days: Iterable[BeachDay],
+    k: Knowledge,
+    before: dt.date,
+    lead: int,
+    featurize: Featurize = features,
+    version: str = VERSION,
+) -> Model:
     """Fit on every result published before ``before``, each seen as it would have been ``lead`` days ahead."""
     rows = [d for d in days if d.public_by < before and d.day >= FIRST_TRAINING_DAY]
     if not rows or all(d.unsafe for d in rows) or not any(d.unsafe for d in rows):
         raise ValueError("training needs both safe and unsafe results")
-    xs = [features(d.beach_id, d.day - dt.timedelta(days=lead), d.day, k) for d in rows]
+    xs = [featurize(d.beach_id, d.day - dt.timedelta(days=lead), d.day, k) for d in rows]
     cols = list(zip(*xs, strict=True))
     mean = [sum(c) / len(c) for c in cols]
     scale = [max(math.sqrt(sum((v - m) ** 2 for v in c) / len(c)), 1e-9) for c, m in zip(cols, mean, strict=True)]
     scaled = [[(v - m) / s for v, m, s in zip(x, mean, scale, strict=True)] for x in xs]
     return Model(
+        version=version,
         trained_before=before,
         lead=lead,
         rows=len(rows),
@@ -188,21 +200,44 @@ def train(days: Iterable[BeachDay], k: Knowledge, before: dt.date, lead: int) ->
     )
 
 
+@dataclass(frozen=True)
+class Variant:
+    """An engine version for the test bench.
+
+    ``train_features`` may use hindsight inputs to fill years the forecast-time record does not cover;
+    ``score_features`` must use only what was known at the forecast time (docs/EVALUATION.md, section 2).
+    """
+
+    name: str
+    version: str
+    train_features: Featurize
+    score_features: Featurize
+
+
+V1 = Variant(NAME, VERSION, features, features)
+
+
 def walk_forward(
-    days: list[BeachDay], k: Knowledge, fold_list: Sequence[Fold], leads: Iterable[int], floor: float
+    days: list[BeachDay],
+    k: Knowledge,
+    fold_list: Sequence[Fold],
+    leads: Iterable[int],
+    floor: float,
+    variant: Variant | None = None,
 ) -> list[Forecast]:
     """Score the engine like the yardsticks: retrained at the start of every half-year on earlier results only."""
+    v = variant or V1
     out: list[Forecast] = []
     leads = list(leads)
     for fold in fold_list:
         scored = [d for d in days if fold.start <= d.day <= fold.end]
         for lead in leads:
-            model = train(days, k, fold.start, lead)
+            model = train(days, k, fold.start, lead, v.train_features, v.version)
             for d in scored:
-                x = features(d.beach_id, d.day - dt.timedelta(days=lead), d.day, k)
+                x = v.score_features(d.beach_id, d.day - dt.timedelta(days=lead), d.day, k)
                 out.append(
                     Forecast(
-                        forecaster=NAME,
+                        forecaster=v.name,
                         lead=lead,
                         fold=fold.name,
                         beach_id=d.beach_id,

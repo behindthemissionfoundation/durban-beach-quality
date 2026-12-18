@@ -158,7 +158,13 @@ def write(
         + ".",
         "- CWQM: replayed on a copy for past sampling dates; it covers {cwqm_n} of these beach-days (6 central beaches,"
         " same day only). It is compared with everything else on exactly those beach-days in its own section.",
-        "- Hindsight inputs: none. Every forecast here uses only published lab results and statuses.",
+        "- Hindsight inputs: none. Every forecast here uses only published lab results and statuses"
+        + (
+            "; Engine v2 also uses the rain recorded before 06:00 on the issue day (forecast-time weather record)."
+            " Its training on years before 2022 uses reanalysis rain, which section 2 allows for training only."
+            if any(f.forecaster == "Engine v2" for f in forecasts)
+            else "."
+        ),
         "- The city open/closed status is scored only on beach-days where a status had already been published, so its"
         " penalty is on fewer beach-days and has no range.",
         "",

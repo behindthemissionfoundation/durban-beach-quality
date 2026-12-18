@@ -12,7 +12,7 @@ import httpx
 import structlog
 import typer
 
-from swimrisk import collect, forecast, model, quality
+from swimrisk import collect, forecast, model, model_v2, quality
 from swimrisk.archive import Archive, ArchiveError
 from swimrisk.beaches import register
 from swimrisk.db import build as db_build
@@ -23,6 +23,7 @@ from swimrisk.inputs import inputs
 from swimrisk.results import gather, merge
 from swimrisk.settings import CACHE_DIR, REPO_ROOT, load_settings, load_sources
 from swimrisk.sources import open_meteo
+from swimrisk.weather import Rain
 
 app = typer.Typer(help="Beach water-quality engine for Durban.", no_args_is_help=True)
 archive_app = typer.Typer(help="The raw-file archive.", no_args_is_help=True)
@@ -223,6 +224,9 @@ def evaluate_run(
     ] = False,
     until: Annotated[str | None, typer.Option(help="Last sample day scored (YYYY-MM-DD); default today.")] = None,
     rounds: Annotated[int | None, typer.Option(help="Bootstrap rounds; default from settings.")] = None,
+    trial_v2: Annotated[
+        bool, typer.Option(help="Also score Engine v2 (rain) from the weather cache; writes a trial report only.")
+    ] = False,
 ) -> None:
     """Score the engine, the simple guesses and CWQM on every past city E. coli sample and write the report."""
     settings = load_settings()
@@ -239,6 +243,11 @@ def evaluate_run(
         *bench.run(days, knowledge, fold_list, leads),
         *cwqm.forecasts(cwqm.load(cwqm.REPLAY_FILES, reg), days, fold_list, settings.thresholds.unsafe_ecoli),
     ]
+    if trial_v2:
+        rain = Rain.load(Archive(CACHE_DIR, refetchable=True), inputs(), reg, settings.forecast.zone)
+        forecasts += model.walk_forward(
+            days, knowledge, fold_list, leads, settings.decision.warn_above, model_v2.variant(rain)
+        )
     setup = evaluation_report.Setup(
         warn_at=settings.decision.warn_above,
         miss_cost=settings.decision.miss_cost,
@@ -250,6 +259,12 @@ def evaluate_run(
         today=today,
     )
     text = evaluation_report.write(forecasts, days, left, fold_list, bench.soon_after_another(days), setup)
+    if trial_v2:
+        target = out or REPO_ROOT / "reports" / f"evaluation-v{model_v2.VERSION}-trial-{today.isoformat()}.md"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8")
+        typer.echo(f"Wrote {target} (trial: the website summary is unchanged)")
+        return
     site_summary.parent.mkdir(parents=True, exist_ok=True)
     site_summary.write_text(
         json.dumps(evaluation_report.summary(forecasts, fold_list, setup, with_cwqm=public_cwqm), indent=1),
